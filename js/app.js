@@ -95,7 +95,7 @@ function renderHeader() {
     <a class="brand" href="#/"><span class="brand-mark" aria-hidden="true">▲</span> ${APP_NAME}</a>
     ${signedIn ? `
       <div class="header-user">
-        ${authState === "preview" ? `<span class="chip chip-warn" title="Firebase isn't set up yet">Preview</span>` : ""}
+        ${authState === "preview" ? `<span class="chip chip-warn" title="Preview version: progress is saved on this device">Preview</span>` : ""}
         <span class="header-name">${esc(user.name)}</span>
         <button class="btn-link" id="signout">Sign out</button>
       </div>` : ""}`;
@@ -157,11 +157,10 @@ function renderLogin(mode = "signin") {
         <h1>Welcome to ${APP_NAME}</h1>
         <p class="muted">Learn your next-semester courses <em>before</em> lectures start.</p>
         <p class="auth-creator">Created by <span class="creator">${esc(CREATOR)}</span></p>
-        <div class="notice">Firebase isn't connected yet, so login is off. You can still try the app —
-          progress is saved only on this device. See <code>README.md</code> to connect Firebase.</div>
+        <div class="notice">Preview version: no account needed. Your progress is saved on this device.</div>
         <form id="preview-form" class="stack">
           <label>Your first name <input name="name" required autocomplete="given-name"></label>
-          <button class="btn btn-primary" type="submit">Start (preview mode)</button>
+          <button class="btn btn-primary" type="submit">Start learning</button>
         </form>
       </div>`;
     document.getElementById("preview-form").addEventListener("submit", (e) => {

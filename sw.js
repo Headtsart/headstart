@@ -2,7 +2,7 @@
 //  SERVICE WORKER: makes the app work offline.
 //  When you change app files, bump VERSION so phones get the update.
 // ============================================================
-const VERSION = "v16";
+const VERSION = "v17";
 const CACHE = `headstart-${VERSION}`;
 
 const APP_SHELL = [
