@@ -1,0 +1,130 @@
+{
+    "title":  "The Cash Book & Petty Cash",
+    "questions":  [
+                      {
+                          "id":  "acb-01",
+                          "q":  "In a three-column cash book, the columns on each side are…",
+                          "options":  [
+                                          "Discount, Cash, Bank",
+                                          "Debit, Credit, Balance",
+                                          "Date, Cash, Total",
+                                          "Sales, Purchases, Bank"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Each side has Date, Details, then Discount, Cash and Bank.",
+                          "source":  "WBS 201 Dec 2022 Q2"
+                      },
+                      {
+                          "id":  "acb-02",
+                          "q":  "Discount **allowed** is recorded on which side of the cash book?",
+                          "options":  [
+                                          "Debit side (with the receipt from the customer)",
+                                          "Credit side",
+                                          "Both sides",
+                                          "It isn't recorded"
+                                      ],
+                          "answer":  0,
+                          "explain":  "We allow it to customers who pay us, so it goes alongside the receipt."
+                      },
+                      {
+                          "id":  "acb-03",
+                          "q":  "Josiah owes ₵5,000 and pays by cheque less a 5% cash discount. The entry is…",
+                          "options":  [
+                                          "Bank ₵4,750, discount ₵250 (Dr side)",
+                                          "Bank ₵5,000, discount ₵250",
+                                          "Bank ₵4,750 on the Cr side",
+                                          "Cash ₵5,250"
+                                      ],
+                          "answer":  0,
+                          "explain":  "5% of 5,000 = 250, and he pays 4,750.",
+                          "source":  "WBS 201 Dec 2022 Q2"
+                      },
+                      {
+                          "id":  "acb-04",
+                          "q":  "We pay Yayra ₵22,000 less 2.5% by cheque. What is entered in the bank column?",
+                          "options":  [
+                                          "₵21,450 on the credit side",
+                                          "₵22,000 on the credit side",
+                                          "₵21,450 on the debit side",
+                                          "₵550 on the credit side"
+                                      ],
+                          "answer":  0,
+                          "explain":  "2.5% of 22,000 = 550 (discount received), so the cheque is 21,450.",
+                          "source":  "WBS 201 Dec 2022 Q2"
+                      },
+                      {
+                          "id":  "acb-05",
+                          "q":  "Cash paid into the bank is a contra entry:",
+                          "options":  [
+                                          "Dr Bank column, Cr Cash column",
+                                          "Dr Cash, Cr Bank",
+                                          "Dr Bank, Cr Capital",
+                                          "Cr Bank only"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Both entries are in the cash book. Mark them (C)."
+                      },
+                      {
+                          "id":  "acb-06",
+                          "q":  "Money withdrawn from the bank for the owner's **private** use is…",
+                          "options":  [
+                                          "Drawings: credit the bank column only",
+                                          "A contra entry",
+                                          "Discount received",
+                                          "A cash sale"
+                                      ],
+                          "answer":  0,
+                          "explain":  "It leaves the business, so it's drawings, not a transfer."
+                      },
+                      {
+                          "id":  "acb-07",
+                          "q":  "How are the discount columns treated at the end of the period?",
+                          "options":  [
+                                          "Totalled and posted to the discount accounts, not balanced",
+                                          "Balanced like cash",
+                                          "Ignored",
+                                          "Added to the bank balance"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Only the cash and bank columns are balanced."
+                      },
+                      {
+                          "id":  "acb-08",
+                          "q":  "In the JENISARAH question, what is the closing **cash** balance?",
+                          "options":  [
+                                          "₵97,000",
+                                          "₵35,525",
+                                          "₵505,000",
+                                          "₵408,000"
+                                      ],
+                          "answer":  0,
+                          "explain":  "505,000 received − 408,000 paid.",
+                          "source":  "WBS 201 Dec 2022 Q2"
+                      },
+                      {
+                          "id":  "acb-09",
+                          "q":  "In the JENISARAH question, what is the closing **bank** balance?",
+                          "options":  [
+                                          "₵35,525",
+                                          "₵97,000",
+                                          "₵152,250",
+                                          "₵116,725"
+                                      ],
+                          "answer":  0,
+                          "explain":  "152,250 − 116,725.",
+                          "source":  "WBS 201 Dec 2022 Q2"
+                      },
+                      {
+                          "id":  "acb-10",
+                          "q":  "Under the imprest system, a ₵500 float has ₵380 spent. How much is reimbursed?",
+                          "options":  [
+                                          "₵380",
+                                          "₵500",
+                                          "₵120",
+                                          "₵880"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Reimburse exactly what was spent, to bring the float back to ₵500."
+                      }
+                  ]
+}

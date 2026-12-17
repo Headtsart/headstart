@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="The area under y = x squared from 0 to 3, approximated by six rectangles; with more, thinner rectangles the total approaches the definite integral, 9">
+  <rect width="760" height="400" rx="14" fill="#ffffff"/>
+  <g fill="#fbcfe8" stroke="#db2777" stroke-width="1.5">
+    <rect x="80" y="352.5" width="60" height="7.5"/>
+    <rect x="140" y="330" width="60" height="30"/>
+    <rect x="200" y="292.5" width="60" height="67.5"/>
+    <rect x="260" y="240" width="60" height="120"/>
+    <rect x="320" y="172.5" width="60" height="187.5"/>
+    <rect x="380" y="90" width="60" height="270"/>
+  </g>
+  <path d="M80 360 Q260 360 440 90 L440 360 Z" fill="#1d4ed8" fill-opacity=".15"/>
+  <path d="M80 360 Q260 360 440 90" fill="none" stroke="#1d4ed8" stroke-width="3.5"/>
+  <g stroke="#94a3b8" stroke-width="1.5"><line x1="80" y1="40" x2="80" y2="370"/><line x1="60" y1="360" x2="470" y2="360"/></g>
+  <g font-size="12" fill="#62647a" text-anchor="middle"><text x="80" y="378">0</text><text x="200" y="378">1</text><text x="320" y="378">2</text><text x="440" y="378">3</text><text x="465" y="352">x</text></g>
+  <text x="300" y="80" font-size="14" font-weight="700" fill="#1d4ed8">y = x²</text>
+  <g font-size="14" fill="#1c1d29">
+    <text x="495" y="70" font-weight="800" fill="#be185d">Area under a curve</text>
+    <text x="495" y="102">6 rectangles, width 0.5:</text>
+    <text x="495" y="126">0.5 × (0.25 + 1 + 2.25</text>
+    <text x="495" y="148">+ 4 + 6.25 + 9) = 11.375</text>
+    <text x="495" y="182">More, thinner rectangles</text>
+    <text x="495" y="204">→ the sum approaches the</text>
+    <text x="495" y="226">exact area:</text>
+    <text x="495" y="262" font-size="17" font-weight="800" fill="#1d4ed8">∫₀³ x² dx = [x³/3]₀³ = 9</text>
+    <text x="495" y="306" font-size="12.5" fill="#62647a">Definite integral = limit of</text>
+    <text x="495" y="324" font-size="12.5" fill="#62647a">the sum of rectangle areas.</text>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 230" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="4-bit ripple-carry adder: four full adders in a row, each carry output feeding the next full adder's carry input">
+  <rect width="760" height="230" rx="14" fill="#ffffff"/>
+  <defs>
+    <style>
+      .w { stroke: #1c1d29; stroke-width: 2.5; fill: none; }
+      .c { stroke: #db2777; stroke-width: 3; fill: none; }
+      .g { stroke: #1c1d29; stroke-width: 2.5; fill: #eef0ff; }
+      .l { font-size: 14px; font-weight: 700; fill: #1c1d29; text-anchor: middle; font-family: Consolas, monospace; }
+      .cl { font-size: 13px; font-weight: 700; fill: #db2777; text-anchor: middle; font-family: Consolas, monospace; }
+      .t { font-size: 16px; font-weight: 700; fill: #4f46e5; text-anchor: middle; }
+    </style>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#db2777"/></marker>
+  </defs>
+  <text class="t" x="380" y="26">4-bit ripple-carry adder: the carry "ripples" from right to left</text>
+  <g>
+    <rect class="g" x="80" y="80" width="110" height="70" rx="10"/><text class="l" x="135" y="120">FA3</text>
+    <rect class="g" x="240" y="80" width="110" height="70" rx="10"/><text class="l" x="295" y="120">FA2</text>
+    <rect class="g" x="400" y="80" width="110" height="70" rx="10"/><text class="l" x="455" y="120">FA1</text>
+    <rect class="g" x="560" y="80" width="110" height="70" rx="10"/><text class="l" x="615" y="120">FA0</text>
+  </g>
+  <path class="w" d="M115,50 V80 M155,50 V80 M275,50 V80 M315,50 V80 M435,50 V80 M475,50 V80 M595,50 V80 M635,50 V80"/>
+  <text class="l" x="115" y="46">A3</text><text class="l" x="155" y="46">B3</text>
+  <text class="l" x="275" y="46">A2</text><text class="l" x="315" y="46">B2</text>
+  <text class="l" x="435" y="46">A1</text><text class="l" x="475" y="46">B1</text>
+  <text class="l" x="595" y="46">A0</text><text class="l" x="635" y="46">B0</text>
+  <path class="c" marker-end="url(#ar)" d="M720,115 H672"/><text class="cl" x="715" y="105">C0=0</text>
+  <path class="c" marker-end="url(#ar)" d="M560,115 H512"/><text class="cl" x="536" y="105">C1</text>
+  <path class="c" marker-end="url(#ar)" d="M400,115 H352"/><text class="cl" x="376" y="105">C2</text>
+  <path class="c" marker-end="url(#ar)" d="M240,115 H192"/><text class="cl" x="216" y="105">C3</text>
+  <path class="c" marker-end="url(#ar)" d="M80,115 H32"/><text class="cl" x="52" y="105">C4</text>
+  <path class="w" d="M135,150 V180 M295,150 V180 M455,150 V180 M615,150 V180"/>
+  <text class="l" x="135" y="198">S3</text><text class="l" x="295" y="198">S2</text><text class="l" x="455" y="198">S1</text><text class="l" x="615" y="198">S0</text>
+  <text x="380" y="222" font-size="13" fill="#62647a" text-anchor="middle">Each adder waits for the carry from its right, so fast CPUs use carry-look-ahead adders instead.</text>
+</svg>

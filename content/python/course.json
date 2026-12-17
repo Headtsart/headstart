@@ -1,0 +1,28 @@
+{
+  "id": "python",
+  "title": "Programming with Python",
+  "color": "#2563eb",
+  "description": "Python is one of the world's most popular programming languages, used for websites, data analysis, automation and AI. This course takes you from your first print() to classes, files, databases and data analysis with NumPy, Pandas and Matplotlib. Every lesson has real Python you can run and edit right on the page.",
+  "outcomes": [
+    "Write, run and debug Python programs that use variables, input/output and operators",
+    "Control a program's flow with if/elif/else, for and while loops, break and continue",
+    "Store and process data with lists, tuples, dictionaries and sets",
+    "Break a program into functions and modules, and use the standard library",
+    "Read and write text, CSV and JSON files, and handle errors with try/except",
+    "Model real-world things with classes, objects and inheritance",
+    "Analyse and chart data with NumPy, Pandas and Matplotlib, and store it in SQLite"
+  ],
+  "topics": [
+    { "id": "intro", "title": "Getting Started with Python", "summary": "What Python is, how a program runs, print(), comments, indentation and the three kinds of error.", "ready": true, "minutes": 20 },
+    { "id": "basics", "title": "Variables, Data Types & Operators", "summary": "int, float, str, bool, input(), type conversion, f-strings and every operator.", "ready": true, "minutes": 30 },
+    { "id": "control", "title": "Decisions & Loops", "summary": "if/elif/else, for loops with range(), while loops, break and continue.", "ready": true, "minutes": 30 },
+    { "id": "lists", "title": "Lists, Tuples & Strings", "summary": "Indexing, slicing, list methods, tuples, unpacking and string methods.", "ready": true, "minutes": 30 },
+    { "id": "dicts", "title": "Dictionaries, Sets & Comprehensions", "summary": "Key-value records, get(), looping over dictionaries, sets and one-line comprehensions.", "ready": true, "minutes": 30 },
+    { "id": "functions", "title": "Functions & Modules", "summary": "def, parameters vs arguments, return, default and keyword arguments, scope, import and packages.", "ready": true, "minutes": 30 },
+    { "id": "files", "title": "File Handling: Text, CSV & JSON", "summary": "open(), modes, with, reading and writing text, the csv and json modules.", "ready": true, "minutes": 25 },
+    { "id": "exceptions", "title": "Exceptions & Debugging", "summary": "Common errors, try/except/else/finally, raise, and how to debug.", "ready": true, "minutes": 25 },
+    { "id": "oop", "title": "Classes, Objects & Inheritance", "summary": "class, __init__, self, attributes and methods, inheritance, super() and overriding.", "ready": true, "minutes": 35 },
+    { "id": "data", "title": "NumPy, Pandas & Matplotlib", "summary": "Arrays and vectorised maths, DataFrames and cleaning, and charts.", "ready": true, "minutes": 40 },
+    { "id": "sqlite", "title": "Python & Databases (SQLite)", "summary": "Tables, SQL, and CRUD from Python with sqlite3 and safe ? placeholders.", "ready": true, "minutes": 25 }
+  ]
+}

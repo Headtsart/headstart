@@ -1,0 +1,14 @@
+{
+  "title": "Integration & Antiderivatives",
+  "questions": [
+    { "id": "in-01", "q": "Why do we add **+ C** to indefinite integrals?", "options": ["Constants disappear when you differentiate, so any constant could have been there", "C stands for 'calculus'", "To make the answer bigger", "It's only needed for trig functions"], "answer": 0, "explain": "$x^2$, $x^2+5$ and $x^2-100$ all have derivative $2x$." },
+    { "id": "in-02", "q": "$\\int x^4\\,dx = $", "options": ["$\\dfrac{x^5}{5} + C$", "$4x^3 + C$", "$\\dfrac{x^4}{4} + C$", "$5x^5 + C$"], "answer": 0, "explain": "Add 1 to the power, then divide by the new power." },
+    { "id": "in-03", "q": "$\\int\\left(5 + \\tfrac23x^2 + \\tfrac34x^3\\right)dx = $", "options": ["$5x + \\tfrac29x^3 + \\tfrac3{16}x^4 + C$", "$5x + \\tfrac23x^3 + \\tfrac34x^4 + C$", "$\\tfrac43x + \\tfrac94x^2 + C$", "$5 + \\tfrac29x^3 + \\tfrac3{16}x^4$"], "answer": 0, "explain": "$\\frac23\\cdot\\frac{x^3}{3} = \\frac29x^3$ and $\\frac34\\cdot\\frac{x^4}{4} = \\frac{3}{16}x^4$.", "source": "WIUC May 2024 Q7(i)" },
+    { "id": "in-04", "q": "$\\int\\frac{1}{x}\\,dx = $", "options": ["$\\ln|x| + C$", "$\\dfrac{x^0}{0} + C$", "$-\\dfrac{1}{x^2} + C$", "$x + C$"], "answer": 0, "explain": "The power rule fails for n = −1, so use $\\ln|x|$." },
+    { "id": "in-05", "q": "$\\int\\sin x\\,dx = $", "options": ["$-\\cos x + C$", "$\\cos x + C$", "$-\\sin x + C$", "$\\sec x + C$"], "answer": 0, "explain": "Because $\\frac{d}{dx}(-\\cos x) = \\sin x$." },
+    { "id": "in-06", "q": "$\\int 200e^{-t/5}\\,dt = $", "options": ["$-1000e^{-t/5} + C$", "$200e^{-t/5} + C$", "$-40e^{-t/5} + C$", "$1000e^{-t/5} + C$"], "answer": 0, "explain": "$\\int e^{kt} = \\frac1ke^{kt}$ with $k = -\\frac15$, so $200\\times(-5) = -1000$." },
+    { "id": "in-07", "q": "For $\\int\\frac{\\cos(1/t)}{t^2}dt$, which substitution works?", "options": ["$u = \\dfrac1t$", "$u = \\cos t$", "$u = t^2$", "$u = \\sin t$"], "answer": 0, "explain": "$du = -\\frac{1}{t^2}dt$ is already in the integral, which gives $-\\sin(1/t) + C$." },
+    { "id": "in-08", "q": "$\\int\\sqrt{x-1}\\,dx = $", "options": ["$\\tfrac23(x-1)^{3/2} + C$", "$\\tfrac32(x-1)^{3/2} + C$", "$\\tfrac{1}{2\\sqrt{x-1}} + C$", "$(x-1)^{1/2}x + C$"], "answer": 0, "explain": "With $u = x - 1$: $\\int u^{1/2}du = \\frac23u^{3/2}$." },
+    { "id": "in-09", "q": "How can you check an integral answer?", "options": ["Differentiate it: you should get back the original function", "Integrate it again", "Set x = 0", "You can't check it"], "answer": 0, "explain": "Integration and differentiation undo each other." }
+  ]
+}

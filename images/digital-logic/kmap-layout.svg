@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="Layouts of 3-variable and 4-variable K-maps with the minterm number in each cell. Columns and rows are in Gray code order 00, 01, 11, 10">
+  <rect width="760" height="360" rx="14" fill="#ffffff"/>
+  <defs>
+    <style>
+      .t { font-size: 17px; font-weight: 700; fill: #4f46e5; text-anchor: middle; }
+      .h { font-size: 15px; font-weight: 700; fill: #1c1d29; text-anchor: middle; font-family: Consolas, monospace; }
+      .hp { font-size: 15px; font-weight: 700; fill: #db2777; text-anchor: middle; font-family: Consolas, monospace; }
+      .v { font-size: 13px; font-weight: 700; fill: #4f46e5; }
+      .m { font-size: 16px; fill: #1c1d29; text-anchor: middle; font-family: Consolas, monospace; }
+      .s { font-size: 13px; fill: #62647a; text-anchor: middle; }
+      .grid { fill: #f7f7fb; stroke: #1c1d29; stroke-width: 2; }
+      .ln { stroke: #b0b3c6; stroke-width: 1.5; }
+    </style>
+  </defs>
+
+  <!-- 3-variable -->
+  <text class="t" x="200" y="36">3 variables (8 cells)</text>
+  <text class="v" x="170" y="78">BC →</text>
+  <text class="v" x="40" y="104">A ↓</text>
+  <text class="h" x="118" y="100">00</text><text class="h" x="174" y="100">01</text><text class="hp" x="230" y="100">11</text><text class="hp" x="286" y="100">10</text>
+  <text class="h" x="75" y="140">0</text><text class="h" x="75" y="188">1</text>
+  <rect class="grid" x="90" y="110" width="224" height="96"/>
+  <path class="ln" d="M146,110 V206 M202,110 V206 M258,110 V206 M90,158 H314"/>
+  <text class="m" x="118" y="140">m0</text><text class="m" x="174" y="140">m1</text><text class="m" x="230" y="140">m3</text><text class="m" x="286" y="140">m2</text>
+  <text class="m" x="118" y="188">m4</text><text class="m" x="174" y="188">m5</text><text class="m" x="230" y="188">m7</text><text class="m" x="286" y="188">m6</text>
+
+  <!-- 4-variable -->
+  <text class="t" x="560" y="36">4 variables (16 cells)</text>
+  <text class="v" x="535" y="78">CD →</text>
+  <text class="v" x="396" y="104">AB ↓</text>
+  <text class="h" x="478" y="100">00</text><text class="h" x="534" y="100">01</text><text class="hp" x="590" y="100">11</text><text class="hp" x="646" y="100">10</text>
+  <text class="h" x="425" y="140">00</text><text class="h" x="425" y="188">01</text><text class="hp" x="425" y="236">11</text><text class="hp" x="425" y="284">10</text>
+  <rect class="grid" x="450" y="110" width="224" height="192"/>
+  <path class="ln" d="M506,110 V302 M562,110 V302 M618,110 V302 M450,158 H674 M450,206 H674 M450,254 H674"/>
+  <text class="m" x="478" y="140">m0</text><text class="m" x="534" y="140">m1</text><text class="m" x="590" y="140">m3</text><text class="m" x="646" y="140">m2</text>
+  <text class="m" x="478" y="188">m4</text><text class="m" x="534" y="188">m5</text><text class="m" x="590" y="188">m7</text><text class="m" x="646" y="188">m6</text>
+  <text class="m" x="478" y="236">m12</text><text class="m" x="534" y="236">m13</text><text class="m" x="590" y="236">m15</text><text class="m" x="646" y="236">m14</text>
+  <text class="m" x="478" y="284">m8</text><text class="m" x="534" y="284">m9</text><text class="m" x="590" y="284">m11</text><text class="m" x="646" y="284">m10</text>
+
+  <text class="s" x="380" y="332"><tspan fill="#db2777" font-weight="700">Gray code order 00 → 01 → 11 → 10</tspan>: neighbouring cells differ in exactly one bit.</text>
+  <text class="s" x="380" y="352">The edges wrap around: the left column touches the right column, and the top row touches the bottom row.</text>
+</svg>

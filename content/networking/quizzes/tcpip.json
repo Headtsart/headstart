@@ -1,0 +1,17 @@
+{
+  "title": "TCP/IP, Ports & Protocols",
+  "questions": [
+    { "id": "nf-tc-01", "q": "How many layers does the TCP/IP model have?", "options": ["4", "7", "3", "6"], "answer": 0, "explain": "Application, Transport, Internet, Network Access." },
+    { "id": "nf-tc-02", "q": "The TCP/IP Application layer matches which OSI layers?", "options": ["Application, Presentation and Session", "Application only", "Transport and Network", "Data Link and Physical"], "answer": 0, "explain": "OSI layers 5–7 are combined into one." },
+    { "id": "nf-tc-03", "q": "Which protocol is connection-oriented and reliable?", "options": ["TCP", "UDP", "IP", "ICMP"], "answer": 0, "explain": "TCP uses a handshake, acknowledgements, sequencing and re-transmission." },
+    { "id": "nf-tc-04", "q": "Which would most likely use UDP?", "options": ["A live video call", "Downloading a file", "Sending an email", "Loading a bank's web page"], "answer": 0, "explain": "Real-time traffic prefers speed. A late packet is useless anyway." },
+    { "id": "nf-tc-05", "q": "The correct order of the TCP three-way handshake is…", "options": ["SYN, SYN-ACK, ACK", "ACK, SYN, FIN", "SYN, ACK, FIN", "HELLO, OK, DATA"], "answer": 0, "explain": "The client sends SYN, the server replies SYN-ACK, and the client confirms with ACK." },
+    { "id": "nf-tc-06", "q": "HTTPS uses port…", "options": ["443", "80", "21", "25"], "answer": 0, "explain": "HTTP 80, FTP 20/21, SMTP 25, DNS 53." },
+    { "id": "nf-tc-07", "q": "Which protocol sends (outgoing) email?", "options": ["SMTP", "POP3", "IMAP", "FTP"], "answer": 0, "explain": "POP3 and IMAP are used to receive or read mail." },
+    { "id": "nf-tc-08", "q": "DNS is used to…", "options": ["Translate domain names into IP addresses", "Assign IP addresses automatically", "Find a MAC address from an IP address", "Encrypt web traffic"], "answer": 0, "explain": "DHCP assigns addresses. ARP finds MAC addresses." },
+    { "id": "nf-tc-09", "q": "The DHCP process is known as…", "options": ["DORA: Discover, Offer, Request, Acknowledge", "SYN, SYN-ACK, ACK", "PING", "ARP request/reply"], "answer": 0, "explain": "The client ends up with an IP address, mask, gateway and DNS server." },
+    { "id": "nf-tc-10", "q": "Which protocol finds the MAC address for a known IP address on the LAN?", "options": ["ARP", "DNS", "DHCP", "ICMP"], "answer": 0, "explain": "\"Who has 192.168.1.1? Tell me your MAC.\"" },
+    { "id": "nf-tc-11", "q": "`ping` uses which protocol?", "options": ["ICMP", "TCP", "UDP", "FTP"], "answer": 0, "explain": "ICMP echo request and echo reply." },
+    { "id": "nf-tc-12", "q": "An IP address plus a port number (e.g. 10.0.0.5:443) is called a…", "options": ["Socket", "Frame", "Subnet", "MAC address"], "answer": 0, "explain": "The IP finds the computer, and the port finds the program." }
+  ]
+}

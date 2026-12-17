@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="Address 10010110 split into tag 10, set index 01 and offset 0110. The two set-index bits feed a 2-to-4 decoder whose output S1 is 1, selecting set 1">
+  <rect width="760" height="310" rx="14" fill="#ffffff"/>
+  <defs>
+    <style>
+      .bit { font-size: 22px; font-weight: 800; fill: #1c1d29; text-anchor: middle; font-family: Consolas, monospace; }
+      .f { font-size: 14px; font-weight: 700; text-anchor: middle; }
+      .l { font-size: 15px; font-weight: 700; fill: #1c1d29; font-family: Consolas, monospace; }
+      .s { font-size: 13px; fill: #62647a; text-anchor: middle; }
+      .w { stroke: #1c1d29; stroke-width: 2.5; fill: none; }
+    </style>
+    <marker id="ad" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2563eb"/></marker>
+  </defs>
+  <!-- field labels -->
+  <text class="f" x="172" y="34" fill="#7c3aed">Tag (2 bits) = 10</text>
+  <text class="f" x="312" y="34" fill="#2563eb">Set index (2 bits) = 01</text>
+  <text class="f" x="510" y="34" fill="#059669">Offset (4 bits) = 0110₂ = byte 6</text>
+  <!-- bits -->
+  <g stroke-width="2.5">
+    <rect x="124" y="46" width="44" height="46" rx="8" fill="#f3e8ff" stroke="#7c3aed"/><text class="bit" x="146" y="78">1</text>
+    <rect x="176" y="46" width="44" height="46" rx="8" fill="#f3e8ff" stroke="#7c3aed"/><text class="bit" x="198" y="78">0</text>
+    <rect x="264" y="46" width="44" height="46" rx="8" fill="#dbeafe" stroke="#2563eb"/><text class="bit" x="286" y="78">0</text>
+    <rect x="316" y="46" width="44" height="46" rx="8" fill="#dbeafe" stroke="#2563eb"/><text class="bit" x="338" y="78">1</text>
+    <rect x="404" y="46" width="44" height="46" rx="8" fill="#dcfce7" stroke="#059669"/><text class="bit" x="426" y="78">0</text>
+    <rect x="456" y="46" width="44" height="46" rx="8" fill="#dcfce7" stroke="#059669"/><text class="bit" x="478" y="78">1</text>
+    <rect x="508" y="46" width="44" height="46" rx="8" fill="#dcfce7" stroke="#059669"/><text class="bit" x="530" y="78">1</text>
+    <rect x="560" y="46" width="44" height="46" rx="8" fill="#dcfce7" stroke="#059669"/><text class="bit" x="582" y="78">0</text>
+  </g>
+  <text class="s" x="146" y="108">b7</text><text class="s" x="198" y="108">b6</text><text class="s" x="286" y="108">b5</text><text class="s" x="338" y="108">b4</text>
+  <text class="s" x="426" y="108">b3</text><text class="s" x="478" y="108">b2</text><text class="s" x="530" y="108">b1</text><text class="s" x="582" y="108">b0</text>
+  <!-- set bits to decoder -->
+  <path d="M286,114 V156" stroke="#2563eb" stroke-width="2.5" marker-end="url(#ad)"/>
+  <path d="M338,114 V156" stroke="#2563eb" stroke-width="2.5" marker-end="url(#ad)"/>
+  <rect x="250" y="160" width="130" height="100" rx="12" fill="#eef0ff" stroke="#1c1d29" stroke-width="2.5"/>
+  <text x="315" y="205" font-size="15" font-weight="700" text-anchor="middle" fill="#1c1d29">2-to-4</text>
+  <text x="315" y="225" font-size="15" font-weight="700" text-anchor="middle" fill="#1c1d29">decoder</text>
+  <path class="w" d="M380,175 H450 M380,200 H450 M380,225 H450 M380,250 H450"/>
+  <path d="M380,200 H450" stroke="#db2777" stroke-width="4"/>
+  <text class="l" x="460" y="180">S0 = 0</text>
+  <text class="l" x="460" y="205" fill="#db2777">S1 = 1  ← set 1 is selected</text>
+  <text class="l" x="460" y="230">S2 = 0</text>
+  <text class="l" x="460" y="255">S3 = 0</text>
+  <text class="s" x="380" y="292">16-byte blocks → 4 offset bits (2⁴ = 16) · 4 sets → 2 index bits (2² = 4) · the remaining 2 bits are the tag</text>
+</svg>

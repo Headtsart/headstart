@@ -1,0 +1,15 @@
+{
+  "title": "Decisions & Loops",
+  "questions": [
+    { "id": "py-co-01", "q": "Which call produces 1, 3, 5 for a for loop?", "options": ["range(1, 6, 2)", "range(1, 5)", "range(6)", "range(1, 3, 5)"], "answer": 0, "explain": "Start 1, stop **before** 6, step 2 → 1, 3, 5.", "source": "APU Programming with Python, Final Q1(g)" },
+    { "id": "py-co-02", "q": "In a while loop that uses counter `i`, what happens if `i += 1` is left out?", "options": ["An infinite loop", "The loop runs once", "A SyntaxError", "i increases automatically"], "answer": 0, "explain": "The condition never becomes False, so the loop never ends.", "source": "APU Programming with Python, Final Q1(p)" },
+    { "id": "py-co-03", "q": "How many numbers does `range(5)` produce, and what is the first?", "options": ["5 numbers, starting at 0", "5 numbers, starting at 1", "4 numbers, starting at 1", "6 numbers, starting at 0"], "answer": 0, "explain": "0, 1, 2, 3, 4. `range(1, 5)` would be 1, 2, 3, 4." },
+    { "id": "py-co-04", "q": "With `score = 85`, what does this print?\n`if score >= 50: print(\"D\")`\n`elif score >= 80: print(\"A\")`", "options": ["D", "A", "D and A", "Nothing"], "answer": 0, "explain": "Python runs only the **first** True branch. 85 ≥ 50 is True, so it prints D and skips the elif. Put the strictest test first!" },
+    { "id": "py-co-05", "q": "What does `continue` do inside a loop?", "options": ["Skips the rest of this round and goes to the next", "Exits the loop completely", "Restarts the loop from the beginning", "Pauses the program"], "answer": 0, "explain": "`continue` skips to the next round. `break` leaves the loop." },
+    { "id": "py-co-06", "q": "What is printed?\n`for n in range(1, 10):`\n`    if n == 4: break`\n`    print(n, end=\" \")`", "options": ["1 2 3", "1 2 3 4", "4", "1 2 3 5 6 7 8 9"], "answer": 0, "explain": "When n reaches 4, `break` exits before printing." },
+    { "id": "py-co-07", "q": "When is a `while` loop a better choice than a `for` loop?", "options": ["When you don't know in advance how many times to repeat", "When looping over a list", "When counting from 1 to 10", "Never, they're identical"], "answer": 0, "explain": "`for` suits a known sequence. `while` repeats until a condition changes (e.g. until the user enters a valid password)." },
+    { "id": "py-co-08", "q": "What is `total` after:\n`total = 0`\n`for k in range(1, 5): total += k`", "options": ["10", "15", "4", "6"], "answer": 0, "explain": "k = 1, 2, 3, 4 (5 is excluded): 1 + 2 + 3 + 4 = 10." },
+    { "id": "py-co-09", "q": "Which line is missing something? `if age >= 18`", "options": ["The colon at the end", "Brackets around the condition", "The word then", "Nothing is missing"], "answer": 0, "explain": "`if`, `elif`, `else`, `for`, `while`, `def` and `class` lines all end with `:`." },
+    { "id": "py-co-10", "q": "How many times does `print` run?\n`for i in range(3):`\n`    for j in range(2):`\n`        print(i, j)`", "options": ["6", "5", "3", "2"], "answer": 0, "explain": "Nested loops multiply: 3 outer rounds × 2 inner rounds = 6." }
+  ]
+}

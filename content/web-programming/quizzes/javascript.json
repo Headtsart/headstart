@@ -1,0 +1,139 @@
+{
+  "title": "JavaScript & the DOM",
+  "questions": [
+    {
+      "id": "wp-js-01",
+      "q": "In which two places in an HTML page can a `<script>` be inserted?",
+      "options": [
+        "The `<head>` and the `<body>`",
+        "The `<title>` and the `<footer>`",
+        "Only in a .css file",
+        "Only after `</html>`"
+      ],
+      "answer": 0,
+      "explain": "Scripts go in the head or the body (the end of the body is best). An external `.js` file is the other option.",
+      "source": "WIUC ITW 205, Aug 2021 Q5(b)"
+    },
+    {
+      "id": "wp-js-02",
+      "q": "`<img id=\"myImage\" src=\"off.gif\">`. Which turns the bulb on?",
+      "options": [
+        "document.getElementById('myImage').src = 'on.gif'",
+        "document.myImage = 'on.gif'",
+        "getImage('myImage').on()",
+        "myImage.style = 'on.gif'"
+      ],
+      "answer": 0,
+      "explain": "Find the element by its id, then change its `src` attribute.",
+      "source": "WIUC ITW 205, Aug 2021 Q5(a)"
+    },
+    {
+      "id": "wp-js-03",
+      "q": "What is the DOM?",
+      "options": [
+        "The browser's tree of objects representing the page's elements",
+        "A database for websites",
+        "A CSS framework",
+        "A JavaScript version"
+      ],
+      "answer": 0,
+      "explain": "JavaScript changes the page through the DOM."
+    },
+    {
+      "id": "wp-js-04",
+      "q": "`\"5\" + 3` in JavaScript is…",
+      "options": [
+        "\"53\"",
+        "8",
+        "Error",
+        "\"8\""
+      ],
+      "answer": 0,
+      "explain": "`+` with a string joins. But `\"5\" * 3` is 15."
+    },
+    {
+      "id": "wp-js-05",
+      "q": "`5 === \"5\"` is…",
+      "options": [
+        "false",
+        "true",
+        "an error",
+        "undefined"
+      ],
+      "answer": 0,
+      "explain": "`===` checks value **and** type. `5 == \"5\"` is true because `==` converts types first."
+    },
+    {
+      "id": "wp-js-06",
+      "q": "Which variable keyword can't be reassigned?",
+      "options": [
+        "const",
+        "let",
+        "var",
+        "static"
+      ],
+      "answer": 0,
+      "explain": "`let` can change. `const` can't."
+    },
+    {
+      "id": "wp-js-07",
+      "q": "Which changes the text inside `<p id=\"msg\">`?",
+      "options": [
+        "document.getElementById(\"msg\").innerHTML = \"Hi\"",
+        "document.msg.text = \"Hi\"",
+        "msg.write(\"Hi\")",
+        "getElement(\"msg\").value(\"Hi\")"
+      ],
+      "answer": 0,
+      "explain": "`innerHTML` (or `textContent`) sets an element's content."
+    },
+    {
+      "id": "wp-js-08",
+      "q": "Which runs `toggle` when a button is clicked?",
+      "options": [
+        "btn.addEventListener(\"click\", toggle)",
+        "btn.onClick(toggle)",
+        "btn.listen(\"click\" = toggle)",
+        "btn.event(toggle)"
+      ],
+      "answer": 0,
+      "explain": "Or inline: `<button onclick=\"toggle()\">`."
+    },
+    {
+      "id": "wp-js-09",
+      "q": "Where does `console.log(\"x\")` show its output?",
+      "options": [
+        "The browser's developer console (F12)",
+        "An alert box",
+        "The page body",
+        "The server log"
+      ],
+      "answer": 0,
+      "explain": "It's mainly used for debugging."
+    },
+    {
+      "id": "wp-js-10",
+      "q": "Why is placing scripts at the end of the body recommended?",
+      "options": [
+        "The HTML elements already exist and the page shows faster",
+        "Scripts in the head are not allowed",
+        "It makes the script secret",
+        "It's required for loops to work"
+      ],
+      "answer": 0,
+      "explain": "A script in the head runs before the body is built, so it can't find elements yet unless it waits."
+    },
+    {
+      "id": "wp-js-11",
+      "q": "How do you change an element's background colour in JavaScript?",
+      "options": [
+        "el.style.backgroundColor = \"red\"",
+        "el.style.background-color = \"red\"",
+        "el.css(\"red\")",
+        "el.color.background = \"red\""
+      ],
+      "answer": 0,
+      "explain": "Hyphenated CSS names become camelCase in JavaScript."
+    }
+  ]
+}

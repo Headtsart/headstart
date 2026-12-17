@@ -1,0 +1,15 @@
+{
+  "title": "Introduction to Networks",
+  "questions": [
+    { "id": "nf-in-01", "q": "A computer network is…", "options": ["Two or more connected computers that can share resources", "Any single computer with Internet access", "A collection of software programs", "A type of cable"], "answer": 0, "explain": "Shared resources include data, printers, Internet connections and applications." },
+    { "id": "nf-in-02", "q": "Which network covers a single building such as an office or computer lab?", "options": ["LAN", "WAN", "MAN", "PAN"], "answer": 0, "explain": "PAN ≈ one person, LAN ≈ a building or campus, MAN ≈ a city, WAN ≈ countries." },
+    { "id": "nf-in-03", "q": "The largest WAN in the world is…", "options": ["The Internet", "An intranet", "Ethernet", "Bluetooth"], "answer": 0, "explain": "The Internet is a global network of networks." },
+    { "id": "nf-in-04", "q": "Connecting a bank's branches across one city is an example of a…", "options": ["MAN", "PAN", "LAN", "SAN"], "answer": 0, "explain": "A Metropolitan Area Network spans a city." },
+    { "id": "nf-in-05", "q": "Which is NOT one of the five components of data communication?", "options": ["Firewall", "Message", "Protocol", "Transmission medium"], "answer": 0, "explain": "The five are message, sender, receiver, medium and protocol." },
+    { "id": "nf-in-06", "q": "A protocol is…", "options": ["A set of rules that govern data communication", "A type of cable", "The fastest computer on a network", "A network printer"], "answer": 0, "explain": "Both sides must follow the same rules to understand each other." },
+    { "id": "nf-in-07", "q": "Which is an advantage of client-server over peer-to-peer?", "options": ["Centralised management and better security", "No server hardware needed", "Cheaper for 3 computers", "Every computer is equal"], "answer": 0, "explain": "P2P is cheaper and simpler for small networks, but has weak security and no central control." },
+    { "id": "nf-in-08", "q": "A private company network that uses web technologies but is only for staff is an…", "options": ["Intranet", "Extranet", "Internet", "Ethernet"], "answer": 0, "explain": "An extranet opens part of it to selected outsiders such as suppliers." },
+    { "id": "nf-in-09", "q": "Bandwidth is usually measured in…", "options": ["Bits per second", "Bytes per minute", "Hertz per byte", "Metres"], "answer": 0, "explain": "Mbps = megabits per second. Divide by 8 for megabytes per second." },
+    { "id": "nf-in-10", "q": "How long does a 50 MB file take on a 20 Mbps link (no overheads)?", "options": ["20 seconds", "2.5 seconds", "50 seconds", "400 seconds"], "answer": 0, "explain": "50 MB × 8 = 400 Mb; 400 ÷ 20 = 20 s." }
+  ]
+}

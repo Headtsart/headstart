@@ -1,0 +1,154 @@
+{
+  "title": "HTML Basics",
+  "questions": [
+    {
+      "id": "wp-ht-01",
+      "q": "Which attribute makes a link open in a new window or tab?",
+      "options": [
+        "target=\"_blank\"",
+        "href=\"_new\"",
+        "open=\"new\"",
+        "window=\"_blank\""
+      ],
+      "answer": 0,
+      "explain": "`<a href=\"makanamarket.com\" target=\"_blank\">Click Me</a>`",
+      "source": "WIUC ITW 205, Aug 2021 Q1(e)"
+    },
+    {
+      "id": "wp-ht-02",
+      "q": "Which code sets an image to 250px wide and 400px tall?",
+      "options": [
+        "`<img src=\"tom.jpg\" width=\"250\" height=\"400\">`",
+        "`<img src=\"tom.jpg\" size=\"250x400\">`",
+        "`<img src=\"tom.jpg\" w=\"250\" h=\"400\">`",
+        "`<img width=\"400\" height=\"250\" src=\"tom.jpg\">`"
+      ],
+      "answer": 0,
+      "explain": "The `width` and `height` attributes take pixel numbers. Watch the order: width 250, height 400.",
+      "source": "WIUC ITW 205, Aug 2021 Q1(c)"
+    },
+    {
+      "id": "wp-ht-03",
+      "q": "Which tag draws a horizontal line between sections?",
+      "options": [
+        "`<hr>`",
+        "`<br>`",
+        "`<line>`",
+        "`<hl>`"
+      ],
+      "answer": 0,
+      "explain": "`<hr>` is a horizontal rule. `<br>` is a line break.",
+      "source": "WIUC ITW 205, Aug 2021 Q1(d)"
+    },
+    {
+      "id": "wp-ht-04",
+      "q": "A bulleted list uses…",
+      "options": [
+        "`<ul>` with `<li>` items",
+        "`<ol>` with `<li>` items",
+        "`<dl>` with `<dt>` items",
+        "`<list>` with `<item>`"
+      ],
+      "answer": 0,
+      "explain": "`ul` = unordered (bullets). `ol` = ordered (numbers).",
+      "source": "WIUC ITW 205, Aug 2021 Q1(a)"
+    },
+    {
+      "id": "wp-ht-05",
+      "q": "Which is NOT part of the compulsory page structure?",
+      "options": [
+        "`<table>`",
+        "`<!DOCTYPE html>`",
+        "`<head>`",
+        "`<body>`"
+      ],
+      "answer": 0,
+      "explain": "Every page needs `<!DOCTYPE html>`, `html`, `head` (with `title`) and `body`.",
+      "source": "WIUC ITW 205, Aug 2021 Q1(b)"
+    },
+    {
+      "id": "wp-ht-06",
+      "q": "Where does visible page content go?",
+      "options": [
+        "Inside `<body>`",
+        "Inside `<head>`",
+        "Inside `<title>`",
+        "After `</html>`"
+      ],
+      "answer": 0,
+      "explain": "The `head` holds information *about* the page (title, CSS links). The `body` holds what you see."
+    },
+    {
+      "id": "wp-ht-07",
+      "q": "Why should every image have an `alt` attribute?",
+      "options": [
+        "It describes the image for screen readers and when the image fails to load",
+        "It sets the image's size",
+        "It makes the image load faster",
+        "It's the image's file name"
+      ],
+      "answer": 0,
+      "explain": "It's for accessibility and search engines, and shows if the image breaks."
+    },
+    {
+      "id": "wp-ht-08",
+      "q": "Which is an empty (void) element with no closing tag?",
+      "options": [
+        "`<img>`",
+        "`<p>`",
+        "`<a>`",
+        "`<li>`"
+      ],
+      "answer": 0,
+      "explain": "Also `br`, `hr`, `input`, `meta`, `link`."
+    },
+    {
+      "id": "wp-ht-09",
+      "q": "Which heading is the largest and most important?",
+      "options": [
+        "`<h1>`",
+        "`<h6>`",
+        "`<head>`",
+        "`<heading>`"
+      ],
+      "answer": 0,
+      "explain": "`h1` to `h6` go from most to least important."
+    },
+    {
+      "id": "wp-ht-10",
+      "q": "Which is correctly nested?",
+      "options": [
+        "`<p><b>Hi</b></p>`",
+        "`<p><b>Hi</p></b>`",
+        "`<b><p>Hi</b></p>`",
+        "`<p>Hi<b></p></b>`"
+      ],
+      "answer": 0,
+      "explain": "Close tags in the reverse order you opened them."
+    },
+    {
+      "id": "wp-ht-11",
+      "q": "`<a href=\"#contact\">` links to…",
+      "options": [
+        "The element with id=\"contact\" on the same page",
+        "A file called contact",
+        "An email address",
+        "A new window"
+      ],
+      "answer": 0,
+      "explain": "`#` means an id on the current page."
+    },
+    {
+      "id": "wp-ht-12",
+      "q": "What does HTML stand for?",
+      "options": [
+        "HyperText Markup Language",
+        "HighText Machine Language",
+        "Hyperlink Text Making Language",
+        "Home Tool Markup Language"
+      ],
+      "answer": 0,
+      "explain": "It's a **markup** language that labels content, not a programming language."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "title": "JSON",
+  "questions": [
+    {
+      "id": "wp-jn-01",
+      "q": "JSON stands for…",
+      "options": [
+        "JavaScript Object Notation",
+        "Java Standard Object Network",
+        "JavaScript Online Network",
+        "Joint Server Object Notation"
+      ],
+      "answer": 0,
+      "explain": "A lightweight text format for storing and exchanging data.",
+      "source": "WIUC ITW 205, Aug 2021 Q7(a)"
+    },
+    {
+      "id": "wp-jn-02",
+      "q": "Which is valid JSON?",
+      "options": [
+        "{\"name\": \"Ama\", \"age\": 20}",
+        "{'name': 'Ama', 'age': 20}",
+        "{name: \"Ama\", age: 20}",
+        "{\"name\": \"Ama\", \"age\": 20,}"
+      ],
+      "answer": 0,
+      "explain": "Names in **double** quotes, and no trailing comma.",
+      "source": "WIUC ITW 205, Aug 2021 Q7(b)"
+    },
+    {
+      "id": "wp-jn-03",
+      "q": "In JSON, square brackets hold…",
+      "options": [
+        "Arrays",
+        "Objects",
+        "Strings",
+        "Comments"
+      ],
+      "answer": 0,
+      "explain": "`{ }` objects, `[ ]` arrays."
+    },
+    {
+      "id": "wp-jn-04",
+      "q": "Which is NOT a valid JSON data type?",
+      "options": [
+        "function",
+        "string",
+        "boolean",
+        "null"
+      ],
+      "answer": 0,
+      "explain": "The valid types are string, number, object, array, boolean and null.",
+      "source": "WIUC ITW 205, Aug 2021 Q7(e)"
+    },
+    {
+      "id": "wp-jn-05",
+      "q": "Which converts JSON text into a JavaScript object?",
+      "options": [
+        "JSON.parse()",
+        "JSON.stringify()",
+        "JSON.toObject()",
+        "eval.json()"
+      ],
+      "answer": 0,
+      "explain": "`stringify` goes the other way: object → text."
+    },
+    {
+      "id": "wp-jn-06",
+      "q": "What is JSONP?",
+      "options": [
+        "JSON with Padding: data wrapped in a callback function and loaded through a `<script>` tag from another domain",
+        "A faster JSON parser",
+        "JSON for PHP only",
+        "A JSON password"
+      ],
+      "answer": 0,
+      "explain": "It was used to get around the same-origin policy before CORS existed.",
+      "source": "WIUC ITW 205, Aug 2021 Q7(c)"
+    },
+    {
+      "id": "wp-jn-07",
+      "q": "What is JSON Server?",
+      "options": [
+        "A Node.js tool that makes a fake REST API from a db.json file",
+        "Google's JSON database",
+        "A web browser for JSON",
+        "A PHP function"
+      ],
+      "answer": 0,
+      "explain": "It gives full CRUD endpoints for prototyping, with no backend code.",
+      "source": "WIUC ITW 205, Aug 2021 Q7(d)"
+    },
+    {
+      "id": "wp-jn-08",
+      "q": "How is `true` written in JSON?",
+      "options": [
+        "true",
+        "True",
+        "\"true\"",
+        "TRUE"
+      ],
+      "answer": 0,
+      "explain": "Lower case, no quotes. `\"true\"` would be a string."
+    },
+    {
+      "id": "wp-jn-09",
+      "q": "A major advantage of JSON over XML:",
+      "options": [
+        "Shorter and parsed directly by JavaScript",
+        "It supports comments",
+        "It needs closing tags",
+        "Only Java can read it"
+      ],
+      "answer": 0,
+      "explain": "XML needs opening and closing tags, and a separate parser."
+    },
+    {
+      "id": "wp-jn-10",
+      "q": "In PHP, which turns an array into JSON?",
+      "options": [
+        "json_encode()",
+        "json_decode()",
+        "JSON.stringify()",
+        "to_json()"
+      ],
+      "answer": 0,
+      "explain": "`json_decode` turns JSON text into a PHP value."
+    }
+  ]
+}

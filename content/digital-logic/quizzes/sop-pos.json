@@ -1,0 +1,118 @@
+{
+  "title": "SOP, POS & Canonical Forms",
+  "questions": [
+    {
+      "id": "sp-01",
+      "q": "Which expression is in **SOP** (sum of products) form?",
+      "options": ["AB' + A'C", "(A + B)(C + D)", "(A + B)C + D", "(AB)' + C"],
+      "answer": 0,
+      "explain": "SOP = product terms ORed together. **AB' + A'C** is two ANDs joined by OR. (A + B)C + D has a bracket nested inside a product, and (AB)' has a NOT over more than one variable."
+    },
+    {
+      "id": "sp-02",
+      "q": "Which expression is in **POS** (product of sums) form?",
+      "options": ["(A + B')(A' + C)", "AB + C", "A'B'C", "(A + BC)D"],
+      "answer": 0,
+      "explain": "POS = sum terms ANDed together: **(A + B')(A' + C)**."
+    },
+    {
+      "id": "sp-03",
+      "q": "With variables A, B, C, what is the **minterm** for row `101`?",
+      "options": ["AB'C", "A'BC'", "A' + B + C'", "A + B' + C"],
+      "answer": 0,
+      "explain": "For a minterm, 1 → plain and 0 → complemented: 1,0,1 → **AB'C**. It is 1 only when A=1, B=0, C=1."
+    },
+    {
+      "id": "sp-04",
+      "q": "With variables A, B, C, what is the **maxterm** for row `101`?",
+      "options": ["A' + B + C'", "A + B' + C", "AB'C", "A'BC'"],
+      "answer": 0,
+      "explain": "For a maxterm it's the opposite: 0 → plain, 1 → complemented. 1,0,1 → **A' + B + C'**. It is 0 only when A=1, B=0, C=1."
+    },
+    {
+      "id": "sp-05",
+      "q": "For three variables, what is **m₆**?",
+      "options": ["ABC'", "A'B'C", "AB'C", "A + B + C'"],
+      "answer": 0,
+      "explain": "6 = 110 in binary, so A=1, B=1, C=0 → **ABC'**."
+    },
+    {
+      "id": "sp-06",
+      "q": "A 3-variable function is F = Σm(1, 4, 7). What is its canonical POS?",
+      "options": ["ΠM(0, 2, 3, 5, 6)", "ΠM(1, 4, 7)", "ΠM(0, 1, 2, 3)", "ΠM(2, 3, 5, 6)"],
+      "answer": 0,
+      "explain": "POS uses the rows where F = 0, which are all the rows **not** in the Σ list: **ΠM(0, 2, 3, 5, 6)**."
+    },
+    {
+      "id": "sp-07",
+      "q": "The canonical SOP form (sum of minterms) is also called:",
+      "options": ["Disjunctive normal form (DNF)", "Conjunctive normal form (CNF)", "Gray code", "Two's complement"],
+      "answer": 0,
+      "explain": "Disjunction means OR, so an OR of minterms is the **disjunctive normal form**. A product of maxterms is the conjunctive normal form.",
+      "source": "Like DCIT 203 2020/21 Q4(c)(i)"
+    },
+    {
+      "id": "sp-08",
+      "q": "Using variables A, B, C, what is the canonical form of `AB`?",
+      "options": ["ABC + ABC'", "AB + C", "ABC", "(A + B)(A + C)"],
+      "answer": 0,
+      "explain": "C is missing, so multiply by (C + C') = 1: AB(C + C') = **ABC + ABC'**."
+    },
+    {
+      "id": "sp-09",
+      "q": "Over variables A, B, C, D, which minterms does `AB'` cover?",
+      "options": ["8, 9, 10, 11", "2, 3, 10, 11", "4, 5, 6, 7", "8, 10, 12, 14"],
+      "answer": 0,
+      "explain": "AB' → pattern **10––**: 1000, 1001, 1010, 1011 = **8, 9, 10, 11**."
+    },
+    {
+      "id": "sp-10",
+      "q": "What is the standard (canonical) form of `AB' + AD' + A'B'C' + A'BCD'`?",
+      "options": [
+        "Σm(0, 1, 6, 8, 9, 10, 11, 12, 14)",
+        "Σm(0, 1, 6, 8, 9, 10, 11)",
+        "Σm(1, 6, 8, 10, 12, 14)",
+        "Σm(0, 1, 6, 8, 8, 9, 10, 10, 11, 12, 14)"
+      ],
+      "answer": 0,
+      "explain": "AB' → 8, 9, 10, 11 · AD' → 8, 10, 12, 14 · A'B'C' → 0, 1 · A'BCD' → 6. Each row is listed once: **Σm(0, 1, 6, 8, 9, 10, 11, 12, 14)**.",
+      "source": "DCIT 203 2020/21 Q4(a)(i)"
+    },
+    {
+      "id": "sp-11",
+      "q": "The sum term `(A' + B)` (variables A, B, C, D) is 0 on which rows?",
+      "options": ["8, 9, 10, 11", "0, 1, 2, 3", "4, 5, 6, 7", "12, 13, 14, 15"],
+      "answer": 0,
+      "explain": "A' + B = 0 only when A' = 0 **and** B = 0, i.e. A=1, B=0 → **10––** → rows 8, 9, 10, 11.",
+      "source": "DCIT 203 2020/21 Q4(a)(ii)"
+    },
+    {
+      "id": "sp-12",
+      "q": "Simplify `(A' + B)(A' + B')`.",
+      "options": ["A'", "B", "A' + B", "0"],
+      "answer": 0,
+      "explain": "Distributive law: (X + Y)(X + Z) = X + YZ, so (A' + B)(A' + B') = A' + BB' = A' + 0 = **A'**."
+    },
+    {
+      "id": "sp-13",
+      "q": "In a two-level SOP circuit, which gates come first (closest to the inputs)?",
+      "options": ["AND gates", "OR gates", "NOT gates only", "XOR gates"],
+      "answer": 0,
+      "explain": "Each product term is an **AND** gate. Their outputs then go into one OR gate (the sum)."
+    },
+    {
+      "id": "sp-14",
+      "q": "An SOP circuit can be rebuilt using only which gate, without changing what it does?",
+      "options": ["NAND", "NOR", "XOR", "NOT"],
+      "answer": 0,
+      "explain": "Replace every gate in the AND-OR circuit with **NAND** (NAND-NAND). By De Morgan, the result is identical. POS circuits become NOR-NOR."
+    },
+    {
+      "id": "sp-15",
+      "q": "How many different minterms exist for a function of **4** variables?",
+      "options": ["16", "8", "4", "32"],
+      "answer": 0,
+      "explain": "One minterm per truth-table row: 2⁴ = **16**."
+    }
+  ]
+}

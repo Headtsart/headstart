@@ -1,0 +1,137 @@
+{
+  "title": "How the Web Works",
+  "questions": [
+    {
+      "id": "wp-wb-01",
+      "q": "Which statement is correct?",
+      "options": [
+        "The Web is one service that runs on the Internet",
+        "The Internet is one service that runs on the Web",
+        "They are the same thing",
+        "The Web is older than the Internet"
+      ],
+      "answer": 0,
+      "explain": "The Internet is the network (the roads). The Web is linked pages viewed in a browser, one of many services that use it."
+    },
+    {
+      "id": "wp-wb-02",
+      "q": "In the client-server model, the browser is the…",
+      "options": [
+        "Client",
+        "Server",
+        "Database",
+        "Router"
+      ],
+      "answer": 0,
+      "explain": "The client **requests**, and the server **responds**."
+    },
+    {
+      "id": "wp-wb-03",
+      "q": "What does DNS do?",
+      "options": [
+        "Turns domain names into IP addresses",
+        "Encrypts web pages",
+        "Stores web pages",
+        "Designs websites"
+      ],
+      "answer": 0,
+      "explain": "DNS is the Internet's phone book: `jumia.com.gh` → `104.18.20.5`."
+    },
+    {
+      "id": "wp-wb-04",
+      "q": "HTTP status code 404 means…",
+      "options": [
+        "Not Found",
+        "OK",
+        "Server error",
+        "Forbidden"
+      ],
+      "answer": 0,
+      "explain": "200 OK, 403 Forbidden, 404 Not Found, 500 Internal Server Error."
+    },
+    {
+      "id": "wp-wb-05",
+      "q": "What does the S in HTTPS add?",
+      "options": [
+        "Encryption (security)",
+        "Speed",
+        "Style sheets",
+        "Server-side scripting"
+      ],
+      "answer": 0,
+      "explain": "HTTPS is HTTP encrypted with SSL/TLS: the padlock icon."
+    },
+    {
+      "id": "wp-wb-06",
+      "q": "In `https://shop.com/items.php?id=5#reviews`, what is `?id=5`?",
+      "options": [
+        "The query string",
+        "The path",
+        "The fragment",
+        "The domain"
+      ],
+      "answer": 0,
+      "explain": "The query string sends `name=value` data to the server. `#reviews` is the fragment."
+    },
+    {
+      "id": "wp-wb-07",
+      "q": "Which language runs on the server (back end)?",
+      "options": [
+        "PHP",
+        "HTML",
+        "CSS",
+        "Bootstrap"
+      ],
+      "answer": 0,
+      "explain": "HTML, CSS and JavaScript run in the browser. PHP runs on the server."
+    },
+    {
+      "id": "wp-wb-08",
+      "q": "A student portal that shows each user their own results is a…",
+      "options": [
+        "Dynamic website",
+        "Static website",
+        "Markup language",
+        "Web browser"
+      ],
+      "answer": 0,
+      "explain": "Dynamic pages are built on the fly by a server program, from a database."
+    },
+    {
+      "id": "wp-wb-09",
+      "q": "The roles of HTML, CSS and JavaScript are…",
+      "options": [
+        "Structure, presentation, behaviour",
+        "Behaviour, structure, presentation",
+        "Presentation, behaviour, structure",
+        "Database, server, browser"
+      ],
+      "answer": 0,
+      "explain": "Skeleton, clothes, muscles."
+    },
+    {
+      "id": "wp-wb-10",
+      "q": "Which is a web server program?",
+      "options": [
+        "Apache",
+        "Chrome",
+        "Notepad++",
+        "MySQL"
+      ],
+      "answer": 0,
+      "explain": "Apache and Nginx serve pages. Chrome is a browser, and MySQL is a database."
+    },
+    {
+      "id": "wp-wb-11",
+      "q": "Which HTTP method is used to send a login form's data?",
+      "options": [
+        "POST",
+        "GET",
+        "DELETE",
+        "FETCH"
+      ],
+      "answer": 0,
+      "explain": "POST sends data in the request body, not in the URL."
+    }
+  ]
+}

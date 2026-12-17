@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="4-variable K-map for the past exam question with five groups: B'D wrapping top to bottom, AB'C, ABC', A'BD' wrapping left to right, and A'CD">
+  <rect width="760" height="400" rx="14" fill="#ffffff"/>
+  <defs>
+    <style>
+      .t { font-size: 17px; font-weight: 700; fill: #4f46e5; text-anchor: middle; }
+      .h { font-size: 15px; font-weight: 700; fill: #1c1d29; text-anchor: middle; font-family: Consolas, monospace; }
+      .v { font-size: 13px; font-weight: 700; fill: #4f46e5; }
+      .one { font-size: 22px; font-weight: 800; fill: #1c1d29; text-anchor: middle; font-family: Consolas, monospace; }
+      .zero { font-size: 20px; fill: #b0b3c6; text-anchor: middle; font-family: Consolas, monospace; }
+      .e { font-size: 16px; fill: #1c1d29; font-family: Consolas, monospace; font-weight: 700; }
+      .k { font-size: 15px; font-family: Consolas, monospace; font-weight: 700; }
+      .s { font-size: 13px; fill: #62647a; }
+      .grid { fill: #f7f7fb; stroke: #1c1d29; stroke-width: 2; }
+      .ln { stroke: #b0b3c6; stroke-width: 1.5; }
+      .loop { fill: none; stroke-width: 3.5; }
+    </style>
+  </defs>
+  <text class="t" x="380" y="30">Past exam question: F = Σm(1, 3, 4, 6, 7, 9, 10, 11, 12, 13)</text>
+  <text class="v" x="315" y="58">CD →</text><text class="v" x="120" y="82">AB ↓</text>
+  <text class="h" x="235" y="82">00</text><text class="h" x="305" y="82">01</text><text class="h" x="375" y="82">11</text><text class="h" x="445" y="82">10</text>
+  <text class="h" x="180" y="124">00</text><text class="h" x="180" y="180">01</text><text class="h" x="180" y="236">11</text><text class="h" x="180" y="292">10</text>
+  <rect class="grid" x="200" y="90" width="280" height="224"/>
+  <path class="ln" d="M270,90 V314 M340,90 V314 M410,90 V314 M200,146 H480 M200,202 H480 M200,258 H480"/>
+
+  <!-- values: rows AB=00,01,11,10 ; cols CD=00,01,11,10 -->
+  <text class="zero" x="235" y="125">0</text><text class="one" x="305" y="126">1</text><text class="one" x="375" y="126">1</text><text class="zero" x="445" y="125">0</text>
+  <text class="one" x="235" y="182">1</text><text class="zero" x="305" y="181">0</text><text class="one" x="375" y="182">1</text><text class="one" x="445" y="182">1</text>
+  <text class="one" x="235" y="238">1</text><text class="one" x="305" y="238">1</text><text class="zero" x="375" y="237">0</text><text class="zero" x="445" y="237">0</text>
+  <text class="zero" x="235" y="293">0</text><text class="one" x="305" y="294">1</text><text class="one" x="375" y="294">1</text><text class="one" x="445" y="294">1</text>
+
+  <!-- 1. B'D : rows 00 & 10, cols 01 & 11 (wraps top-bottom) -->
+  <path class="loop" stroke="#db2777" d="M276,84 V122 Q276,140 294,140 H386 Q404,140 404,122 V84"/>
+  <path class="loop" stroke="#db2777" d="M276,320 V282 Q276,264 294,264 H386 Q404,264 404,282 V320"/>
+  <!-- 2. AB'C : row 10, cols 11 & 10 -->
+  <rect class="loop" stroke="#2563eb" x="349" y="270" width="124" height="38" rx="16"/>
+  <!-- 3. ABC' : row 11, cols 00 & 01 -->
+  <rect class="loop" stroke="#059669" x="207" y="209" width="126" height="42" rx="18"/>
+  <!-- 4. A'BD' : row 01, cols 00 & 10 (wraps left-right) -->
+  <path class="loop" stroke="#d97706" d="M194,153 H246 Q264,153 264,171 V177 Q264,195 246,195 H194"/>
+  <path class="loop" stroke="#d97706" d="M486,153 H434 Q416,153 416,171 V177 Q416,195 434,195 H486"/>
+  <!-- 5. A'CD : rows 00 & 01, col 11 -->
+  <rect class="loop" stroke="#7c3aed" x="354" y="100" width="42" height="94" rx="16"/>
+
+  <text class="k" x="500" y="120" fill="#db2777">B'D</text><text class="s" x="560" y="120">group of 4, wraps top↕bottom</text>
+  <text class="k" x="500" y="150" fill="#2563eb">AB'C</text><text class="s" x="560" y="150">m11 + m10</text>
+  <text class="k" x="500" y="180" fill="#059669">ABC'</text><text class="s" x="560" y="180">m12 + m13</text>
+  <text class="k" x="500" y="210" fill="#d97706">A'BD'</text><text class="s" x="560" y="210">m4 + m6, wraps left↔right</text>
+  <text class="k" x="500" y="240" fill="#7c3aed">A'CD</text><text class="s" x="560" y="240">m3 + m7 (A'BC also works)</text>
+
+  <text class="e" x="380" y="352" text-anchor="middle">F = B'D + AB'C + ABC' + A'BD' + A'CD</text>
+  <text class="s" x="380" y="378" text-anchor="middle">10 minterms × 4 literals = 40 literals → 14 literals: a much smaller circuit.</text>
+</svg>

@@ -1,0 +1,120 @@
+{
+    "title":  "Year-End Adjustments",
+    "questions":  [
+                      {
+                          "id":  "aj-01",
+                          "q":  "An expense **accrued** (still owing) at year end is…",
+                          "options":  [
+                                          "Added to the expense, and shown as a current liability",
+                                          "Deducted from the expense, and shown as a current asset",
+                                          "Ignored",
+                                          "Added to capital"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Accruals concept: it belongs to this year."
+                      },
+                      {
+                          "id":  "aj-02",
+                          "q":  "Rent prepaid ₵100 when the trial balance shows ₵1,100. The rent expense is…",
+                          "options":  [
+                                          "₵1,000 (and ₵100 is a current asset)",
+                                          "₵1,200",
+                                          "₵1,100",
+                                          "₵100"
+                                      ],
+                          "answer":  0,
+                          "explain":  "The part paid for next year is an asset.",
+                          "source":  "WBS 201 Dec 2022 Q1"
+                      },
+                      {
+                          "id":  "aj-03",
+                          "q":  "Receivables ₵3,900, old provision ₵300, new provision 10%. The charge to the income statement is…",
+                          "options":  [
+                                          "₵90",
+                                          "₵390",
+                                          "₵300",
+                                          "₵690"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Only the **increase**: 390 − 300.",
+                          "source":  "WBS 201 Dec 2022 Q1"
+                      },
+                      {
+                          "id":  "aj-04",
+                          "q":  "Motor vehicles cost ₵20,000, 5% straight-line on cost, old accumulated depreciation ₵6,000. What is the NBV?",
+                          "options":  [
+                                          "₵13,000",
+                                          "₵19,000",
+                                          "₵14,000",
+                                          "₵7,000"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Depreciation 1,000 → accumulated 7,000 → NBV 20,000 − 7,000.",
+                          "source":  "WBS 201 Dec 2022 Q1"
+                      },
+                      {
+                          "id":  "aj-05",
+                          "q":  "The proprietor took goods costing ₵150. The adjustment is…",
+                          "options":  [
+                                          "Reduce purchases by 150 and add 150 to drawings",
+                                          "Add 150 to sales",
+                                          "Add 150 to expenses",
+                                          "Reduce capital only"
+                                      ],
+                          "answer":  0,
+                          "explain":  "The goods left the business for private use.",
+                          "source":  "WBS 201 Dec 2022 Q1"
+                      },
+                      {
+                          "id":  "aj-06",
+                          "q":  "Investment income of ₵500 is due but not received. It is…",
+                          "options":  [
+                                          "Added to income and shown as a current asset",
+                                          "Ignored until received",
+                                          "A liability",
+                                          "Deducted from expenses"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Accrued income.",
+                          "source":  "WBS 201 Dec 2022 Q1"
+                      },
+                      {
+                          "id":  "aj-07",
+                          "q":  "Reducing-balance depreciation is calculated on…",
+                          "options":  [
+                                          "The net book value",
+                                          "The original cost every year",
+                                          "The residual value",
+                                          "Sales"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Rate × (cost − accumulated depreciation)."
+                      },
+                      {
+                          "id":  "aj-08",
+                          "q":  "What is SARAKU's net profit?",
+                          "options":  [
+                                          "₵1,140",
+                                          "₵12,300",
+                                          "₵13,970",
+                                          "₵2,190"
+                                      ],
+                          "answer":  0,
+                          "explain":  "GP 12,300 + other income 1,670 − expenses 12,830.",
+                          "source":  "WBS 201 Dec 2022 Q1"
+                      },
+                      {
+                          "id":  "aj-09",
+                          "q":  "What are SARAKU's total drawings after adjustments?",
+                          "options":  [
+                                          "₵2,190",
+                                          "₵1,800",
+                                          "₵1,950",
+                                          "₵2,040"
+                                      ],
+                          "answer":  0,
+                          "explain":  "1,800 + goods 150 + the sister's wages 240.",
+                          "source":  "WBS 201 Dec 2022 Q1"
+                      }
+                  ]
+}

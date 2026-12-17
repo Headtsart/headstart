@@ -1,0 +1,9 @@
+[
+  { "id": "digital-logic", "title": "Digital & Logic Systems Design", "emoji": "🔌", "color": "#4f46e5", "blurb": "How computers think in 1s and 0s: gates, Boolean algebra, circuits.", "ready": true },
+  { "id": "calculus", "title": "Calculus", "emoji": "📈", "color": "#db2777", "blurb": "The maths of change: limits, derivatives and integrals.", "ready": true },
+  { "id": "accounting", "title": "Financial Accounting I", "emoji": "💰", "color": "#059669", "blurb": "The language of business: double entry, cash books and financial statements.", "ready": true },
+  { "id": "python", "title": "Programming with Python", "emoji": "🐍", "color": "#2563eb", "blurb": "Variables, loops, functions, data structures, OOP, files and data analysis, with real Python you can run.", "ready": true },
+  { "id": "web-programming", "title": "Website Programming", "emoji": "🌐", "color": "#ea580c", "blurb": "HTML5, CSS3, Bootstrap, JavaScript, JSON, PHP and MySQL, with live editors on every page.", "ready": true },
+  { "id": "networking", "title": "Network Fundamentals", "emoji": "🛰️", "color": "#0891b2", "blurb": "Topologies, media, the OSI and TCP/IP models, devices, IP addressing and subnetting.", "ready": true },
+  { "id": "communication-skills", "title": "Communication Skills II", "emoji": "🗣️", "color": "#7c3aed", "blurb": "Paragraphs, essays, punctuation, memos and letters, reports, referencing and public speaking.", "ready": true }
+]

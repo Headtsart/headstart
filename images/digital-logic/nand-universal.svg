@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="Building NOT, AND and OR using only NAND gates">
+  <rect width="760" height="400" rx="14" fill="#ffffff"/>
+  <defs>
+    <style>
+      .w { stroke: #1c1d29; stroke-width: 2.5; fill: none; stroke-linejoin: round; }
+      .g { stroke: #1c1d29; stroke-width: 2.5; fill: #eef0ff; }
+      .h { font-size: 17px; font-weight: 700; fill: #4f46e5; }
+      .l { font-size: 15px; font-weight: 600; fill: #1c1d29; }
+      .e { font-size: 15px; fill: #1c1d29; font-family: Consolas, monospace; }
+      .m { font-size: 13px; fill: #62647a; }
+    </style>
+    <!-- NAND: body 0..50 x 0..50, inputs at y=12 and y=38, output at x=60,y=25 -->
+    <g id="nand"><path class="g" d="M0,0 H25 A25,25 0 0 1 25,50 H0 Z"/><circle class="g" cx="55" cy="25" r="5"/></g>
+  </defs>
+
+  <!-- 1. NOT -->
+  <text class="h" x="20" y="35">NOT from 1 NAND</text>
+  <path class="w" d="M60,90 H170 M170,77 V103 M170,77 H200 M170,103 H200 M260,90 H320"/>
+  <circle cx="170" cy="90" r="4" fill="#1c1d29"/>
+  <use href="#nand" x="200" y="65"/>
+  <text class="l" x="40" y="95">A</text><text class="l" x="326" y="95">A'</text>
+  <text class="e" x="440" y="88">(A·A)' = A'</text>
+  <text class="m" x="440" y="108">tie both inputs together</text>
+
+  <!-- 2. AND -->
+  <text class="h" x="20" y="150">AND from 2 NANDs</text>
+  <path class="w" d="M60,177 H200 M60,203 H200 M260,190 H300 M300,177 V203 M300,177 H330 M300,203 H330 M390,190 H420"/>
+  <circle cx="300" cy="190" r="4" fill="#1c1d29"/>
+  <use href="#nand" x="200" y="165"/><use href="#nand" x="330" y="165"/>
+  <text class="l" x="40" y="182">A</text><text class="l" x="40" y="208">B</text>
+  <text class="m" x="262" y="182">(AB)'</text>
+  <text class="l" x="402" y="182">AB</text>
+  <text class="e" x="440" y="188">((AB)')' = AB</text>
+  <text class="m" x="440" y="208">NAND, then flip it back</text>
+
+  <!-- 3. OR -->
+  <text class="h" x="20" y="262">OR from 3 NANDs</text>
+  <path class="w" d="M60,295 H110 M110,282 V308 M110,282 H140 M110,308 H140"/>
+  <path class="w" d="M60,365 H110 M110,352 V378 M110,352 H140 M110,378 H140"/>
+  <circle cx="110" cy="295" r="4" fill="#1c1d29"/><circle cx="110" cy="365" r="4" fill="#1c1d29"/>
+  <use href="#nand" x="140" y="270"/><use href="#nand" x="140" y="340"/>
+  <path class="w" d="M200,295 H250 V317 H290 M200,365 H250 V343 H290 M350,330 H380"/>
+  <use href="#nand" x="290" y="305"/>
+  <text class="l" x="40" y="300">A</text><text class="l" x="40" y="370">B</text>
+  <text class="m" x="206" y="288">A'</text><text class="m" x="206" y="382">B'</text>
+  <text class="l" x="386" y="335">A + B</text>
+  <text class="e" x="440" y="328">(A'·B')' = A + B</text>
+  <text class="m" x="440" y="348">flip both inputs, then NAND (De Morgan)</text>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "title": "Transmission Media & WAN Technologies",
+  "questions": [
+    { "id": "nf-md-01", "q": "Which medium is immune to electromagnetic interference?", "options": ["Fibre optic", "UTP", "Coaxial", "STP"], "answer": 0, "explain": "Fibre carries light, not electricity." },
+    { "id": "nf-md-02", "q": "The maximum length of a twisted-pair Ethernet cable run is about…", "options": ["100 m", "500 m", "2 km", "10 m"], "answer": 0, "explain": "Coax reaches about 500 m, and fibre reaches km (single-mode tens of km)." },
+    { "id": "nf-md-03", "q": "Which connector is used on twisted-pair Ethernet cables?", "options": ["RJ-45", "BNC", "SC", "RJ-11"], "answer": 0, "explain": "BNC is for coax, SC/LC/ST for fibre, and RJ-11 for telephone lines (DSL)." },
+    { "id": "nf-md-04", "q": "Why are the wires in twisted pair twisted?", "options": ["To cancel interference and crosstalk", "To make the cable stronger", "To carry light", "To save copper"], "answer": 0, "explain": "Twisting cancels electromagnetic noise between and around the pairs." },
+    { "id": "nf-md-05", "q": "A crossover cable is used to connect…", "options": ["Two similar devices, e.g. PC to PC", "A PC to a switch", "A switch to a router", "A PC to a printer through a switch"], "answer": 0, "explain": "Straight-through cables connect different devices. Modern Auto-MDIX ports can use either." },
+    { "id": "nf-md-06", "q": "Which fibre type uses a laser and covers the longest distances?", "options": ["Single-mode", "Multimode", "Coaxial", "UTP"], "answer": 0, "explain": "Multimode uses LEDs over shorter distances (up to ~2 km)." },
+    { "id": "nf-md-07", "q": "A walkie-talkie, where both sides can talk but only one at a time, is…", "options": ["Half duplex", "Full duplex", "Simplex", "Multiplex"], "answer": 0, "explain": "Simplex = one way only (TV broadcast). Full duplex = both ways at once (phone call)." },
+    { "id": "nf-md-08", "q": "Which is an unguided (wireless) medium?", "options": ["Microwave", "Coaxial", "Fibre optic", "Twisted pair"], "answer": 0, "explain": "Also radio/Wi-Fi, infrared, satellite, Bluetooth." },
+    { "id": "nf-md-09", "q": "A dedicated, permanent point-to-point WAN connection is a…", "options": ["Leased line", "Circuit-switched dial-up link", "Frame Relay cloud", "Bluetooth link"], "answer": 0, "explain": "Always on and guaranteed, but expensive." },
+    { "id": "nf-md-10", "q": "DSL provides broadband over…", "options": ["Telephone lines", "Cable TV coax", "Satellite", "Power lines"], "answer": 0, "explain": "Cable modems use the cable TV network." },
+    { "id": "nf-md-11", "q": "STP differs from UTP because it…", "options": ["Has a metal shield against interference", "Carries light", "Uses BNC connectors", "Is wireless"], "answer": 0, "explain": "It's better in electrically noisy places, but costs more and is stiffer." },
+    { "id": "nf-md-12", "q": "Which is the most expensive guided medium?", "options": ["Fibre optic", "UTP", "Coaxial", "STP"], "answer": 0, "explain": "Fibre also needs special skills and tools to splice." }
+  ]
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="Two-level AND-OR circuit for the majority function F = AB + AC + BC: three AND gates feed one OR gate">
+  <rect width="760" height="310" rx="14" fill="#ffffff"/>
+  <defs>
+    <style>
+      .w { stroke: #1c1d29; stroke-width: 2.5; fill: none; stroke-linejoin: round; }
+      .g { stroke: #1c1d29; stroke-width: 2.5; fill: #eef0ff; stroke-linejoin: round; }
+      .t { font-size: 17px; font-weight: 700; fill: #4f46e5; text-anchor: middle; }
+      .l { font-size: 16px; font-weight: 700; fill: #1c1d29; text-anchor: middle; }
+      .o { font-size: 14px; font-weight: 600; fill: #db2777; }
+      .s { font-size: 13px; fill: #62647a; text-anchor: middle; }
+      .e { font-size: 16px; fill: #1c1d29; font-family: Consolas, monospace; }
+    </style>
+  </defs>
+  <text class="t" x="380" y="28">SOP = two levels: AND gates, then one OR gate</text>
+
+  <!-- input buses -->
+  <text class="l" x="80" y="58">A</text><text class="l" x="120" y="58">B</text><text class="l" x="160" y="58">C</text>
+  <path class="w" d="M80,65 V260 M120,65 V260 M160,65 V260"/>
+
+  <!-- wires into AND gates -->
+  <path class="w" d="M80,78 H300 M120,102 H300 M80,148 H300 M160,172 H300 M120,218 H300 M160,242 H300"/>
+  <g fill="#1c1d29"><circle cx="80" cy="78" r="4"/><circle cx="120" cy="102" r="4"/><circle cx="80" cy="148" r="4"/><circle cx="160" cy="172" r="4"/><circle cx="120" cy="218" r="4"/><circle cx="160" cy="242" r="4"/></g>
+
+  <!-- AND gates -->
+  <path class="g" d="M300,65 H325 A25,25 0 0 1 325,115 H300 Z"/>
+  <path class="g" d="M300,135 H325 A25,25 0 0 1 325,185 H300 Z"/>
+  <path class="g" d="M300,205 H325 A25,25 0 0 1 325,255 H300 Z"/>
+
+  <!-- AND outputs to OR -->
+  <path class="w" d="M350,90 H420 V140 H488 M350,160 H488 M350,230 H420 V180 H488 M545,160 H610"/>
+  <text class="o" x="358" y="82">AB</text><text class="o" x="358" y="152">AC</text><text class="o" x="358" y="222">BC</text>
+
+  <!-- OR gate -->
+  <path class="g" d="M480,125 Q500,160 480,195 Q520,195 545,160 Q520,125 480,125 Z"/>
+  <text class="l" x="622" y="165" text-anchor="start">F</text>
+  <text class="e" x="580" y="215">F = AB + AC + BC</text>
+  <text class="s" x="660" y="238">"at least 2 of 3 say yes"</text>
+
+  <text class="s" x="325" y="290">Level 1: AND (the products)</text>
+  <text class="s" x="512" y="290">Level 2: OR (the sum)</text>
+</svg>

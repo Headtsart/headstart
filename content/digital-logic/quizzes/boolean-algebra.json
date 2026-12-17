@@ -1,0 +1,130 @@
+{
+  "title": "Boolean Algebra & Logic Gates",
+  "questions": [
+    {
+      "id": "ba-01",
+      "q": "A security light turns on only when it is dark **and** motion is detected. Which gate is this?",
+      "options": ["AND", "OR", "XOR", "NOR"],
+      "answer": 0,
+      "explain": "Both conditions must be true at the same time, so it's **AND**."
+    },
+    {
+      "id": "ba-02",
+      "q": "A staircase light can be switched from upstairs or downstairs: flipping **either** switch changes the light. Which gate describes the light?",
+      "options": ["OR", "XOR", "AND", "NAND"],
+      "answer": 1,
+      "explain": "The light is on when the two switches are in **different** positions. Flipping one switch changes whether they match. 'Output is 1 when inputs differ' is **XOR**."
+    },
+    {
+      "id": "ba-03",
+      "q": "What is `1 + 1` in Boolean algebra?",
+      "options": ["2", "10", "1", "0"],
+      "answer": 2,
+      "explain": "'+' means OR. True OR true is still just true, so **1 + 1 = 1**."
+    },
+    {
+      "id": "ba-04",
+      "q": "A NAND gate has inputs A = 1 and B = 1. What is the output?",
+      "options": ["0", "1"],
+      "answer": 0,
+      "keepOrder": true,
+      "explain": "AND gives 1·1 = 1, and NAND flips it, so the output is **0**. NAND is 0 *only* when all inputs are 1."
+    },
+    {
+      "id": "ba-05",
+      "q": "How many rows does a truth table for a **4-input** NOR gate have?",
+      "options": ["4", "8", "16", "32"],
+      "answer": 2,
+      "explain": "Rows = 2ⁿ = 2⁴ = **16**.",
+      "source": "Like DCIT 203 2020/21 Q1(a)"
+    },
+    {
+      "id": "ba-06",
+      "q": "For a 4-input NOR gate, in how many of the 16 rows is the output 1?",
+      "options": ["1", "4", "15", "16"],
+      "answer": 0,
+      "explain": "NOR is 1 *only* when **all** inputs are 0, so just **one row** (0000)."
+    },
+    {
+      "id": "ba-07",
+      "q": "Using De Morgan's theorem, `(A + B)'` equals:",
+      "options": ["A' + B'", "A'·B'", "A·B", "(A·B)'"],
+      "answer": 1,
+      "explain": "Break the bar, change the sign: the OR becomes AND, so **(A + B)' = A'·B'**. Writing A' + B' is the classic mistake."
+    },
+    {
+      "id": "ba-08",
+      "q": "Simplify `A + AB`.",
+      "options": ["AB", "A + B", "A", "B"],
+      "answer": 2,
+      "explain": "Absorption law: A + AB = A(1 + B) = A·1 = **A**. If A is already true, 'A and B' adds nothing."
+    },
+    {
+      "id": "ba-09",
+      "q": "Simplify `A + A'B`.",
+      "options": ["A", "A + B", "AB", "B"],
+      "answer": 1,
+      "explain": "Redundancy law: A + A'B = (A + A')(A + B) = 1·(A + B) = **A + B**."
+    },
+    {
+      "id": "ba-10",
+      "q": "Simplify `AB + AB'`.",
+      "options": ["A", "B", "1", "AB"],
+      "answer": 0,
+      "explain": "Factor out A: A(B + B') = A·1 = **A**. Whatever B is, the result depends only on A."
+    },
+    {
+      "id": "ba-11",
+      "q": "What is the **dual** of `A + 0 = A`?",
+      "options": ["A · 0 = 0", "A · 1 = A", "A + 1 = 1", "A' + 1 = A"],
+      "answer": 1,
+      "explain": "Swap + ↔ · and 0 ↔ 1: A + 0 = A becomes **A · 1 = A**.",
+      "source": "Like DCIT 203 2020/21 Q3(b)"
+    },
+    {
+      "id": "ba-12",
+      "q": "How do you make a NOT gate from a single NAND gate?",
+      "options": ["Connect one input to 0", "Connect both inputs to A", "Connect one input to A and leave the other empty", "It's impossible"],
+      "answer": 1,
+      "explain": "Tie both inputs together: (A·A)' = (A)' = **A'**.",
+      "source": "Like DCIT 203 2020/21 Q2(a)"
+    },
+    {
+      "id": "ba-13",
+      "q": "Why are NAND and NOR called **universal** gates?",
+      "options": [
+        "They are the fastest gates",
+        "Each one alone can build NOT, AND and OR, and therefore any circuit",
+        "They have the most inputs",
+        "They are used in every country"
+      ],
+      "answer": 1,
+      "explain": "Any Boolean function can be written with NOT, AND and OR. Since NAND (or NOR) alone can make all three, it can make **any** circuit.",
+      "source": "DCIT 203 2020/21 Q2(a)"
+    },
+    {
+      "id": "ba-14",
+      "q": "Using only NAND gates, how many are needed to build an **OR** gate?",
+      "options": ["1", "2", "3", "4"],
+      "answer": 2,
+      "explain": "Two NANDs act as inverters (making A' and B'), then one more NAND gives (A'B')' = A + B by De Morgan. Total: **3**."
+    },
+    {
+      "id": "ba-15",
+      "q": "For `F(X, Y, Z) = (X + Y')(Y + Z)(X' + Z')`, what is F when X = 1, Y = 1, Z = 0?",
+      "options": ["0", "1"],
+      "answer": 1,
+      "keepOrder": true,
+      "explain": "X + Y' = 1 + 0 = 1; Y + Z = 1 + 0 = 1; X' + Z' = 0 + 1 = 1. All three brackets are 1, so **F = 1**.",
+      "source": "DCIT 203 2020/21 Q1(b)"
+    },
+    {
+      "id": "ba-16",
+      "q": "In the proof of `AB'C + A'BC + ABC = AC + BC`, which law lets you write ABC twice?",
+      "options": ["Complement", "Idempotent (X = X + X)", "De Morgan", "Absorption"],
+      "answer": 1,
+      "explain": "The **idempotent law** says X + X = X, so ABC = ABC + ABC. That lets you pair one copy with AB'C and the other with A'BC.",
+      "source": "DCIT 203 2020/21 Q2(b)(iii)"
+    }
+  ]
+}

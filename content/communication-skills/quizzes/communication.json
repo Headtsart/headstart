@@ -1,0 +1,17 @@
+{
+  "title": "Communication Process, Barriers & Planning",
+  "questions": [
+    { "id": "cs-cm-01", "q": "Turning an idea into words, pictures or gestures is called…", "options": ["Encoding", "Decoding", "Feedback", "Noise"], "answer": 0, "explain": "The receiver decodes the message." },
+    { "id": "cs-cm-02", "q": "The receiver's response that shows whether the message was understood is…", "options": ["Feedback", "The channel", "Context", "Encoding"], "answer": 0, "explain": "Without feedback, communication is one-way (linear)." },
+    { "id": "cs-cm-03", "q": "Which model shows both people sending and receiving at the same time?", "options": ["Transactional", "Linear", "Shannon–Weaver one-way", "Hypodermic"], "answer": 0, "explain": "The interactive model takes turns. The transactional model is simultaneous." },
+    { "id": "cs-cm-04", "q": "Using too much technical jargon with a general audience is a barrier relating to the…", "options": ["Message", "Channel", "Context", "Feedback"], "answer": 0, "explain": "The content and wording are unsuitable for the receivers." },
+    { "id": "cs-cm-05", "q": "A poor network connection during a video call is a barrier relating to the…", "options": ["Channel", "Sender", "Message", "Receiver"], "answer": 0, "explain": "Technical faults in the medium." },
+    { "id": "cs-cm-06", "q": "A student who has already decided they dislike the speaker shows a barrier relating to the…", "options": ["Receiver", "Channel", "Message", "Encoding"], "answer": 0, "explain": "Prejudice and selective perception." },
+    { "id": "cs-cm-07", "q": "Tone, pitch, volume and pace of the voice are studied as…", "options": ["Paralanguage", "Proxemics", "Register", "Kinesics"], "answer": 0, "explain": "Paralanguage is how something is said. Proxemics is the use of space." },
+    { "id": "cs-cm-08", "q": "Stating your needs honestly and respectfully, without being passive or aggressive, is…", "options": ["Assertiveness", "Empathy", "Groupthink", "Encoding"], "answer": 0, "explain": "It's a key skill of a competent communicator." },
+    { "id": "cs-cm-09", "q": "Announcing a staff dismissal by SMS ignores which channel criterion?", "options": ["The sensitivity and complexity of the message", "Cost", "Speed", "Audience size"], "answer": 0, "explain": "Sensitive messages need rich, personal channels such as face to face." },
+    { "id": "cs-cm-10", "q": "A SMART objective is…", "options": ["Specific, Measurable, Achievable, Relevant, Time-bound", "Simple, Modern, Accurate, Rapid, Timely", "Strategic, Massive, Ambitious, Realistic, Total", "Short, Memorable, Attractive, Repeated, Targeted"], "answer": 0, "explain": "For example: \"60% awareness among 18–35s in Accra within three months\"." },
+    { "id": "cs-cm-11", "q": "Which step should come FIRST in a communication plan?", "options": ["Situation analysis / background", "Choosing channels", "Evaluation", "Budget"], "answer": 0, "explain": "Understand the situation, then set objectives, audiences, messages, channels, timeline, budget, roles, evaluation." },
+    { "id": "cs-cm-12", "q": "Being able to communicate effectively AND appropriately for the situation is…", "options": ["Communication competence", "Noise", "Paralanguage", "Decoding"], "answer": 0, "explain": "It includes listening, empathy, adaptability, clarity, non-verbal awareness and assertiveness." }
+  ]
+}

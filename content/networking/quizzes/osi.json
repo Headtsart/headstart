@@ -1,0 +1,17 @@
+{
+  "title": "The OSI Model",
+  "questions": [
+    { "id": "nf-os-01", "q": "How many layers does the OSI model have?", "options": ["7", "4", "5", "8"], "answer": 0, "explain": "Application, Presentation, Session, Transport, Network, Data Link, Physical." },
+    { "id": "nf-os-02", "q": "Which layer handles logical (IP) addressing and routing?", "options": ["Network (3)", "Data Link (2)", "Transport (4)", "Session (5)"], "answer": 0, "explain": "Routers work at Layer 3." },
+    { "id": "nf-os-03", "q": "Which layer uses MAC addresses and creates frames?", "options": ["Data Link (2)", "Network (3)", "Physical (1)", "Transport (4)"], "answer": 0, "explain": "Switches work at Layer 2." },
+    { "id": "nf-os-04", "q": "Encryption and compression happen at the…", "options": ["Presentation layer", "Application layer", "Session layer", "Network layer"], "answer": 0, "explain": "Layer 6 handles data representation: translation, encryption, compression." },
+    { "id": "nf-os-05", "q": "The PDU at the Transport layer is called a…", "options": ["Segment", "Packet", "Frame", "Bit"], "answer": 0, "explain": "Data → segment (L4) → packet (L3) → frame (L2) → bits (L1)." },
+    { "id": "nf-os-06", "q": "Which layer provides reliable end-to-end delivery and flow control?", "options": ["Transport", "Network", "Data Link", "Physical"], "answer": 0, "explain": "TCP at Layer 4 acknowledges and re-sends lost segments." },
+    { "id": "nf-os-07", "q": "Which layer opens, manages and closes conversations between applications?", "options": ["Session", "Presentation", "Transport", "Application"], "answer": 0, "explain": "Layer 5: inter-host communication." },
+    { "id": "nf-os-08", "q": "A hub operates at which layer?", "options": ["Physical (1)", "Data Link (2)", "Network (3)", "Transport (4)"], "answer": 0, "explain": "It just repeats signals (bits)." },
+    { "id": "nf-os-09", "q": "Adding a header (and trailer) to data as it moves down the layers is called…", "options": ["Encapsulation", "De-encapsulation", "Routing", "Segmentation only"], "answer": 0, "explain": "The receiver removes the headers on the way up (de-encapsulation)." },
+    { "id": "nf-os-10", "q": "Which is NOT a benefit of a layered model?", "options": ["It makes cables faster", "Reduces complexity", "Standardises interfaces", "Ensures interoperability between vendors"], "answer": 0, "explain": "Also: modular engineering, faster evolution, easier teaching and troubleshooting." },
+    { "id": "nf-os-11", "q": "The two sublayers of the Data Link layer are…", "options": ["LLC and MAC", "TCP and UDP", "IP and ICMP", "Session and Presentation"], "answer": 0, "explain": "LLC talks to the Network layer. MAC handles addressing and media access." },
+    { "id": "nf-os-12", "q": "HTTP, FTP and DNS belong to the…", "options": ["Application layer", "Transport layer", "Network layer", "Physical layer"], "answer": 0, "explain": "Layer 7 provides services that user programs use directly." }
+  ]
+}

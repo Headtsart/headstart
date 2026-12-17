@@ -1,0 +1,142 @@
+{
+  "title": "MySQL & SQL",
+  "questions": [
+    {
+      "id": "wp-sq-01",
+      "q": "Which of these can SQL NOT do?",
+      "options": [
+        "Style a web page",
+        "Retrieve data",
+        "Create new tables",
+        "Set permissions"
+      ],
+      "answer": 0,
+      "explain": "SQL executes queries, retrieves, inserts, updates and deletes data, creates databases, tables and views, and sets permissions.",
+      "source": "WIUC ITW 205, Aug 2021 Q4(a)"
+    },
+    {
+      "id": "wp-sq-02",
+      "q": "What does `AUTO_INCREMENT` do?",
+      "options": [
+        "Gives each new row the next number automatically",
+        "Makes the table grow faster",
+        "Increments every value by 1",
+        "Adds a column automatically"
+      ],
+      "answer": 0,
+      "explain": "Usually used on the primary key: 1, 2, 3…",
+      "source": "WIUC ITW 205, Aug 2021 Q4(b)"
+    },
+    {
+      "id": "wp-sq-03",
+      "q": "A primary key…",
+      "options": [
+        "uniquely identifies each row and can't be NULL",
+        "is the first column",
+        "links to another table",
+        "can repeat"
+      ],
+      "answer": 0,
+      "explain": "A **foreign** key links to another table."
+    },
+    {
+      "id": "wp-sq-04",
+      "q": "Which command retrieves data?",
+      "options": [
+        "SELECT",
+        "INSERT INTO",
+        "UPDATE",
+        "CREATE"
+      ],
+      "answer": 0,
+      "explain": "SELECT reads. INSERT adds. UPDATE changes. DELETE removes.",
+      "source": "WIUC ITW 205, Aug 2021 Q4(c)"
+    },
+    {
+      "id": "wp-sq-05",
+      "q": "`VARCHAR(255)` stores…",
+      "options": [
+        "Text up to 255 characters, using only the space needed",
+        "Exactly 255 characters",
+        "Numbers up to 255",
+        "A date"
+      ],
+      "answer": 0,
+      "explain": "`CHAR(n)` is fixed-length.",
+      "source": "WIUC ITW 205, Aug 2021 Q4(d)"
+    },
+    {
+      "id": "wp-sq-06",
+      "q": "Best data type for money, e.g. 1250.50?",
+      "options": [
+        "DECIMAL(10,2)",
+        "INT",
+        "VARCHAR(10)",
+        "BOOLEAN"
+      ],
+      "answer": 0,
+      "explain": "DECIMAL is exact, while FLOAT can have rounding errors."
+    },
+    {
+      "id": "wp-sq-07",
+      "q": "Which is the correct INSERT?",
+      "options": [
+        "INSERT INTO Customers (CustomerName, City) VALUES ('Makana', 'Accra');",
+        "INSERT Customers VALUES CustomerName='Makana';",
+        "ADD INTO Customers ('Makana', 'Accra');",
+        "INSERT INTO Customers SET ('Makana', 'Accra');"
+      ],
+      "answer": 0,
+      "explain": "`INSERT INTO table (columns) VALUES (values);` with text in single quotes.",
+      "source": "WIUC ITW 205, Aug 2021 Q4(e)"
+    },
+    {
+      "id": "wp-sq-08",
+      "q": "What does `DELETE FROM Students;` (with no WHERE) do?",
+      "options": [
+        "Deletes every row",
+        "Deletes the table structure",
+        "Nothing: WHERE is required",
+        "Deletes the first row"
+      ],
+      "answer": 0,
+      "explain": "Always write a WHERE clause with UPDATE and DELETE."
+    },
+    {
+      "id": "wp-sq-09",
+      "q": "`WHERE Name LIKE 'A%'` matches names that…",
+      "options": [
+        "start with A",
+        "end with A",
+        "contain A",
+        "are exactly 'A%'"
+      ],
+      "answer": 0,
+      "explain": "`%` = any number of characters. `_` = exactly one."
+    },
+    {
+      "id": "wp-sq-10",
+      "q": "Which is a DDL (data definition) command?",
+      "options": [
+        "CREATE TABLE",
+        "SELECT",
+        "INSERT INTO",
+        "UPDATE"
+      ],
+      "answer": 0,
+      "explain": "DDL: CREATE, ALTER, DROP. DML: SELECT, INSERT, UPDATE, DELETE."
+    },
+    {
+      "id": "wp-sq-11",
+      "q": "Why use prepared statements in PHP?",
+      "options": [
+        "To prevent SQL injection",
+        "To make tables bigger",
+        "To style query results",
+        "They're required for SELECT"
+      ],
+      "answer": 0,
+      "explain": "User input is sent separately with `?` placeholders, never mixed into the SQL."
+    }
+  ]
+}

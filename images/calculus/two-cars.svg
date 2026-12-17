@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="Related rates exam question: from the same point one car goes west 50 miles and the other south 120 miles after 2 hours; the distance between them is the hypotenuse, 130 miles">
+  <rect width="760" height="400" rx="14" fill="#ffffff"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#db2777"/></marker></defs>
+  <line x1="520" y1="50" x2="400" y2="50" stroke="#1d4ed8" stroke-width="4"/>
+  <line x1="520" y1="50" x2="520" y2="338" stroke="#059669" stroke-width="4"/>
+  <line x1="400" y1="50" x2="520" y2="338" stroke="#db2777" stroke-width="3.5" stroke-dasharray="9 6"/>
+  <rect x="505" y="50" width="15" height="15" fill="none" stroke="#475569" stroke-width="1.5"/>
+  <circle cx="520" cy="50" r="7" fill="#0f172a"/>
+  <text x="532" y="45" font-size="13" font-weight="700" fill="#0f172a">start</text>
+  <g>
+    <rect x="368" y="38" width="34" height="22" rx="6" fill="#1d4ed8"/><circle cx="376" cy="62" r="4" fill="#0f172a"/><circle cx="394" cy="62" r="4" fill="#0f172a"/>
+    <rect x="509" y="336" width="22" height="34" rx="6" fill="#059669"/><circle cx="507" cy="344" r="4" fill="#0f172a"/><circle cx="507" cy="362" r="4" fill="#0f172a"/>
+  </g>
+  <line x1="365" y1="80" x2="320" y2="80" stroke="#1d4ed8" stroke-width="3" marker-end="url(#a)"/>
+  <text x="300" y="100" font-size="13" font-weight="700" fill="#1d4ed8">west 25 mi/h</text>
+  <line x1="550" y1="330" x2="550" y2="380" stroke="#059669" stroke-width="3" marker-end="url(#a)"/>
+  <text x="560" y="360" font-size="13" font-weight="700" fill="#059669">south 60 mi/h</text>
+  <g font-size="15" font-weight="800">
+    <text x="460" y="35" text-anchor="middle" fill="#1d4ed8">x = 50</text>
+    <text x="540" y="200" fill="#059669">y = 120</text>
+    <text x="400" y="210" text-anchor="end" fill="#db2777">z = 130</text>
+  </g>
+  <g font-size="14" fill="#1c1d29">
+    <text x="30" y="150" font-weight="800" fill="#be185d">After 2 hours</text>
+    <text x="30" y="176">x = 25 × 2 = 50, y = 60 × 2 = 120</text>
+    <text x="30" y="204" font-weight="700" fill="#1c1d29">z² = x² + y²  →  z = 130</text>
+    <text x="30" y="236">d/dt:  2z·dz/dt = 2x·dx/dt + 2y·dy/dt</text>
+    <text x="30" y="262">130·dz/dt = 50(25) + 120(60) = 8450</text>
+    <text x="30" y="292" font-size="16" font-weight="800" fill="#db2777">dz/dt = 65 mi/h</text>
+    <text x="30" y="324" font-size="12.5" fill="#62647a">Draw this picture first, every time.</text>
+  </g>
+</svg>

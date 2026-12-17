@@ -1,0 +1,154 @@
+{
+  "title": "PHP Basics",
+  "questions": [
+    {
+      "id": "wp-ph-01",
+      "q": "Where does PHP code run?",
+      "options": [
+        "On the web server",
+        "In the browser",
+        "In the database",
+        "In the CSS file"
+      ],
+      "answer": 0,
+      "explain": "The browser receives only the HTML that PHP outputs."
+    },
+    {
+      "id": "wp-ph-02",
+      "q": "Which of these can PHP NOT do?",
+      "options": [
+        "Run inside the visitor's browser to animate the page",
+        "Collect form data",
+        "Add, modify and delete database records",
+        "Send and receive cookies"
+      ],
+      "answer": 0,
+      "explain": "That's JavaScript's job. PHP also generates dynamic content, handles files, controls user access and encrypts data.",
+      "source": "WIUC ITW 205, Aug 2021 Q3(a)"
+    },
+    {
+      "id": "wp-ph-03",
+      "q": "A PHP file…",
+      "options": [
+        "can contain text, HTML, CSS, JavaScript and PHP, and is returned to the browser as plain HTML",
+        "contains only PHP code",
+        "is opened directly by double-clicking it",
+        "is sent to the browser unchanged"
+      ],
+      "answer": 0,
+      "explain": "It has the `.php` extension and runs on the server.",
+      "source": "WIUC ITW 205, Aug 2021 Q3(b)"
+    },
+    {
+      "id": "wp-ph-04",
+      "q": "Which is a valid PHP variable name?",
+      "options": [
+        "`$_total`",
+        "`$1total`",
+        "total",
+        "`$total`-marks"
+      ],
+      "answer": 0,
+      "explain": "It must start with `$`, then a letter or underscore, and contain only letters, numbers and `_`.",
+      "source": "WIUC ITW 205, Aug 2021 Q3(c)"
+    },
+    {
+      "id": "wp-ph-05",
+      "q": "Are PHP variable names case-sensitive?",
+      "options": [
+        "Yes: `$age` and `$AGE` are different",
+        "No",
+        "Only inside functions",
+        "Only for arrays"
+      ],
+      "answer": 0,
+      "explain": "Keywords like `echo` are not case-sensitive, but variable names are."
+    },
+    {
+      "id": "wp-ph-06",
+      "q": "Which is NOT a PHP variable scope?",
+      "options": [
+        "Protected",
+        "Local",
+        "Global",
+        "Static"
+      ],
+      "answer": 0,
+      "explain": "The three scopes are local, global and static.",
+      "source": "WIUC ITW 205, Aug 2021 Q3(d)"
+    },
+    {
+      "id": "wp-ph-07",
+      "q": "How does a function use a global variable `$x`?",
+      "options": [
+        "Declare `global $x;` inside the function",
+        "It can use it automatically",
+        "Write `$x->global`",
+        "It's impossible"
+      ],
+      "answer": 0,
+      "explain": "Or use `$GLOBALS['x']`."
+    },
+    {
+      "id": "wp-ph-08",
+      "q": "What does a `static` local variable do?",
+      "options": [
+        "Keeps its value between function calls",
+        "Can never change",
+        "Becomes global",
+        "Is deleted after each line"
+      ],
+      "answer": 0,
+      "explain": "A static counter goes 1, 2, 3 instead of being reset to 1 each call."
+    },
+    {
+      "id": "wp-ph-09",
+      "q": "If an included file is missing, `include` gives…",
+      "options": [
+        "A warning, and the script continues",
+        "A fatal error, and the script stops",
+        "No message at all",
+        "A 404 page"
+      ],
+      "answer": 0,
+      "explain": "`require` gives a fatal error (E_COMPILE_ERROR) and stops the script.",
+      "source": "WIUC ITW 205, Aug 2021 Q3(e)"
+    },
+    {
+      "id": "wp-ph-10",
+      "q": "Which line adds a shared footer to a page?",
+      "options": [
+        "`<?php include 'footer.php'; ?>`",
+        "`<footer src=\"footer.php\">`",
+        "`<?php echo footer.php; ?>`",
+        "`<link href=\"footer.php\">`"
+      ],
+      "answer": 0,
+      "explain": "Place it where the footer should appear, before `</body>`."
+    },
+    {
+      "id": "wp-ph-11",
+      "q": "Which operator joins strings in PHP?",
+      "options": [
+        ". (dot)",
+        "+",
+        "&",
+        "++"
+      ],
+      "answer": 0,
+      "explain": "`\"Total: \" . $sum`. `.=` appends."
+    },
+    {
+      "id": "wp-ph-12",
+      "q": "A form with `method=\"post\"` and an input `name=\"email\"`. How does PHP read it?",
+      "options": [
+        "`$_POST[\"email\"]`",
+        "`$_GET[\"email\"]`",
+        "`$email`",
+        "POST.email"
+      ],
+      "answer": 0,
+      "explain": "The input's `name` is the key in `$_POST`."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "digital-logic",
+  "title": "Digital & Logic Systems Design",
+  "color": "#4f46e5",
+  "description": "Every phone, ATM and laptop is billions of tiny switches doing simple yes/no decisions. This course shows you how those switches are combined to calculate, remember and make decisions.",
+  "outcomes": [
+    "Convert numbers between binary, octal, decimal and hexadecimal",
+    "Read and design circuits using logic gates and truth tables",
+    "Simplify Boolean expressions with algebra, K-maps and the Quine-McCluskey method",
+    "Build combinational circuits: adders, multiplexers, decoders and comparators",
+    "Understand flip-flops, registers and counters, the circuits that remember"
+  ],
+  "topics": [
+    { "id": "number-systems", "title": "Number Systems & Conversions", "summary": "Binary, octal, hex, and converting between them.", "ready": true, "minutes": 30 },
+    { "id": "boolean-algebra", "title": "Boolean Algebra & Logic Gates", "summary": "The 7 gates, truth tables, Boolean laws, De Morgan's theorem, universal gates.", "ready": true, "minutes": 25 },
+    { "id": "sop-pos", "title": "SOP, POS & Canonical Forms", "summary": "Writing any function as minterms or maxterms.", "ready": true, "minutes": 25 },
+    { "id": "kmaps", "title": "Karnaugh Maps", "summary": "Simplifying expressions visually by grouping 1s.", "ready": true, "minutes": 30 },
+    { "id": "quine-mccluskey", "title": "Quine-McCluskey Method", "summary": "A step-by-step table method for simplifying big expressions.", "ready": true, "minutes": 30 },
+    { "id": "combinational", "title": "Combinational Circuits", "summary": "Adders, multiplexers, decoders, encoders and comparators.", "ready": true, "minutes": 30 },
+    { "id": "computer-arithmetic", "title": "Signed Numbers & the ALU", "summary": "Two's complement, overflow, shifts, floating point and how the ALU calculates.", "ready": true, "minutes": 35 },
+    { "id": "sequential", "title": "Flip-Flops, Registers & Counters", "summary": "Circuits with memory, driven by a clock.", "ready": true, "minutes": 30 }
+  ]
+}

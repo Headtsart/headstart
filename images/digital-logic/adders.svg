@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="Half adder: A and B feed an XOR gate giving S and an AND gate giving C. Full adder: a block with inputs A, B, Cin and outputs S and Cout">
+  <rect width="760" height="270" rx="14" fill="#ffffff"/>
+  <defs>
+    <style>
+      .w { stroke: #1c1d29; stroke-width: 2.5; fill: none; stroke-linejoin: round; }
+      .g { stroke: #1c1d29; stroke-width: 2.5; fill: #eef0ff; stroke-linejoin: round; }
+      .t { font-size: 17px; font-weight: 700; fill: #4f46e5; text-anchor: middle; }
+      .l { font-size: 15px; font-weight: 700; fill: #1c1d29; }
+      .e { font-size: 15px; fill: #1c1d29; font-family: Consolas, monospace; }
+      .s { font-size: 13px; fill: #62647a; text-anchor: middle; }
+    </style>
+  </defs>
+  <text class="t" x="190" y="30">Half adder (adds 2 bits)</text>
+  <text class="l" x="40" y="77">A</text><text class="l" x="40" y="103">B</text>
+  <path class="w" d="M60,72 H240 M60,98 H240 M120,72 V162 H240 M150,98 V188 H240 M300,85 H345 M290,175 H345"/>
+  <circle cx="120" cy="72" r="4" fill="#1c1d29"/><circle cx="150" cy="98" r="4" fill="#1c1d29"/>
+  <path class="w" d="M232,60 Q252,85 232,110"/>
+  <path class="g" d="M240,60 Q260,85 240,110 Q275,110 300,85 Q275,60 240,60 Z"/>
+  <path class="g" d="M240,150 H265 A25,25 0 0 1 265,200 H240 Z"/>
+  <text class="e" x="350" y="90">S = A ⊕ B</text>
+  <text class="e" x="350" y="180">C = AB</text>
+  <text class="s" x="190" y="235">S = sum bit, C = carry bit.</text>
+  <text class="s" x="190" y="253">1 + 1 = 10₂ → S = 0, C = 1</text>
+
+  <line x1="455" y1="45" x2="455" y2="245" stroke="#e3e4ee" stroke-width="2"/>
+
+  <text class="t" x="610" y="30">Full adder (adds 3 bits)</text>
+  <rect x="545" y="60" width="120" height="120" rx="12" class="g"/>
+  <text class="l" x="605" y="125" text-anchor="middle">FA</text>
+  <path class="w" d="M495,85 H545 M495,120 H545 M495,155 H545 M665,100 H715 M665,145 H715"/>
+  <text class="l" x="472" y="90">A</text><text class="l" x="472" y="125">B</text><text class="l" x="465" y="160">Cin</text>
+  <text class="l" x="720" y="105">S</text><text class="l" x="720" y="150">Cout</text>
+  <text class="e" x="610" y="215" text-anchor="middle">S = A ⊕ B ⊕ Cin</text>
+  <text class="e" x="610" y="238" text-anchor="middle">Cout = AB + Cin(A ⊕ B)</text>
+  <text class="s" x="610" y="258">Built from 2 half adders + 1 OR gate</text>
+</svg>

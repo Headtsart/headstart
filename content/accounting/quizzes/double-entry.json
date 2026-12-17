@@ -1,0 +1,101 @@
+{
+    "title":  "Double Entry, Journals & the Ledger",
+    "questions":  [
+                      {
+                          "id":  "ad-01",
+                          "q":  "Which accounts are **increased by a debit**?",
+                          "options":  [
+                                          "Expenses, assets and drawings",
+                                          "Liabilities, income and capital",
+                                          "Only cash",
+                                          "Sales and capital"
+                                      ],
+                          "answer":  0,
+                          "explain":  "DEAD CLIC: Debit Expenses Assets Drawings."
+                      },
+                      {
+                          "id":  "ad-02",
+                          "q":  "Goods sold on credit to Esi. The double entry is…",
+                          "options":  [
+                                          "Dr Esi, Cr Sales",
+                                          "Dr Sales, Cr Esi",
+                                          "Dr Cash, Cr Sales",
+                                          "Dr Purchases, Cr Esi"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Esi (receivable) is an asset ↑. Sales (income) ↑."
+                      },
+                      {
+                          "id":  "ad-03",
+                          "q":  "Paid wages by cheque. The double entry is…",
+                          "options":  [
+                                          "Dr Wages, Cr Bank",
+                                          "Dr Bank, Cr Wages",
+                                          "Dr Wages, Cr Capital",
+                                          "Dr Cash, Cr Wages"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Expense ↑ (debit), asset ↓ (credit)."
+                      },
+                      {
+                          "id":  "ad-04",
+                          "q":  "Paid a supplier (Kofi Ltd) in cash. The double entry is…",
+                          "options":  [
+                                          "Dr Kofi Ltd, Cr Cash",
+                                          "Dr Cash, Cr Kofi Ltd",
+                                          "Dr Purchases, Cr Cash",
+                                          "Dr Kofi Ltd, Cr Purchases"
+                                      ],
+                          "answer":  0,
+                          "explain":  "A liability ↓ is a debit. Cash ↓ is a credit."
+                      },
+                      {
+                          "id":  "ad-05",
+                          "q":  "Which book records **credit sales**?",
+                          "options":  [
+                                          "Sales day book",
+                                          "Purchases day book",
+                                          "Cash book",
+                                          "General journal"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Credit sales come from sales invoices."
+                      },
+                      {
+                          "id":  "ad-06",
+                          "q":  "Buying a laptop **on credit** for office use is first recorded in…",
+                          "options":  [
+                                          "The general journal",
+                                          "The purchases day book",
+                                          "The sales day book",
+                                          "The petty cash book"
+                                      ],
+                          "answer":  0,
+                          "explain":  "The purchases day book is only for goods bought for resale."
+                      },
+                      {
+                          "id":  "ad-07",
+                          "q":  "When balancing an account, the balance b/d is placed…",
+                          "options":  [
+                                          "On the opposite side to the balance c/d",
+                                          "On the same side as the balance c/d",
+                                          "In the trial balance only",
+                                          "Nowhere"
+                                      ],
+                          "answer":  0,
+                          "explain":  "C/d goes on the smaller side. B/d comes down on the other side."
+                      },
+                      {
+                          "id":  "ad-08",
+                          "q":  "Which discount is **never recorded** in the books?",
+                          "options":  [
+                                          "Trade discount",
+                                          "Discount allowed",
+                                          "Discount received",
+                                          "Cash discount"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Trade discount is deducted on the invoice. Only the net amount is recorded."
+                      }
+                  ]
+}

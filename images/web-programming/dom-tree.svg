@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="The DOM tree of a simple page: html contains head and body; head contains title; body contains h1, p and img">
+  <rect width="760" height="330" rx="14" fill="#ffffff"/>
+  <g stroke="#94a3b8" stroke-width="2.5">
+    <line x1="380" y1="70" x2="200" y2="125"/><line x1="380" y1="70" x2="560" y2="125"/>
+    <line x1="200" y1="160" x2="200" y2="210"/>
+    <line x1="560" y1="160" x2="430" y2="210"/><line x1="560" y1="160" x2="560" y2="210"/><line x1="560" y1="160" x2="690" y2="210"/>
+    <line x1="560" y1="245" x2="560" y2="275"/>
+  </g>
+  <g font-family="Consolas, ui-monospace, monospace" font-size="16" font-weight="700" text-anchor="middle">
+    <rect x="320" y="35" width="120" height="36" rx="8" fill="#fed7aa" stroke="#ea580c" stroke-width="2"/><text x="380" y="59" fill="#9a3412">html</text>
+    <rect x="140" y="125" width="120" height="36" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/><text x="200" y="149" fill="#1c1d29">head</text>
+    <rect x="500" y="125" width="120" height="36" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/><text x="560" y="149" fill="#1c1d29">body</text>
+    <rect x="140" y="210" width="120" height="36" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="2"/><text x="200" y="234" fill="#1c1d29">title</text>
+    <rect x="380" y="210" width="100" height="36" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="430" y="234" fill="#1e3a8a">h1</text>
+    <rect x="510" y="210" width="100" height="36" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="560" y="234" fill="#1e3a8a">p</text>
+    <rect x="640" y="210" width="100" height="36" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="690" y="234" fill="#1e3a8a">img</text>
+  </g>
+  <g font-size="12.5" fill="#62647a" text-anchor="middle">
+    <text x="200" y="270">"My page"</text>
+    <text x="560" y="292">"Hello" (text)</text>
+    <text x="690" y="270">id="pic"</text>
+  </g>
+  <text x="30" y="300" font-size="13" fill="#1c1d29"><tspan font-weight="700">JavaScript</tspan> finds a node, e.g. <tspan font-family="Consolas, monospace">document.getElementById("pic")</tspan>,</text>
+  <text x="30" y="320" font-size="13" fill="#1c1d29">then changes it: <tspan font-family="Consolas, monospace">.src = "bulb-on.svg"</tspan>, and the page updates.</text>
+</svg>

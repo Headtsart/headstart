@@ -1,0 +1,15 @@
+{
+  "title": "Memos & Business Letters",
+  "questions": [
+    { "id": "cs-ml-01", "q": "A memo is mainly used for communication…", "options": ["Within an organisation", "With customers outside the organisation", "With foreign governments", "Between friends"], "answer": 0, "explain": "Business letters go outside the organisation." },
+    { "id": "cs-ml-02", "q": "Which does a memo normally NOT have?", "options": ["A salutation (\"Dear…\") and complimentary close (\"Yours faithfully\")", "A TO line", "A SUBJECT line", "A date"], "answer": 0, "explain": "Memos use the TO/FROM/CC/DATE/SUBJECT block instead." },
+    { "id": "cs-ml-03", "q": "In a memo, \"CC\" shows…", "options": ["Who receives a copy", "Who wrote the memo", "The subject", "The company's address"], "answer": 0, "explain": "For example, CC: Dean of Students." },
+    { "id": "cs-ml-04", "q": "A letter beginning \"Dear Sir/Madam\" should end with…", "options": ["Yours faithfully,", "Yours sincerely,", "Yours lovingly,", "Bye,"], "answer": 0, "explain": "\"Yours sincerely\" is used when you address the person by name." },
+    { "id": "cs-ml-05", "q": "In a formal letter, the inside address is…", "options": ["The recipient's name, title and address", "The sender's address", "The company's email", "The subject heading"], "answer": 0, "explain": "It goes on the left, below the date." },
+    { "id": "cs-ml-06", "q": "Which is a SIMILARITY between a memo and a business letter?", "options": ["Both are formal written records with a clear purpose and subject", "Both use \"Dear Sir\"", "Both are only sent outside the organisation", "Both have no date"], "answer": 0, "explain": "Both are formal, dated, organised and kept as records." },
+    { "id": "cs-ml-07", "q": "Which is a DIFFERENCE between a memo and a business letter?", "options": ["Memos are internal; letters are mainly external", "Memos are always longer", "Letters never have a subject line", "Memos must be handwritten"], "answer": 0, "explain": "Also the format (heading block vs addresses and salutation), and the signature (initials vs full signature)." },
+    { "id": "cs-ml-08", "q": "Which is the best memo subject line?", "options": ["CONSEQUENCES OF EXAMINATION MALPRACTICE", "Exams", "Hello everyone", "Important!!!"], "answer": 0, "explain": "Specific and clear, so readers know the content at a glance." },
+    { "id": "cs-ml-09", "q": "Instead of a signature at the end, a memo writer usually…", "options": ["Writes their initials beside the FROM line", "Leaves it unsigned", "Signs \"Yours faithfully\"", "Stamps the company seal"], "answer": 0, "explain": "Initials authenticate the memo." },
+    { "id": "cs-ml-10", "q": "The best first paragraph of a memo…", "options": ["States its purpose directly", "Greets the reader warmly", "Tells a long story", "Lists the references"], "answer": 0, "explain": "Purpose first, then details, then the action required." }
+  ]
+}

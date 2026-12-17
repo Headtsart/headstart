@@ -1,0 +1,24 @@
+{
+  "id": "calculus",
+  "title": "Calculus",
+  "color": "#db2777",
+  "description": "Calculus is the maths of change: how fast things grow, move, fill up or run out. Speed, interest, population, the slope of a road, water draining from a tank: if something changes, calculus describes it.",
+  "outcomes": [
+    "Evaluate limits, including tricky 0/0 cases, limits at infinity and trig limits",
+    "Find derivatives from first principles and with the differentiation rules",
+    "Use implicit and logarithmic differentiation, and find tangent lines",
+    "Solve rate-of-change, motion and related-rates problems",
+    "Find maximum and minimum values, and where a curve rises, falls and bends",
+    "Evaluate indefinite and definite integrals, and use them for net change and area"
+  ],
+  "topics": [
+    { "id": "limits", "title": "Limits & Continuity", "summary": "What happens as x gets closer and closer to a value, and when graphs have no breaks.", "ready": true, "minutes": 35 },
+    { "id": "derivative", "title": "The Derivative from First Principles", "summary": "Slope of a curve, instantaneous speed, and the limit definition of f′(x).", "ready": true, "minutes": 30 },
+    { "id": "rules", "title": "Differentiation Rules", "summary": "Power, product, quotient and chain rules; exponential, log and trig derivatives.", "ready": true, "minutes": 35 },
+    { "id": "implicit", "title": "Implicit & Logarithmic Differentiation", "summary": "Tangent lines to curves like x² + y² = 25, second derivatives, and functions like x^x.", "ready": true, "minutes": 35 },
+    { "id": "rates", "title": "Rates of Change, Motion & Related Rates", "summary": "Velocity, acceleration, and how fast one quantity changes when another does.", "ready": true, "minutes": 25 },
+    { "id": "extrema", "title": "Maxima, Minima & Curve Shape", "summary": "Critical numbers, increasing/decreasing, concavity and inflection points.", "ready": true, "minutes": 30 },
+    { "id": "integration", "title": "Integration & Antiderivatives", "summary": "Reversing differentiation: basic integrals and substitution.", "ready": true, "minutes": 25 },
+    { "id": "definite", "title": "Definite Integrals & Net Change", "summary": "The Fundamental Theorem, area under a curve, displacement and total change.", "ready": true, "minutes": 30 }
+  ]
+}

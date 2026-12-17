@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="Paragraph structure: the topic sentence is supported by major support sentences, each of which may have minor support sentences, and a summary sentence closes the paragraph">
+  <rect width="760" height="330" rx="14" fill="#ffffff"/>
+  <g stroke="#94a3b8" stroke-width="2.5">
+    <line x1="380" y1="72" x2="140" y2="118"/><line x1="380" y1="72" x2="380" y2="118"/><line x1="380" y1="72" x2="620" y2="118"/>
+    <line x1="140" y1="156" x2="85" y2="200"/><line x1="140" y1="156" x2="195" y2="200"/>
+    <line x1="620" y1="156" x2="620" y2="200"/>
+  </g>
+  <g text-anchor="middle">
+    <rect x="230" y="28" width="300" height="44" rx="10" fill="#7c3aed"/>
+    <text x="380" y="50" font-size="15" font-weight="800" fill="#ffffff">TOPIC SENTENCE</text><text x="380" y="66" font-size="11.5" fill="#ede9fe">the controlling idea</text>
+    <rect x="60" y="118" width="160" height="38" rx="9" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2"/><text x="140" y="142" font-size="14" font-weight="700" fill="#4c1d95">Major support 1</text>
+    <rect x="300" y="118" width="160" height="38" rx="9" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2"/><text x="380" y="142" font-size="14" font-weight="700" fill="#4c1d95">Major support 2</text>
+    <rect x="540" y="118" width="160" height="38" rx="9" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2"/><text x="620" y="142" font-size="14" font-weight="700" fill="#4c1d95">Major support 3</text>
+    <rect x="30" y="200" width="110" height="34" rx="8" fill="#f5f3ff" stroke="#a78bfa" stroke-width="1.5"/><text x="85" y="222" font-size="12.5" fill="#4c1d95">minor detail</text>
+    <rect x="150" y="200" width="110" height="34" rx="8" fill="#f5f3ff" stroke="#a78bfa" stroke-width="1.5"/><text x="205" y="222" font-size="12.5" fill="#4c1d95">minor detail</text>
+    <rect x="565" y="200" width="110" height="34" rx="8" fill="#f5f3ff" stroke="#a78bfa" stroke-width="1.5"/><text x="620" y="222" font-size="12.5" fill="#4c1d95">minor detail</text>
+    <rect x="230" y="262" width="300" height="44" rx="10" fill="#4c1d95"/>
+    <text x="380" y="284" font-size="15" font-weight="800" fill="#ffffff">SUMMARY SENTENCE</text><text x="380" y="300" font-size="11.5" fill="#ede9fe">restates the controlling idea</text>
+  </g>
+  <text x="380" y="190" text-anchor="middle" font-size="11.5" fill="#62647a">(not every major needs a minor)</text>
+  <text x="725" y="142" font-size="11" fill="#62647a" text-anchor="end"></text>
+</svg>

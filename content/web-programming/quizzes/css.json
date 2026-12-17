@@ -1,0 +1,154 @@
+{
+  "title": "CSS Fundamentals",
+  "questions": [
+    {
+      "id": "wp-cs-01",
+      "q": "In `h1 { color: blue; }`, what is `h1`?",
+      "options": [
+        "The selector",
+        "The property",
+        "The value",
+        "The declaration"
+      ],
+      "answer": 0,
+      "explain": "Selector `{ property: value; }`. `color: blue;` is the declaration.",
+      "source": "WIUC ITW 205, Aug 2021 Q2(a)"
+    },
+    {
+      "id": "wp-cs-02",
+      "q": "Which is NOT one of the 3 ways to add CSS?",
+      "options": [
+        "Compiled",
+        "Inline",
+        "Internal",
+        "External"
+      ],
+      "answer": 0,
+      "explain": "Inline (`style=\"\"`), internal (`<style>` in the head), external (a `.css` file linked with `<link>`).",
+      "source": "WIUC ITW 205, Aug 2021 Q2(b)"
+    },
+    {
+      "id": "wp-cs-03",
+      "q": "Which type of CSS can style many pages from one file?",
+      "options": [
+        "External",
+        "Inline",
+        "Internal",
+        "Embedded"
+      ],
+      "answer": 0,
+      "explain": "`<link rel=\"stylesheet\" href=\"style.css\">` on every page."
+    },
+    {
+      "id": "wp-cs-04",
+      "q": "Which is NOT one of the 5 categories of CSS selectors?",
+      "options": [
+        "Variable selectors",
+        "Combinator selectors",
+        "Pseudo-class selectors",
+        "Attribute selectors"
+      ],
+      "answer": 0,
+      "explain": "The five are simple, combinator, pseudo-class, pseudo-element and attribute.",
+      "source": "WIUC ITW 205, Aug 2021 Q2(c)"
+    },
+    {
+      "id": "wp-cs-05",
+      "q": "Which selector matches every element with `class=\"price\"`?",
+      "options": [
+        ".price",
+        "#price",
+        "price",
+        "*price"
+      ],
+      "answer": 0,
+      "explain": "`.` = class, `#` = id."
+    },
+    {
+      "id": "wp-cs-06",
+      "q": "Which sets the body text colour to green?",
+      "options": [
+        "body { color: green; }",
+        "body { font-color: green; }",
+        "body { text-color: green; }",
+        "body { background: green; }"
+      ],
+      "answer": 0,
+      "explain": "The text colour property is just `color`.",
+      "source": "WIUC ITW 205, Aug 2021 Q2(d)"
+    },
+    {
+      "id": "wp-cs-07",
+      "q": "What is the correct order of the 4 link states?",
+      "options": [
+        ":link, :visited, :hover, :active",
+        ":hover, :link, :active, :visited",
+        ":active, :hover, :visited, :link",
+        ":link, :hover, :visited, :active"
+      ],
+      "answer": 0,
+      "explain": "LoVe HAte: link, visited, hover, active. `:hover` must come after `:link`/`:visited`, and `:active` after `:hover`.",
+      "source": "WIUC ITW 205, Aug 2021 Q2(e)"
+    },
+    {
+      "id": "wp-cs-08",
+      "q": "Which link state applies while the mouse is over the link?",
+      "options": [
+        ":hover",
+        ":active",
+        ":visited",
+        ":focus-link"
+      ],
+      "answer": 0,
+      "explain": "`:active` is the moment of clicking. `:visited` is a link already followed."
+    },
+    {
+      "id": "wp-cs-09",
+      "q": "`div > p` selects…",
+      "options": [
+        "p elements that are direct children of a div",
+        "every p anywhere inside a div",
+        "the first p after a div",
+        "divs inside p"
+      ],
+      "answer": 0,
+      "explain": "`>` is the child combinator. A space is the descendant combinator (any depth)."
+    },
+    {
+      "id": "wp-cs-10",
+      "q": "`p::first-letter` is an example of a…",
+      "options": [
+        "Pseudo-element selector",
+        "Pseudo-class selector",
+        "Attribute selector",
+        "Combinator"
+      ],
+      "answer": 0,
+      "explain": "Pseudo-elements (`::`) style a **part** of an element. Pseudo-classes (`:`) style a **state**."
+    },
+    {
+      "id": "wp-cs-11",
+      "q": "An element has an internal rule `p { color: blue }` and `style=\"color: red\"`. What colour is it?",
+      "options": [
+        "Red",
+        "Blue",
+        "Purple",
+        "Black"
+      ],
+      "answer": 0,
+      "explain": "Inline styles win in the cascade."
+    },
+    {
+      "id": "wp-cs-12",
+      "q": "Why list `font-family: Arial, Helvetica, sans-serif`?",
+      "options": [
+        "Fallbacks: if Arial isn't available, try the next",
+        "To mix three fonts together",
+        "To use Arial for headings, Helvetica for text",
+        "It's required syntax"
+      ],
+      "answer": 0,
+      "explain": "The browser uses the first font in the list that the computer has."
+    }
+  ]
+}

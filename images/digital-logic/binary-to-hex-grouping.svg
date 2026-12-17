@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="Converting 1011001110.011011101 binary to hexadecimal by grouping bits in fours from the point: 0010 1100 1110 . 0110 1110 1000 gives 2CE.6E8">
+  <rect width="760" height="260" rx="14" fill="#ffffff"/>
+  <defs>
+    <style>
+      .t { font-size: 17px; font-weight: 700; fill: #4f46e5; text-anchor: middle; }
+      .b { font-size: 24px; font-weight: 700; fill: #1c1d29; text-anchor: middle; font-family: Consolas, monospace; letter-spacing: 2px; }
+      .pad { fill: #b0b3c6; }
+      .h { font-size: 32px; font-weight: 800; fill: #db2777; text-anchor: middle; font-family: Consolas, monospace; }
+      .s { font-size: 13px; fill: #62647a; text-anchor: middle; }
+      .m { font-size: 17px; fill: #1c1d29; text-anchor: middle; font-family: Consolas, monospace; }
+      .box { fill: #eef0ff; stroke: #4f46e5; stroke-width: 2; }
+      .arr { stroke: #62647a; stroke-width: 2; }
+    </style>
+    <marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#62647a"/></marker>
+  </defs>
+
+  <text class="t" x="380" y="30">Binary → Hex: group the bits in 4s, starting from the point</text>
+  <text class="s" x="230" y="54">← whole part: group leftwards</text>
+  <text class="s" x="540" y="54">fraction part: group rightwards →</text>
+
+  <rect class="box" x="65" y="68" width="90" height="46" rx="8"/><text class="b" x="110" y="100"><tspan class="pad">00</tspan>10</text>
+  <rect class="box" x="167" y="68" width="90" height="46" rx="8"/><text class="b" x="212" y="100">1100</text>
+  <rect class="box" x="269" y="68" width="90" height="46" rx="8"/><text class="b" x="314" y="100">1110</text>
+  <text class="h" x="374" y="104">.</text>
+  <rect class="box" x="389" y="68" width="90" height="46" rx="8"/><text class="b" x="434" y="100">0110</text>
+  <rect class="box" x="491" y="68" width="90" height="46" rx="8"/><text class="b" x="536" y="100">1110</text>
+  <rect class="box" x="593" y="68" width="90" height="46" rx="8"/><text class="b" x="638" y="100">1<tspan class="pad">000</tspan></text>
+
+  <g class="arr" marker-end="url(#ah)">
+    <line x1="110" y1="120" x2="110" y2="146"/><line x1="212" y1="120" x2="212" y2="146"/><line x1="314" y1="120" x2="314" y2="146"/>
+    <line x1="434" y1="120" x2="434" y2="146"/><line x1="536" y1="120" x2="536" y2="146"/><line x1="638" y1="120" x2="638" y2="146"/>
+  </g>
+  <text class="h" x="110" y="184">2</text><text class="h" x="212" y="184">C</text><text class="h" x="314" y="184">E</text>
+  <text class="h" x="374" y="184">.</text>
+  <text class="h" x="434" y="184">6</text><text class="h" x="536" y="184">E</text><text class="h" x="638" y="184">8</text>
+
+  <text class="m" x="380" y="222">1011001110.011011101₂ = 2CE.6E8₁₆</text>
+  <text class="s" x="380" y="246"><tspan fill="#9a9db3" font-weight="700">Grey</tspan> = zeros added to fill a group: on the far LEFT of the whole part, on the far RIGHT of the fraction.</text>
+</svg>

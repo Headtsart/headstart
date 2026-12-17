@@ -1,0 +1,129 @@
+{
+  "title": "Bootstrap",
+  "questions": [
+    {
+      "id": "wp-bs-01",
+      "q": "Which container is always 100% of the screen width?",
+      "options": [
+        ".container-fluid",
+        ".container",
+        ".container-full",
+        ".row"
+      ],
+      "answer": 0,
+      "explain": "`.container` has a fixed maximum width that changes at each breakpoint.",
+      "source": "WIUC ITW 205, Aug 2021 Q6(a)"
+    },
+    {
+      "id": "wp-bs-02",
+      "q": "How do `.container` widths behave?",
+      "options": [
+        "Fixed width that jumps at each breakpoint, centred",
+        "Always 100% wide",
+        "Always 960px",
+        "They follow the text length"
+      ],
+      "answer": 0,
+      "explain": "Up to 540, 720, 960, 1140px as the screen grows.",
+      "source": "WIUC ITW 205, Aug 2021 Q6(a)"
+    },
+    {
+      "id": "wp-bs-03",
+      "q": "How many columns does a Bootstrap row have?",
+      "options": [
+        "12",
+        "10",
+        "16",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "Column numbers in a row should add up to 12."
+    },
+    {
+      "id": "wp-bs-04",
+      "q": "Which is NOT one of the 5 Bootstrap 4 grid classes?",
+      "options": [
+        ".col-xxs-",
+        ".col-sm-",
+        ".col-md-",
+        ".col-xl-"
+      ],
+      "answer": 0,
+      "explain": "The five are `.col-`, `.col-sm-`, `.col-md-`, `.col-lg-` and `.col-xl-`.",
+      "source": "WIUC ITW 205, Aug 2021 Q6(b)"
+    },
+    {
+      "id": "wp-bs-05",
+      "q": "`.col-md-` applies from which screen width?",
+      "options": [
+        "768px and up",
+        "576px and up",
+        "992px and up",
+        "1200px and up"
+      ],
+      "answer": 0,
+      "explain": "sm 576, md 768, lg 992, xl 1200."
+    },
+    {
+      "id": "wp-bs-06",
+      "q": "What happens to `.col-md-4` columns on a 400px phone?",
+      "options": [
+        "They stack, each 100% wide",
+        "They stay a third wide",
+        "They disappear",
+        "They become 4px wide"
+      ],
+      "answer": 0,
+      "explain": "Below their breakpoint, columns stack vertically."
+    },
+    {
+      "id": "wp-bs-07",
+      "q": "Which is a grid rule?",
+      "options": [
+        "Only columns may be immediate children of rows",
+        "Rows go inside columns",
+        "Content goes directly in rows",
+        "Containers go inside columns"
+      ],
+      "answer": 0,
+      "explain": "Container → row → columns → content.",
+      "source": "WIUC ITW 205, Aug 2021 Q6(c)"
+    },
+    {
+      "id": "wp-bs-08",
+      "q": "Three equal columns on small screens and up:",
+      "options": [
+        "three .col-sm-4",
+        "three .col-sm-3",
+        "three .col-sm-12",
+        "one .col-sm-3x"
+      ],
+      "answer": 0,
+      "explain": "4 + 4 + 4 = 12."
+    },
+    {
+      "id": "wp-bs-09",
+      "q": "Which class gives a blue primary button?",
+      "options": [
+        "btn btn-primary",
+        "button-blue",
+        "btn-blue primary",
+        "bs-button"
+      ],
+      "answer": 0,
+      "explain": "Also `btn-success` (green), `btn-danger` (red), `btn-outline-*`."
+    },
+    {
+      "id": "wp-bs-10",
+      "q": "How is Bootstrap usually added to a page?",
+      "options": [
+        "A `<link>` to its CSS on a CDN",
+        "It's built into every browser",
+        "With `<bootstrap>` tags",
+        "By installing PHP"
+      ],
+      "answer": 0,
+      "explain": "`<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css\">`"
+    }
+  ]
+}

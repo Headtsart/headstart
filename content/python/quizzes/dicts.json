@@ -1,0 +1,15 @@
+{
+  "title": "Dictionaries, Sets & Comprehensions",
+  "questions": [
+    { "id": "py-di-01", "q": "Which statement about dictionary keys is true?", "options": ["Keys must be unique", "Keys must be strings", "Keys must be lists", "Keys are numbered by position automatically"], "answer": 0, "explain": "Keys are unique (and immutable). They can be strings, numbers or tuples, but not lists.", "source": "APU Programming with Python, Final Q1(m)" },
+    { "id": "py-di-02", "q": "`d = {\"a\": 1}`. What does `d.get(\"b\")` return?", "options": ["None", "KeyError", "0", "\"b\""], "answer": 0, "explain": "`get()` returns `None` (or your default) for a missing key. `d[\"b\"]` would raise a KeyError." },
+    { "id": "py-di-03", "q": "`d = {\"a\": 1}`, then `d[\"a\"] = 5`. What is d?", "options": ["{'a': 5}", "{'a': 1, 'a': 5}", "{'a': [1, 5]}", "Error: duplicate key"], "answer": 0, "explain": "Assigning to an existing key **replaces** the value. Keys are unique." },
+    { "id": "py-di-04", "q": "Which loop gives you both the key and the value?", "options": ["for k, v in d.items():", "for k, v in d:", "for k, v in d.keys():", "for k, v in d.values():"], "answer": 0, "explain": "`.items()` gives (key, value) pairs, which unpack into k and v." },
+    { "id": "py-di-05", "q": "What is `len(set([1, 2, 2, 3, 3, 3]))`?", "options": ["3", "6", "2", "1"], "answer": 0, "explain": "A set keeps only **unique** values: {1, 2, 3}." },
+    { "id": "py-di-06", "q": "What does `[n * 2 for n in range(4)]` give?", "options": ["[0, 2, 4, 6]", "[2, 4, 6, 8]", "[0, 1, 2, 3]", "[0, 2, 4, 6, 8]"], "answer": 0, "explain": "n = 0, 1, 2, 3, each doubled." },
+    { "id": "py-di-07", "q": "`{}` creates an empty…", "options": ["Dictionary", "Set", "List", "Tuple"], "answer": 0, "explain": "Use `set()` for an empty set." },
+    { "id": "py-di-08", "q": "`a = {1, 2, 3}`, `b = {2, 3, 4}`. What is `a & b`?", "options": ["{2, 3}", "{1, 2, 3, 4}", "{1}", "{4}"], "answer": 0, "explain": "`&` is intersection: items in **both** sets." },
+    { "id": "py-di-09", "q": "`animals` is a list of dictionaries with a 'name' key. Which prints each name?", "options": ["for a in animals: print(a[\"name\"])", "for a in animals: print(animals[\"name\"])", "print(animals.name)", "for name in animals.keys(): print(name)"], "answer": 0, "explain": "Each loop variable is one whole dictionary, so index it by key.", "source": "APU Programming with Python, Final Q3(b)" },
+    { "id": "py-di-10", "q": "Which can **not** be a dictionary key?", "options": ["[1, 2]", "\"name\"", "42", "(1, 2)"], "answer": 0, "explain": "Keys must be immutable. Lists are mutable, so they can't be keys. A tuple can." }
+  ]
+}

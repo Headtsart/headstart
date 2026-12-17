@@ -1,0 +1,27 @@
+{
+  "id": "communication-skills",
+  "title": "Communication Skills II",
+  "color": "#7c3aed",
+  "description": "University and work both run on writing and speaking: assignments, essays, memos, letters, reports, presentations. This course takes you from the paragraph to the full essay, through style and punctuation, to the formal documents of working life and correct referencing, and finishes with how communication works and how to speak in public. It follows the WIUC Communication Skills II (WGS 128) exam closely.",
+  "outcomes": [
+    "Write paragraphs with a clear topic sentence, major and minor support, unity, completeness, coherence and order",
+    "Plan and write academic essays of different types with a strong thesis statement",
+    "Use appropriate register, correct spelling and correct punctuation, and edit your own work",
+    "Write memos and business letters in the correct format, and explain how they differ",
+    "Structure a formal report from title page to appendices",
+    "Cite and reference sources correctly in APA and Harvard style and avoid plagiarism",
+    "Explain the communication process, its barriers and the skills of a competent communicator",
+    "Plan and deliver a speech or presentation and facilitate small group communication"
+  ],
+  "topics": [
+    { "id": "paragraph", "title": "The Paragraph: Topic Sentence & Support", "summary": "Controlling idea, topic sentence, major and minor support, summary sentence, topic sentence vs thesis.", "ready": true, "minutes": 25 },
+    { "id": "good-paragraph", "title": "Qualities & Development of a Good Paragraph", "summary": "Unity, completeness, coherence, order, transitions, and 9 methods of development.", "ready": true, "minutes": 25 },
+    { "id": "essay", "title": "Writing the Essay", "summary": "Planning and outlining, introductions and thesis statements, the four types of essay, question words.", "ready": true, "minutes": 25 },
+    { "id": "style", "title": "Style: Register, Spelling, Punctuation & Editing", "summary": "Word families, spelling rules, confusing words, every punctuation mark, and an editing checklist.", "ready": true, "minutes": 35 },
+    { "id": "memos-letters", "title": "Memos & Business Letters", "summary": "Formats, parts, tone, and how memos and letters differ and are alike.", "ready": true, "minutes": 25 },
+    { "id": "reports", "title": "Writing Formal Reports", "summary": "Purposes and parts of a report, from title page to appendices, and reports vs essays.", "ready": true, "minutes": 25 },
+    { "id": "referencing", "title": "Referencing & Avoiding Plagiarism", "summary": "Why we reference, quoting vs paraphrasing, in-text citations, and APA and Harvard reference lists.", "ready": true, "minutes": 25 },
+    { "id": "communication", "title": "Communication Process, Barriers & Planning", "summary": "Process models, barriers at each stage, communicator competence, channel selection and communication plans.", "ready": true, "minutes": 30 },
+    { "id": "public-speaking", "title": "Public Speaking, Presentations & Small Groups", "summary": "The 4 Ps, context, presentation aids, delivery, and facilitating small groups.", "ready": true, "minutes": 25 }
+  ]
+}

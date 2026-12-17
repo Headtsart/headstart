@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="Two-way staircase light wiring: two switches joined by two traveller wires">
+  <rect width="760" height="250" rx="14" fill="#ffffff"/>
+  <defs>
+    <style>
+      .w { stroke: #1c1d29; stroke-width: 2.5; fill: none; stroke-linecap: round; }
+      .live { stroke: #db2777; stroke-width: 4; fill: none; stroke-linecap: round; }
+      .t { font-size: 17px; font-weight: 700; fill: #4f46e5; text-anchor: middle; }
+      .l { font-size: 14px; font-weight: 600; fill: #1c1d29; text-anchor: middle; }
+      .c { font-size: 13px; fill: #62647a; text-anchor: middle; }
+    </style>
+  </defs>
+  <text class="t" x="380" y="30">The staircase light: two switches, one bulb</text>
+
+  <!-- current path (both switches on the upper wire) -->
+  <path class="live" d="M40,125 H140 L200,95 H500 L560,125 H610"/>
+  <!-- wiring -->
+  <path class="w" d="M200,155 H500"/>
+  <path class="w" d="M626,125 H700 V190 H40"/>
+  <circle cx="140" cy="125" r="5" fill="#1c1d29"/><circle cx="200" cy="95" r="5" fill="#1c1d29"/><circle cx="200" cy="155" r="5" fill="#1c1d29"/>
+  <circle cx="560" cy="125" r="5" fill="#1c1d29"/><circle cx="500" cy="95" r="5" fill="#1c1d29"/><circle cx="500" cy="155" r="5" fill="#1c1d29"/>
+  <!-- bulb (on) -->
+  <circle cx="626" cy="125" r="20" fill="#facc15" stroke="#1c1d29" stroke-width="2.5"/>
+  <path class="w" d="M612,111 L640,139 M640,111 L612,139"/>
+  <circle cx="626" cy="125" r="30" fill="none" stroke="#facc15" stroke-width="3" stroke-dasharray="4 6"/>
+
+  <text class="l" x="70" y="115">Live</text>
+  <text class="l" x="80" y="182">Neutral</text>
+  <text class="l" x="165" y="72">Switch 1</text>
+  <text class="c" x="165" y="215">(downstairs)</text>
+  <text class="l" x="535" y="72">Switch 2</text>
+  <text class="c" x="535" y="215">(upstairs)</text>
+  <text class="c" x="350" y="88">traveller wire 1</text>
+  <text class="c" x="350" y="148">traveller wire 2</text>
+  <text class="l" x="660" y="90">ON</text>
+  <text class="c" x="380" y="240">Both switches point to the same wire, so the light is ON. Flip EITHER switch: the path breaks and it goes OFF.</text>
+</svg>

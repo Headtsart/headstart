@@ -1,0 +1,24 @@
+{
+  "id": "accounting",
+  "title": "Financial Accounting I",
+  "color": "#059669",
+  "description": "Accounting is the language of business. Every shop, church, school and company records what comes in and what goes out, works out its profit, and shows what it owns and owes. This course teaches you to keep those records and prepare the financial statements.",
+  "outcomes": [
+    "Explain the purpose and functions of accounting, its users and the accounting cycle",
+    "Explain accounting concepts and the qualitative characteristics of financial information",
+    "Record transactions with the accounting equation and double entry",
+    "Write up books of original entry, the ledger and a three-column cash book",
+    "Prepare a trial balance and correct errors",
+    "Prepare an income statement and statement of financial position with year-end adjustments"
+  ],
+  "topics": [
+    { "id": "intro", "title": "What Accounting Is & Who Uses It", "summary": "Purpose, functions, users, forms of business and the accounting cycle.", "ready": true, "minutes": 20 },
+    { "id": "concepts", "title": "Concepts & Qualitative Characteristics", "summary": "The IASB framework, accounting concepts, and what makes information useful.", "ready": true, "minutes": 25 },
+    { "id": "equation", "title": "The Accounting Equation", "summary": "Assets = Liabilities + Capital, and how every transaction keeps it balanced.", "ready": true, "minutes": 20 },
+    { "id": "double-entry", "title": "Double Entry, Journals & the Ledger", "summary": "Debit and credit rules, books of original entry, T-accounts and balancing off.", "ready": true, "minutes": 30 },
+    { "id": "cashbook", "title": "The Cash Book & Petty Cash", "summary": "Two- and three-column cash books, discounts, contra entries, and the imprest system.", "ready": true, "minutes": 30 },
+    { "id": "trial-balance", "title": "The Trial Balance & Errors", "summary": "Checking the books, and the errors a trial balance can't find.", "ready": true, "minutes": 20 },
+    { "id": "final-accounts", "title": "Income Statement & Financial Position", "summary": "Cost of goods sold, gross and net profit, and the statement of financial position.", "ready": true, "minutes": 30 },
+    { "id": "adjustments", "title": "Year-End Adjustments", "summary": "Accruals, prepayments, depreciation, bad debts and provisions, drawings of goods.", "ready": true, "minutes": 40 }
+  ]
+}

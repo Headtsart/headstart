@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="Bootstrap 12-column grid: rows split into 4+4+4, 3+9 and 6+6 columns on a laptop, and stacked on a phone">
+  <rect width="760" height="400" rx="14" fill="#ffffff"/>
+  <text x="250" y="34" text-anchor="middle" font-size="16" font-weight="800" fill="#c2410c">Laptop (≥ 768px, md)</text>
+  <text x="640" y="34" text-anchor="middle" font-size="16" font-weight="800" fill="#c2410c">Phone (&lt; 576px)</text>
+  <rect x="20" y="48" width="460" height="330" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <g fill="#e2e8f0">
+    <rect x="35" y="60" width="33" height="26" rx="3"/><rect x="71" y="60" width="33" height="26" rx="3"/><rect x="107" y="60" width="33" height="26" rx="3"/><rect x="143" y="60" width="33" height="26" rx="3"/><rect x="179" y="60" width="33" height="26" rx="3"/><rect x="215" y="60" width="33" height="26" rx="3"/><rect x="251" y="60" width="33" height="26" rx="3"/><rect x="287" y="60" width="33" height="26" rx="3"/><rect x="323" y="60" width="33" height="26" rx="3"/><rect x="359" y="60" width="33" height="26" rx="3"/><rect x="395" y="60" width="33" height="26" rx="3"/><rect x="431" y="60" width="33" height="26" rx="3"/>
+  </g>
+  <g font-size="11" fill="#475569" text-anchor="middle"><text x="51" y="78">1</text><text x="87" y="78">2</text><text x="123" y="78">3</text><text x="159" y="78">4</text><text x="195" y="78">5</text><text x="231" y="78">6</text><text x="267" y="78">7</text><text x="303" y="78">8</text><text x="339" y="78">9</text><text x="375" y="78">10</text><text x="411" y="78">11</text><text x="447" y="78">12</text></g>
+  <g font-size="13" font-weight="700" fill="#1c1d29" text-anchor="middle">
+    <rect x="35" y="110" width="141" height="56" rx="5" fill="#fed7aa"/><text x="105" y="143">col-md-4</text>
+    <rect x="179" y="110" width="141" height="56" rx="5" fill="#fed7aa"/><text x="249" y="143">col-md-4</text>
+    <rect x="323" y="110" width="141" height="56" rx="5" fill="#fed7aa"/><text x="393" y="143">col-md-4</text>
+    <rect x="35" y="190" width="105" height="56" rx="5" fill="#bfdbfe"/><text x="87" y="216">col-md-3</text><text x="87" y="234" font-size="11" font-weight="400">sidebar</text>
+    <rect x="143" y="190" width="321" height="56" rx="5" fill="#bfdbfe"/><text x="303" y="223">col-md-9 (main content)</text>
+    <rect x="35" y="270" width="213" height="56" rx="5" fill="#bbf7d0"/><text x="141" y="303">col-md-6</text>
+    <rect x="251" y="270" width="213" height="56" rx="5" fill="#bbf7d0"/><text x="357" y="303">col-md-6</text>
+  </g>
+  <g font-size="12" fill="#62647a"><text x="35" y="182">4 + 4 + 4 = 12</text><text x="35" y="262">3 + 9 = 12</text><text x="35" y="345">6 + 6 = 12</text></g>
+  <text x="250" y="368" text-anchor="middle" font-size="12" fill="#62647a">container → row → columns (12 per row)</text>
+  <rect x="560" y="48" width="160" height="330" rx="18" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <g font-size="11" font-weight="700" fill="#1c1d29" text-anchor="middle">
+    <rect x="572" y="66" width="136" height="28" rx="4" fill="#fed7aa"/><text x="640" y="85">col-md-4</text>
+    <rect x="572" y="98" width="136" height="28" rx="4" fill="#fed7aa"/><text x="640" y="117">col-md-4</text>
+    <rect x="572" y="130" width="136" height="28" rx="4" fill="#fed7aa"/><text x="640" y="149">col-md-4</text>
+    <rect x="572" y="166" width="136" height="28" rx="4" fill="#bfdbfe"/><text x="640" y="185">col-md-3</text>
+    <rect x="572" y="198" width="136" height="44" rx="4" fill="#bfdbfe"/><text x="640" y="225">col-md-9</text>
+    <rect x="572" y="250" width="136" height="28" rx="4" fill="#bbf7d0"/><text x="640" y="269">col-md-6</text>
+    <rect x="572" y="282" width="136" height="28" rx="4" fill="#bbf7d0"/><text x="640" y="301">col-md-6</text>
+  </g>
+  <text x="640" y="340" text-anchor="middle" font-size="12" fill="#62647a">below the breakpoint,</text>
+  <text x="640" y="356" text-anchor="middle" font-size="12" fill="#62647a">columns stack (100% wide)</text>
+</svg>

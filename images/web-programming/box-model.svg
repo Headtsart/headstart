@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="The CSS box model: content inside padding, inside border, inside margin, with an example total width calculation">
+  <rect width="760" height="380" rx="14" fill="#ffffff"/>
+  <rect x="40" y="30" width="460" height="320" rx="4" fill="#fde68a" stroke="#b45309" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="55" y="52" font-size="15" font-weight="800" fill="#92400e">margin</text>
+  <text x="55" y="70" font-size="11.5" fill="#92400e">outside, transparent, pushes others away</text>
+  <rect x="95" y="85" width="350" height="210" fill="#1f2937"/>
+  <text x="108" y="104" font-size="15" font-weight="800" fill="#ffffff">border</text>
+  <rect x="113" y="113" width="314" height="174" fill="#bbf7d0"/>
+  <text x="125" y="133" font-size="15" font-weight="800" fill="#166534">padding</text>
+  <text x="125" y="150" font-size="11.5" fill="#166534">inside the border; shows background colour</text>
+  <rect x="173" y="165" width="194" height="92" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="270" y="205" text-anchor="middle" font-size="16" font-weight="800" fill="#1e3a8a">content</text>
+  <text x="270" y="226" text-anchor="middle" font-size="12" fill="#1e3a8a">width × height</text>
+  <g font-size="12" fill="#1c1d29" text-anchor="middle">
+    <text x="67" y="192">20</text><text x="473" y="192">20</text>
+    <text x="104" y="192" fill="#ffffff">5</text><text x="436" y="192" fill="#ffffff">5</text>
+    <text x="143" y="215">10</text><text x="397" y="215">10</text>
+    <text x="270" y="250">200</text>
+  </g>
+  <g font-size="14" fill="#1c1d29">
+    <text x="525" y="60" font-weight="800" fill="#c2410c">.box {</text>
+    <text x="545" y="84" font-family="Consolas, monospace">width: 200px;</text>
+    <text x="545" y="106" font-family="Consolas, monospace">padding: 10px;</text>
+    <text x="545" y="128" font-family="Consolas, monospace">border: 5px solid;</text>
+    <text x="545" y="150" font-family="Consolas, monospace">margin: 20px;</text>
+    <text x="525" y="172" font-weight="800" fill="#c2410c">}</text>
+    <text x="525" y="215" font-weight="700">Total width taken up:</text>
+    <text x="525" y="240">200 + 2×10 + 2×5 + 2×20</text>
+    <text x="525" y="264" font-weight="800" font-size="17" fill="#c2410c">= 270 px</text>
+    <text x="525" y="305" font-size="12.5" fill="#62647a">With box-sizing: border-box,</text>
+    <text x="525" y="323" font-size="12.5" fill="#62647a">width includes padding + border.</text>
+  </g>
+</svg>

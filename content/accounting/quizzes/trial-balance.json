@@ -1,0 +1,77 @@
+{
+    "title":  "The Trial Balance & Errors",
+    "questions":  [
+                      {
+                          "id":  "at-01",
+                          "q":  "A trial balance is…",
+                          "options":  [
+                                          "A list of ledger balances where total debits should equal total credits",
+                                          "The income statement",
+                                          "A bank statement",
+                                          "A list of customers"
+                                      ],
+                          "answer":  0,
+                          "explain":  "It checks the arithmetic of double entry."
+                      },
+                      {
+                          "id":  "at-02",
+                          "q":  "On which side of a trial balance does **provision for bad debts** appear?",
+                          "options":  [
+                                          "Credit",
+                                          "Debit",
+                                          "Either",
+                                          "It doesn't appear"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Provisions reduce assets, so they sit on the credit side."
+                      },
+                      {
+                          "id":  "at-03",
+                          "q":  "Repairs to a van debited to the Motor Van account is an error of…",
+                          "options":  [
+                                          "Principle",
+                                          "Commission",
+                                          "Omission",
+                                          "Original entry"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Wrong class of account: an expense treated as an asset."
+                      },
+                      {
+                          "id":  "at-04",
+                          "q":  "Which error **does** make a trial balance disagree?",
+                          "options":  [
+                                          "Posting only the debit side",
+                                          "Omission",
+                                          "Compensating errors",
+                                          "Complete reversal"
+                                      ],
+                          "answer":  0,
+                          "explain":  "A one-sided entry breaks Dr = Cr."
+                      },
+                      {
+                          "id":  "at-05",
+                          "q":  "The trial balance difference is ₵90. Which error should you suspect first?",
+                          "options":  [
+                                          "A transposition (e.g. 540 recorded as 450)",
+                                          "Omission",
+                                          "Principle",
+                                          "Commission"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Differences divisible by 9 often come from swapped digits."
+                      },
+                      {
+                          "id":  "at-06",
+                          "q":  "Where is a temporary trial balance difference placed?",
+                          "options":  [
+                                          "A suspense account",
+                                          "Capital",
+                                          "Drawings",
+                                          "The cash book"
+                                      ],
+                          "answer":  0,
+                          "explain":  "It's cleared once the errors are found and corrected."
+                      }
+                  ]
+}

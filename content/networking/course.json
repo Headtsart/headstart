@@ -1,0 +1,25 @@
+{
+  "id": "networking",
+  "title": "Network Fundamentals",
+  "color": "#0891b2",
+  "description": "Every WhatsApp message, MoMo payment and web page travels across networks of cables, radio waves, switches and routers. This course explains how those networks are built and how data finds its way across them: types and topologies, cables and wireless, the OSI and TCP/IP models, network devices, and IP addressing and subnetting. Interactive tools let you break topologies, watch a switch learn addresses, and calculate subnets step by step.",
+  "outcomes": [
+    "Define a network, its components and benefits, and distinguish PAN, LAN, MAN and WAN",
+    "Compare bus, star, ring, mesh and hybrid topologies",
+    "Choose suitable guided and wireless media, and describe LAN and WAN technologies",
+    "Explain each layer of the OSI model, encapsulation, and the TCP/IP model",
+    "Describe the function of NICs, hubs, switches, bridges, routers, gateways and firewalls",
+    "Work with IPv4 addresses, classes, masks and private ranges, and explain MAC vs IP, ARP, DHCP and DNS",
+    "Subnet a network: find the network, broadcast and host range, and the number of subnets and hosts"
+  ],
+  "topics": [
+    { "id": "intro", "title": "Introduction to Networks", "summary": "What a network is, its components, benefits, LAN/MAN/WAN, peer-to-peer vs client-server.", "ready": true, "minutes": 20 },
+    { "id": "topologies", "title": "Network Topologies", "summary": "Bus, star, extended star, ring, mesh, tree and hybrid: how each works and fails.", "ready": true, "minutes": 20 },
+    { "id": "media", "title": "Transmission Media & WAN Technologies", "summary": "Twisted pair, coaxial, fibre, wireless, transmission modes, and WAN links.", "ready": true, "minutes": 30 },
+    { "id": "osi", "title": "The OSI Model", "summary": "Why layers, the 7 layers and their jobs, PDUs, and encapsulation.", "ready": true, "minutes": 30 },
+    { "id": "tcpip", "title": "TCP/IP, Ports & Protocols", "summary": "The TCP/IP model, TCP vs UDP, the 3-way handshake, port numbers and common protocols.", "ready": true, "minutes": 25 },
+    { "id": "devices", "title": "Network Devices", "summary": "NIC, repeater, hub, bridge, switch, router, Layer 3 switch, gateway, firewall, modem and access point.", "ready": true, "minutes": 30 },
+    { "id": "ip-addressing", "title": "IP Addressing", "summary": "IPv4 in binary, classes, private and special addresses, MAC vs IP, ARP, DHCP, DNS, NAT and IPv6.", "ready": true, "minutes": 30 },
+    { "id": "subnetting", "title": "Subnetting", "summary": "Masks and CIDR, network and broadcast addresses, hosts per subnet, and subnetting step by step.", "ready": true, "minutes": 35 }
+  ]
+}

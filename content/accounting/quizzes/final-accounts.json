@@ -1,0 +1,77 @@
+{
+    "title":  "Income Statement & Financial Position",
+    "questions":  [
+                      {
+                          "id":  "af-01",
+                          "q":  "Cost of goods sold = ",
+                          "options":  [
+                                          "Opening inventory + purchases + carriage in − returns out − closing inventory",
+                                          "Sales − purchases",
+                                          "Purchases + expenses",
+                                          "Opening − closing inventory"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Carriage **inwards** belongs in COGS."
+                      },
+                      {
+                          "id":  "af-02",
+                          "q":  "Where does **carriage outwards** go?",
+                          "options":  [
+                                          "Expenses (below gross profit)",
+                                          "Cost of goods sold",
+                                          "Current liabilities",
+                                          "Sales"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Delivering to customers is a selling expense."
+                      },
+                      {
+                          "id":  "af-03",
+                          "q":  "Net sales 49,000 and COGS 28,100. What is the gross profit?",
+                          "options":  [
+                                          "₵20,900",
+                                          "₵77,100",
+                                          "₵28,100",
+                                          "₵11,300"
+                                      ],
+                          "answer":  0,
+                          "explain":  "GP = net sales − COGS."
+                      },
+                      {
+                          "id":  "af-04",
+                          "q":  "Closing inventory appears…",
+                          "options":  [
+                                          "In COGS and as a current asset",
+                                          "Only in COGS",
+                                          "Only as a current asset",
+                                          "As an expense"
+                                      ],
+                          "answer":  0,
+                          "explain":  "It's deducted in COGS **and** shown in the SOFP."
+                      },
+                      {
+                          "id":  "af-05",
+                          "q":  "Capital 9,500, net profit 11,300, drawings 2,000. What is the closing capital?",
+                          "options":  [
+                                          "₵18,800",
+                                          "₵22,800",
+                                          "₵20,800",
+                                          "₵7,500"
+                                      ],
+                          "answer":  0,
+                          "explain":  "9,500 + 11,300 − 2,000."
+                      },
+                      {
+                          "id":  "af-06",
+                          "q":  "The income statement heading should say…",
+                          "options":  [
+                                          "\"for the year ended 31 December\"",
+                                          "\"as at 31 December\"",
+                                          "\"on 31 December\"",
+                                          "No date needed"
+                                      ],
+                          "answer":  0,
+                          "explain":  "It covers a **period**. The SOFP is \"as at\" a date."
+                      }
+                  ]
+}

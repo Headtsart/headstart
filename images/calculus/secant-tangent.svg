@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="On y = x squared, secant lines from P(1,1) to Q get closer to the tangent line at P as Q moves towards P; the tangent slope is the derivative, 2">
+  <rect width="760" height="400" rx="14" fill="#ffffff"/>
+  <defs><clipPath id="c"><rect x="60" y="30" width="420" height="340"/></clipPath></defs>
+  <g stroke="#cbd5e1" stroke-width="1"><line x1="80" y1="30" x2="80" y2="370"/><line x1="60" y1="360" x2="480" y2="360"/></g>
+  <g font-size="12" fill="#62647a" text-anchor="middle"><text x="175" y="378">1</text><text x="270" y="378">2</text><text x="365" y="378">3</text><text x="472" y="352">x</text><text x="92" y="40">y</text></g>
+  <g clip-path="url(#c)">
+    <line x1="137" y1="372" x2="403" y2="148" stroke="#f9a8d4" stroke-width="2.5"/>
+    <line x1="127.5" y1="370" x2="365" y2="220" stroke="#f472b6" stroke-width="2.5"/>
+    <line x1="103.75" y1="370" x2="388.75" y2="250" stroke="#be185d" stroke-width="3.5"/>
+    <path d="M80 360 Q270 360 460 40" fill="none" stroke="#1d4ed8" stroke-width="3.5"/>
+  </g>
+  <g><circle cx="175" cy="340" r="6" fill="#be185d"/><circle cx="365" cy="180" r="5" fill="#f9a8d4" stroke="#be185d"/><circle cx="270" cy="280" r="5" fill="#f472b6" stroke="#be185d"/></g>
+  <g font-size="13" font-weight="700"><text x="150" y="330" fill="#be185d">P(1, 1)</text><text x="373" y="176" fill="#db2777">Q(3, 9)</text><text x="278" y="276" fill="#db2777">Q(2, 4)</text><text x="420" y="78" fill="#1d4ed8">y = x²</text></g>
+  <g font-size="14" fill="#1c1d29">
+    <text x="505" y="70" font-weight="800" fill="#be185d">Secant → tangent</text>
+    <text x="505" y="100">Secant slope = rise ÷ run:</text>
+    <text x="505" y="126"><tspan fill="#f472b6" font-weight="700">■</tspan> P to (3, 9): 8 ÷ 2 = 4</text>
+    <text x="505" y="150"><tspan fill="#f472b6" font-weight="700">■</tspan> P to (2, 4): 3 ÷ 1 = 3</text>
+    <text x="505" y="174">P to (1.1, 1.21): 2.1</text>
+    <text x="505" y="198">P to (1.01, …): 2.01</text>
+    <text x="505" y="236">As Q slides towards P,</text>
+    <text x="505" y="258">the slopes approach <tspan font-weight="800">2</tspan>.</text>
+    <text x="505" y="296"><tspan fill="#be185d" font-weight="800">■ Tangent</tspan> slope at P</text>
+    <text x="505" y="320">= the <tspan font-weight="800">derivative</tspan> f′(1) = 2</text>
+    <text x="505" y="356" font-size="12.5" fill="#62647a">f′(x) = lim (h→0) [f(x+h) − f(x)] / h</text>
+  </g>
+</svg>

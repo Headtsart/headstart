@@ -1,0 +1,15 @@
+{
+  "title": "Definite Integrals & Net Change",
+  "questions": [
+    { "id": "de-01", "q": "The Fundamental Theorem says $\\int_a^b f(x)\\,dx = $", "options": ["$F(b) - F(a)$, where F′ = f", "$F(a) - F(b)$", "$f(b) - f(a)$", "$F(b) + C$"], "answer": 0, "explain": "Top limit minus bottom limit of an antiderivative." },
+    { "id": "de-02", "q": "$\\int_1^4\\sqrt{\\tfrac5x}\\,dx = $", "options": ["$2\\sqrt5$", "$\\sqrt5$", "$4\\sqrt5$", "$10$"], "answer": 0, "explain": "$\\sqrt5[2\\sqrt x]_1^4 = \\sqrt5(4-2)$.", "source": "WIUC May 2024 Q7(ii)" },
+    { "id": "de-03", "q": "$\\int_0^\\pi(4\\sin\\theta - 3\\cos\\theta)\\,d\\theta = $", "options": ["8", "0", "−8", "1"], "answer": 0, "explain": "$[-4\\cos\\theta - 3\\sin\\theta]_0^\\pi = 4 - (-4) = 8$.", "source": "WIUC May 2024 Q7(iii)" },
+    { "id": "de-04", "q": "$\\int_3^4\\sqrt{x-1}\\,dx \\approx$", "options": ["1.578", "2.000", "0.578", "3.464"], "answer": 0, "explain": "$\\frac23(3\\sqrt3 - 2\\sqrt2) = 2\\sqrt3 - \\frac43\\sqrt2$.", "source": "WIUC Aug 2021 Q8(a)" },
+    { "id": "de-05", "q": "Integrating a velocity function over a time interval gives…", "options": ["the displacement (net change in position)", "the acceleration", "the total distance, always", "the average speed"], "answer": 0, "explain": "That's the Net Change Theorem. Total distance needs $\\int|v|$." },
+    { "id": "de-06", "q": "What is the displacement in the first 5 minutes if $v = t^3 - 4t$?", "options": ["106.25", "156.25", "50", "125"], "answer": 0, "explain": "$[t^4/4 - 2t^2]_0^5 = 156.25 - 50$.", "source": "WIUC Aug 2021 B1(b)" },
+    { "id": "de-07", "q": "A 1000 L tank drains at $200e^{-t/5}$ L/min. About how much is left after 10 min?", "options": ["135 L", "865 L", "0 L", "368 L"], "answer": 0, "explain": "Out $= 1000(1 - e^{-2}) \\approx 864.7$, so left $= 1000e^{-2} \\approx 135.3$ L.", "source": "WIUC Aug 2021 B3" },
+    { "id": "de-08", "q": "How does area **below** the x-axis count in a definite integral?", "options": ["As negative", "As positive", "It's ignored", "It's doubled"], "answer": 0, "explain": "A definite integral is a **signed** area." },
+    { "id": "de-09", "q": "Regions A (below), B (above) and C (below) each have area 3. What is $\\int_{-4}^2[f(x)+2x+5]dx$?", "options": ["15", "21", "9", "18"], "answer": 0, "explain": "$\\int f = -3+3-3 = -3$, and $\\int(2x+5) = 18$, so the total is 15.", "source": "WIUC May 2024 Q10(a)" },
+    { "id": "de-10", "q": "Does a definite integral need + C?", "options": ["No, it cancels in F(b) − F(a)", "Yes, always", "Only for trig functions", "Only if the answer is negative"], "answer": 0, "explain": "$(F(b) + C) - (F(a) + C) = F(b) - F(a)$." }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "web-programming",
+  "title": "Website Programming",
+  "color": "#ea580c",
+  "description": "Every website you use is built from a few languages: HTML for structure, CSS for looks, JavaScript for behaviour, and on the server PHP and MySQL to store and serve data. This course teaches each one with live editors right on the page: type code and watch the page change.",
+  "outcomes": [
+    "Explain how the web works: clients, servers, HTTP, URLs, front end and back end",
+    "Build web pages with HTML5: text, lists, links, images, tables and forms",
+    "Style and lay out pages with CSS3: selectors, the box model, Flexbox and responsive design",
+    "Build responsive layouts quickly with Bootstrap's containers and grid",
+    "Make pages interactive with JavaScript and the DOM, and exchange data as JSON",
+    "Write server-side PHP and store data in MySQL with SQL"
+  ],
+  "topics": [
+    { "id": "web-basics", "title": "How the Web Works", "summary": "Clients, servers, HTTP, URLs, domains, hosting, and front end vs back end.", "ready": true, "minutes": 20 },
+    { "id": "html", "title": "HTML Basics", "summary": "Page structure, headings, paragraphs, lists, links, images and attributes.", "ready": true, "minutes": 30 },
+    { "id": "html-forms", "title": "Tables, Forms & Semantic HTML5", "summary": "Tables, every kind of form input, and HTML5's meaningful layout tags.", "ready": true, "minutes": 30 },
+    { "id": "css", "title": "CSS Fundamentals", "summary": "Syntax, the 3 ways to add CSS, the 5 selector categories, colours, fonts and link states.", "ready": true, "minutes": 35 },
+    { "id": "css-layout", "title": "Box Model, Flexbox & Responsive Design", "summary": "Margin, border, padding, display, positioning, Flexbox and media queries.", "ready": true, "minutes": 30 },
+    { "id": "bootstrap", "title": "Bootstrap", "summary": "Containers, the 12-column grid, its 5 classes and rules, and ready-made components.", "ready": true, "minutes": 25 },
+    { "id": "javascript", "title": "JavaScript & the DOM", "summary": "Where to put JavaScript, variables, functions, events and changing the page.", "ready": true, "minutes": 35 },
+    { "id": "json", "title": "JSON", "summary": "What JSON is, its syntax rules and data types, parse/stringify, fetch, JSONP and JSON Server.", "ready": true, "minutes": 20 },
+    { "id": "php", "title": "PHP Basics", "summary": "What PHP can do, PHP files, variables and scope, echo, control flow, include/require and forms.", "ready": true, "minutes": 35 },
+    { "id": "mysql", "title": "MySQL & SQL", "summary": "What SQL can do, data types, CREATE TABLE, INSERT, SELECT, UPDATE, DELETE, and PHP with MySQL.", "ready": true, "minutes": 35 }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Public Speaking, Presentations & Small Groups",
+  "questions": [
+    { "id": "cs-ps-01", "q": "Which is NOT one of the Four Ps of public speaking?", "options": ["Publishing", "Planning", "Practice", "Performance"], "answer": 0, "explain": "Planning, Preparation, Practice and Performance." },
+    { "id": "cs-ps-02", "q": "A speech prompted by the occasion rather than planned in advance is…", "options": ["Impromptu", "Extemporaneous", "Manuscript", "Memorised"], "answer": 0, "explain": "For example, \"Please say a few words.\"" },
+    { "id": "cs-ps-03", "q": "A well-prepared speech delivered conversationally from brief notes is…", "options": ["Extemporaneous", "Impromptu", "Manuscript", "Memorised"], "answer": 0, "explain": "It's the best choice for most speeches: natural, with eye contact." },
+    { "id": "cs-ps-04", "q": "A disadvantage of PowerPoint slides is that…", "options": ["They depend on electricity and equipment, and the audience may read instead of listening", "They can't show pictures", "They are impossible to update", "They are always too expensive"], "answer": 0, "explain": "Always have a backup plan." },
+    { "id": "cs-ps-05", "q": "An advantage of handouts is that…", "options": ["The audience keeps the information for later", "They never distract", "They need no preparation", "They replace the speech"], "answer": 0, "explain": "But they can distract if handed out during the talk." },
+    { "id": "cs-ps-06", "q": "Greeting chiefs and elders first at a community durbar is shaped by which context?", "options": ["Social / cultural", "Physical", "Temporal", "Technical"], "answer": 0, "explain": "Protocol and customs are part of the social and cultural context." },
+    { "id": "cs-ps-07", "q": "Being the last speaker before lunch, so keeping it short, reflects which context?", "options": ["Temporal", "Cultural", "Physical", "Psychological"], "answer": 0, "explain": "Temporal context = timing and your place in the programme." },
+    { "id": "cs-ps-08", "q": "Analysing your audience (age, knowledge, attitudes) belongs to which P?", "options": ["Planning", "Practice", "Performance", "Publishing"], "answer": 0, "explain": "Planning covers purpose, audience and context." },
+    { "id": "cs-ps-09", "q": "A small group is typically…", "options": ["3 to about 12 people with a shared goal", "2 people", "Over 100 people", "Anyone in the same building"], "answer": 0, "explain": "Members interact and influence each other." },
+    { "id": "cs-ps-10", "q": "Which seating arrangement best encourages participation in a small group?", "options": ["A circle or U-shape", "Rows facing the front", "Everyone in separate rooms", "Back to back"], "answer": 0, "explain": "Everyone can see and hear everyone else." },
+    { "id": "cs-ps-11", "q": "Members agreeing just to avoid conflict, leading to poor decisions, is…", "options": ["Groupthink", "Brainstorming", "Assertiveness", "Feedback"], "answer": 0, "explain": "Encourage dissent and devil's advocates." },
+    { "id": "cs-ps-12", "q": "Generating many ideas quickly without judging them is…", "options": ["Brainstorming", "Groupthink", "Minutes", "Paralanguage"], "answer": 0, "explain": "Evaluate the ideas afterwards." }
+  ]
+}

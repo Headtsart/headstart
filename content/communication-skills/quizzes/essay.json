@@ -1,0 +1,15 @@
+{
+  "title": "Writing the Essay",
+  "questions": [
+    { "id": "cs-es-01", "q": "The word \"essay\" comes from the French \"essayer\", meaning…", "options": ["To try or attempt", "To write", "To argue", "To describe"], "answer": 0, "explain": "An essay is an attempt to present your views." },
+    { "id": "cs-es-02", "q": "An introduction of an essay may consist of the following EXCEPT…", "options": ["Suggestions for further research", "Background to the subject", "Reasons for carrying out the work", "Review of other research in the area"], "answer": 0, "explain": "Suggestions for further research belong in the conclusion.", "source": "WIUC WGS 128, 2023/24 Sec C Q10" },
+    { "id": "cs-es-03", "q": "A question that says \"Discuss…\" expects you to…", "options": ["Examine all sides and reach a balanced conclusion", "List points briefly", "Describe one side only", "Give a definition only"], "answer": 0, "explain": "Give reasons for and against, then a conclusion." },
+    { "id": "cs-es-04", "q": "\"Account for…\" means…", "options": ["Explain the reasons for", "Give a detailed description of", "List the points", "Draw a diagram"], "answer": 0, "explain": "Don't confuse it with \"give an account of\", which means describe." },
+    { "id": "cs-es-05", "q": "An essay whose main aim is to convince the reader of a point of view is…", "options": ["Argumentative", "Narrative", "Descriptive", "Expository"], "answer": 0, "explain": "Narrative tells, descriptive paints a picture, expository explains." },
+    { "id": "cs-es-06", "q": "An essay explaining how a solar panel works is…", "options": ["Expository", "Narrative", "Argumentative", "Descriptive"], "answer": 0, "explain": "Exposition explains what, how and why." },
+    { "id": "cs-es-07", "q": "Which is a feature of objective description?", "options": ["Factual and impersonal, with no emotions", "Uses emotive words to stir feelings", "Written in the first person with opinions", "Imaginative and artistic"], "answer": 0, "explain": "It's used in scientific reports. Subjective description shows feelings." },
+    { "id": "cs-es-08", "q": "Which is NOT a characteristic of a good argument?", "options": ["It contradicts itself to cover all views", "It is reasonable, with unbiased evidence", "It is consistent", "It defines its key terms clearly"], "answer": 0, "explain": "A good argument has no internal contradictions." },
+    { "id": "cs-es-09", "q": "The thesis statement is usually found…", "options": ["At the end of the introduction", "In the conclusion only", "In every paragraph", "In the title"], "answer": 0, "explain": "It states the main argument of the whole essay." },
+    { "id": "cs-es-10", "q": "What is the correct order of the planning stages?", "options": ["Think → gather → brainstorm → organise (outline) → draft", "Draft → think → outline → gather", "Outline → draft → think → gather", "Gather → draft → think → outline"], "answer": 0, "explain": "Then edit the draft before submitting." }
+  ]
+}

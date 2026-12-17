@@ -1,0 +1,15 @@
+{
+  "title": "Getting Started with Python",
+  "questions": [
+    { "id": "py-in-01", "q": "Python is best described as a…", "options": ["High-level, interpreted language", "Low-level, compiled language", "Machine language", "Markup language like HTML"], "answer": 0, "explain": "Python code is readable (high-level) and is run line by line by the **interpreter**." },
+    { "id": "py-in-02", "q": "What is the primary function of lines starting with `#`?", "options": ["To add notes that explain the code", "To import modules", "To define maths operations", "To make Python skip logical errors"], "answer": 0, "explain": "`#` starts a **comment**. Python ignores it; it's for human readers.", "source": "APU Programming with Python, Final Q1(b)" },
+    { "id": "py-in-03", "q": "What does `print(\"2 + 3\")` display?", "options": ["2 + 3", "5", "\"2 + 3\"", "An error"], "answer": 0, "explain": "Anything inside quotes is a **string**, printed exactly as written. `print(2 + 3)` would show 5." },
+    { "id": "py-in-04", "q": "How does an interpreter differ from a compiler?", "options": ["It translates and runs the program one line at a time", "It translates the whole program into an executable first", "It only checks spelling", "It runs programs faster than any compiler"], "answer": 0, "explain": "An interpreter executes line by line and stops at the first error. A compiler translates the whole program before it runs." },
+    { "id": "py-in-05", "q": "In Python, indentation is used to…", "options": ["Show which lines belong to a block (if, loop, function)", "Make code look nicer, with no effect", "Mark comments", "Separate items in a list"], "answer": 0, "explain": "Indentation is **part of Python's grammar**. Wrong indentation causes an `IndentationError`." },
+    { "id": "py-in-06", "q": "`print(\"Hello\"` (missing bracket) causes which kind of error?", "options": ["Syntax error", "Runtime error", "Logic error", "No error"], "answer": 0, "explain": "Broken grammar is found **before** the program runs: a `SyntaxError`." },
+    { "id": "py-in-07", "q": "A program runs without any error message but prints the wrong total. This is a…", "options": ["Logic error", "Syntax error", "Runtime error", "Compiler error"], "answer": 0, "explain": "Logic errors give wrong results with **no** message. You find them by testing and tracing." },
+    { "id": "py-in-08", "q": "What is the output of `print(\"A\", \"B\", sep=\"-\")`?", "options": ["A-B", "A B", "A-B-", "AB"], "answer": 0, "explain": "`sep` sets what goes **between** items. The default is a space." },
+    { "id": "py-in-09", "q": "Who created Python?", "options": ["Guido van Rossum", "Dennis Ritchie", "James Gosling", "Bjarne Stroustrup"], "answer": 0, "explain": "Guido van Rossum, 1991. (Ritchie made C, Gosling made Java, Stroustrup made C++.)" },
+    { "id": "py-in-10", "q": "Python source files are saved with the extension…", "options": [".py", ".pt", ".python", ".exe"], "answer": 0, "explain": "e.g. `hello.py`, run with `python hello.py`." }
+  ]
+}

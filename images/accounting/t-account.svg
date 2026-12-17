@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="A T-account for Cash: debit side on the left with Capital 10,000 and Sales 1,600; credit side on the right with Equipment 2,000, Kofi Ltd 1,500, Drawings 200 and balance carried down 7,900; both sides total 11,600; balance brought down 7,900 on the debit side">
+  <rect width="760" height="330" rx="14" fill="#ffffff"/>
+  <style>
+    .h { font-size: 18px; font-weight: 800; fill: #1c1d29; text-anchor: middle; }
+    .side { font-size: 14px; font-weight: 700; fill: #059669; }
+    .e { font-size: 15px; fill: #1c1d29; }
+    .m { font-size: 15px; fill: #1c1d29; text-anchor: end; font-variant-numeric: tabular-nums; }
+    .b { font-weight: 700; }
+    .note { font-size: 13px; fill: #62647a; }
+    .bd { fill: #db2777; font-weight: 700; }
+  </style>
+  <text class="h" x="380" y="34">Cash account</text>
+  <line x1="60" y1="48" x2="700" y2="48" stroke="#1c1d29" stroke-width="3"/>
+  <line x1="380" y1="48" x2="380" y2="270" stroke="#1c1d29" stroke-width="3"/>
+  <text class="side" x="70" y="70">Dr (debit): money IN</text>
+  <text class="side" x="690" y="70" text-anchor="end">Cr (credit): money OUT</text>
+
+  <text class="e" x="70" y="100">Capital</text><text class="m" x="360" y="100">10,000</text>
+  <text class="e" x="70" y="126">Sales</text><text class="m" x="360" y="126">1,600</text>
+
+  <text class="e" x="400" y="100">Equipment</text><text class="m" x="690" y="100">2,000</text>
+  <text class="e" x="400" y="126">Kofi Ltd</text><text class="m" x="690" y="126">1,500</text>
+  <text class="e" x="400" y="152">Drawings</text><text class="m" x="690" y="152">200</text>
+  <text class="e bd" x="400" y="178">Balance c/d</text><text class="m bd" x="690" y="178">7,900</text>
+
+  <line x1="290" y1="196" x2="362" y2="196" stroke="#1c1d29" stroke-width="1.5"/>
+  <line x1="620" y1="196" x2="692" y2="196" stroke="#1c1d29" stroke-width="1.5"/>
+  <text class="m b" x="360" y="216">11,600</text><text class="m b" x="690" y="216">11,600</text>
+  <line x1="290" y1="224" x2="362" y2="224" stroke="#1c1d29" stroke-width="1.5"/><line x1="290" y1="228" x2="362" y2="228" stroke="#1c1d29" stroke-width="1.5"/>
+  <line x1="620" y1="224" x2="692" y2="224" stroke="#1c1d29" stroke-width="1.5"/><line x1="620" y1="228" x2="692" y2="228" stroke="#1c1d29" stroke-width="1.5"/>
+
+  <text class="e bd" x="70" y="256">Balance b/d</text><text class="m bd" x="360" y="256">7,900</text>
+
+  <text class="note" x="380" y="298" text-anchor="middle">Balancing off: add the bigger side, put the difference on the smaller side as "balance c/d" so both totals match,</text>
+  <text class="note" x="380" y="318" text-anchor="middle">then bring it down on the OPPOSITE side as "balance b/d". A debit balance on Cash = ₵7,900 still in hand.</text>
+</svg>

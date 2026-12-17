@@ -1,0 +1,17 @@
+{
+  "title": "Variables, Data Types & Operators",
+  "questions": [
+    { "id": "py-ba-01", "q": "After `status = \"Adult\"`, what is the data type of `status`?", "options": ["String", "Boolean", "Integer", "Float"], "answer": 0, "explain": "Text in quotes is a `str` (string).", "source": "APU Programming with Python, Final Q1(a)" },
+    { "id": "py-ba-02", "q": "`age = 2024 - input(\"Year: \")` crashes. Why?", "options": ["input() returns a string, so you can't subtract it from a number", "input() returns None", "2024 is not an integer", "Variables can't be named age"], "answer": 0, "explain": "`input()` **always** returns a string. Convert it: `int(input(...))`. Otherwise you get a TypeError at runtime.", "source": "APU Programming with Python, Final Q1(c)" },
+    { "id": "py-ba-03", "q": "What is `10 ** 3`?", "options": ["1000", "30", "13", "3.33"], "answer": 0, "explain": "`**` is the power operator: 10³ = 1000.", "source": "APU Programming with Python, Final Q1(r)" },
+    { "id": "py-ba-04", "q": "Which operator gives the **remainder** of a division?", "options": ["%", "//", "/", "**"], "answer": 0, "explain": "`%` is modulus: `17 % 5` is 2. `//` is floor division: `17 // 5` is 3.", "source": "APU Programming with Python, Final Q1(e)" },
+    { "id": "py-ba-05", "q": "Which is the logical AND operator in Python?", "options": ["and", "&&", "AND()", "&"], "answer": 0, "explain": "Python uses the words `and`, `or`, `not`. `&&` is C/Java.", "source": "APU Programming with Python, Final Q1(f)" },
+    { "id": "py-ba-06", "q": "In `is_published = True`, what is the type of `True`?", "options": ["Boolean", "String", "Integer", "Float"], "answer": 0, "explain": "`True` and `False` (capital T/F, no quotes) are `bool` values.", "source": "APU Programming with Python, Final Q1(s)" },
+    { "id": "py-ba-07", "q": "Which f-string correctly inserts the variable `status`?", "options": ["f\"You are a {status}\"", "f\"You are a (status)\"", "f\"You are a [status]\"", "f\"You are a status\""], "answer": 0, "explain": "In an f-string, expressions go inside **curly braces**.", "source": "APU Programming with Python, Final Q1(d)" },
+    { "id": "py-ba-08", "q": "What is `7 / 2` in Python 3?", "options": ["3.5", "3", "4", "1"], "answer": 0, "explain": "`/` always gives a float. `7 // 2` would be 3." },
+    { "id": "py-ba-09", "q": "Which is a **valid** variable name?", "options": ["total_marks", "2nd_score", "my-name", "class"], "answer": 0, "explain": "Names can't start with a digit, can't contain `-`, and can't be keywords like `class`." },
+    { "id": "py-ba-10", "q": "What does `int(7.9)` return?", "options": ["7", "8", "7.9", "Error"], "answer": 0, "explain": "`int()` **truncates** (cuts off) the decimal part. It does not round. Use `round()` to round." },
+    { "id": "py-ba-11", "q": "What is the value of `2 + 3 * 4 ** 2`?", "options": ["50", "400", "196", "80"], "answer": 0, "explain": "Power first: 4² = 16. Then multiply: 3 × 16 = 48. Then add: 2 + 48 = **50**." },
+    { "id": "py-ba-12", "q": "After `x = 10` then `x += 5` then `x *= 2`, what is x?", "options": ["30", "25", "20", "15"], "answer": 0, "explain": "10 + 5 = 15, then 15 × 2 = 30." }
+  ]
+}

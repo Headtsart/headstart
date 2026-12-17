@@ -1,0 +1,13 @@
+{
+  "title": "Rates of Change, Motion & Related Rates",
+  "questions": [
+    { "id": "ra-01", "q": "If $s(t)$ is position, velocity is…", "options": ["$s'(t)$", "$s''(t)$", "$\\int s\\,dt$", "$s(t)/t$"], "answer": 0, "explain": "Velocity is the rate of change of position." },
+    { "id": "ra-02", "q": "For $s = t^3 - 3t$, what are $v(t)$ and $a(t)$?", "options": ["$3t^2 - 3$ and $6t$", "$3t^2$ and $6$", "$t^2 - 3$ and $2t$", "$3t^2 - 3t$ and $6t - 3$"], "answer": 0, "explain": "$v = s' = 3t^2 - 3$, $\\;a = v' = 6t$.", "source": "WIUC May 2024 Q9(a)" },
+    { "id": "ra-03", "q": "For $s = t^3 - 3t$, what is the acceleration after 2 seconds?", "options": ["12 m/s²", "9 m/s²", "6 m/s²", "2 m/s²"], "answer": 0, "explain": "$a(2) = 6(2) = 12$.", "source": "WIUC May 2024 Q9(a)(ii)" },
+    { "id": "ra-04", "q": "For $s = t^3 - 3t$, when is the velocity 0?", "options": ["t = 1 s", "t = 0 s", "t = 3 s", "t = ±1 s"], "answer": 0, "explain": "$3t^2 = 3 \\Rightarrow t = \\pm1$. Reject the negative time, so t = 1 s.", "source": "WIUC May 2024 Q9(a)(iii)" },
+    { "id": "ra-05", "q": "Two cars leave the same point, south at 60 mi/h and west at 25 mi/h. How fast are they separating after 2 h?", "options": ["65 mi/h", "85 mi/h", "35 mi/h", "130 mi/h"], "answer": 0, "explain": "$z = 130$, so $z' = \\frac{50(25) + 120(60)}{130} = 65$ mi/h.", "source": "WIUC Aug 2021 Q2" },
+    { "id": "ra-06", "q": "In related rates, when should you substitute the numbers?", "options": ["After differentiating", "Before differentiating", "It doesn't matter", "Never"], "answer": 0, "explain": "Substituting first turns changing quantities into constants, so their rates wrongly become 0." },
+    { "id": "ra-07", "q": "A circle's radius grows at 2 cm/s. How fast is the area growing when r = 10 cm?", "options": ["$40\\pi$ cm²/s", "$20\\pi$ cm²/s", "$100\\pi$ cm²/s", "$4\\pi$ cm²/s"], "answer": 0, "explain": "$A' = 2\\pi r\\,r' = 2\\pi(10)(2) = 40\\pi$." },
+    { "id": "ra-08", "q": "A particle has $v < 0$. What does that mean?", "options": ["It's moving in the negative (backward) direction", "It's slowing down", "It has stopped", "Its acceleration is negative"], "answer": 0, "explain": "The sign of velocity gives the **direction**. Slowing down depends on both v and a." }
+  ]
+}

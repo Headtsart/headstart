@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="3-variable K-map of the majority function with three overlapping groups of two: BC, AC and AB">
+  <rect width="760" height="270" rx="14" fill="#ffffff"/>
+  <defs>
+    <style>
+      .t { font-size: 17px; font-weight: 700; fill: #4f46e5; text-anchor: middle; }
+      .h { font-size: 15px; font-weight: 700; fill: #1c1d29; text-anchor: middle; font-family: Consolas, monospace; }
+      .v { font-size: 13px; font-weight: 700; fill: #4f46e5; }
+      .one { font-size: 22px; font-weight: 800; fill: #1c1d29; text-anchor: middle; font-family: Consolas, monospace; }
+      .zero { font-size: 20px; fill: #b0b3c6; text-anchor: middle; font-family: Consolas, monospace; }
+      .e { font-size: 18px; fill: #1c1d29; font-family: Consolas, monospace; font-weight: 700; }
+      .k { font-size: 15px; font-family: Consolas, monospace; font-weight: 700; }
+      .s { font-size: 13px; fill: #62647a; }
+      .grid { fill: #f7f7fb; stroke: #1c1d29; stroke-width: 2; }
+      .ln { stroke: #b0b3c6; stroke-width: 1.5; }
+      .loop { fill: none; stroke-width: 3.5; }
+    </style>
+  </defs>
+  <text class="t" x="380" y="30">Majority function: F = Σm(3, 5, 6, 7)</text>
+  <text class="v" x="320" y="62">BC →</text><text class="v" x="160" y="80">A ↓</text>
+  <text class="h" x="265" y="80">00</text><text class="h" x="335" y="80">01</text><text class="h" x="405" y="80">11</text><text class="h" x="475" y="80">10</text>
+  <text class="h" x="212" y="124">0</text><text class="h" x="212" y="180">1</text>
+  <rect class="grid" x="230" y="90" width="280" height="112"/>
+  <path class="ln" d="M300,90 V202 M370,90 V202 M440,90 V202 M230,146 H510"/>
+  <text class="zero" x="265" y="125">0</text><text class="zero" x="335" y="125">0</text><text class="one" x="405" y="126">1</text><text class="zero" x="475" y="125">0</text>
+  <text class="zero" x="265" y="181">0</text><text class="one" x="335" y="182">1</text><text class="one" x="405" y="182">1</text><text class="one" x="475" y="182">1</text>
+
+  <rect class="loop" stroke="#db2777" x="377" y="96" width="56" height="100" rx="18"/>
+  <rect class="loop" stroke="#2563eb" x="306" y="152" width="124" height="44" rx="18"/>
+  <rect class="loop" stroke="#059669" x="383" y="156" width="120" height="38" rx="16"/>
+
+  <text class="k" x="550" y="110" fill="#db2777">BC</text><text class="s" x="580" y="110">m3 + m7: A changes → drop A</text>
+  <text class="k" x="550" y="140" fill="#2563eb">AC</text><text class="s" x="580" y="140">m5 + m7: B changes → drop B</text>
+  <text class="k" x="550" y="170" fill="#059669">AB</text><text class="s" x="580" y="170">m7 + m6: C changes → drop C</text>
+
+  <text class="e" x="380" y="234" text-anchor="middle">F = AB + AC + BC</text>
+  <text class="s" x="380" y="256" text-anchor="middle">12 literals → 6 literals. m7 is used three times, and that's allowed.</text>
+</svg>

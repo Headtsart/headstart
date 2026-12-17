@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="Place value: in decimal 507 is 5 hundreds, 0 tens and 7 ones; in binary 1011 is one 8, no 4, one 2 and one 1, which is 11">
+  <rect width="760" height="250" rx="14" fill="#ffffff"/>
+  <defs>
+    <style>
+      .t { font-size: 17px; font-weight: 700; fill: #4f46e5; text-anchor: middle; }
+      .d { font-size: 34px; font-weight: 700; fill: #1c1d29; text-anchor: middle; font-family: Consolas, monospace; }
+      .p { font-size: 15px; font-weight: 700; fill: #db2777; text-anchor: middle; }
+      .s { font-size: 13px; fill: #62647a; text-anchor: middle; }
+      .m { font-size: 15px; fill: #1c1d29; text-anchor: middle; font-family: Consolas, monospace; }
+      .box { fill: #eef0ff; stroke: #4f46e5; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <text class="t" x="190" y="32">Decimal (base 10)</text>
+  <g>
+    <rect class="box" x="100" y="50" width="56" height="60" rx="8"/><text class="d" x="128" y="93">5</text>
+    <rect class="box" x="162" y="50" width="56" height="60" rx="8"/><text class="d" x="190" y="93">0</text>
+    <rect class="box" x="224" y="50" width="56" height="60" rx="8"/><text class="d" x="252" y="93">7</text>
+    <text class="p" x="128" y="134">100</text><text class="p" x="190" y="134">10</text><text class="p" x="252" y="134">1</text>
+    <text class="s" x="128" y="152">10²</text><text class="s" x="190" y="152">10¹</text><text class="s" x="252" y="152">10⁰</text>
+    <text class="m" x="190" y="192">5×100 + 0×10 + 7×1</text>
+    <text class="m" x="190" y="216">= 507</text>
+  </g>
+
+  <line x1="380" y1="45" x2="380" y2="225" stroke="#e3e4ee" stroke-width="2"/>
+
+  <text class="t" x="570" y="32">Binary (base 2)</text>
+  <g>
+    <rect class="box" x="450" y="50" width="56" height="60" rx="8"/><text class="d" x="478" y="93">1</text>
+    <rect class="box" x="512" y="50" width="56" height="60" rx="8"/><text class="d" x="540" y="93">0</text>
+    <rect class="box" x="574" y="50" width="56" height="60" rx="8"/><text class="d" x="602" y="93">1</text>
+    <rect class="box" x="636" y="50" width="56" height="60" rx="8"/><text class="d" x="664" y="93">1</text>
+    <text class="p" x="478" y="134">8</text><text class="p" x="540" y="134">4</text><text class="p" x="602" y="134">2</text><text class="p" x="664" y="134">1</text>
+    <text class="s" x="478" y="152">2³</text><text class="s" x="540" y="152">2²</text><text class="s" x="602" y="152">2¹</text><text class="s" x="664" y="152">2⁰</text>
+    <text class="m" x="570" y="192">1×8 + 0×4 + 1×2 + 1×1</text>
+    <text class="m" x="570" y="216">= 11</text>
+  </g>
+  <text class="s" x="380" y="242">Same idea, different base: each place is worth (base) times the place to its right.</text>
+</svg>

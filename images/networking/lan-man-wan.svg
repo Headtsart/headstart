@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="Network sizes: a LAN in one building, a MAN linking sites across a city, and a WAN linking cities and countries">
+  <rect width="760" height="330" rx="14" fill="#ffffff"/>
+  <defs><marker id="d" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5"><circle cx="5" cy="5" r="4" fill="#0891b2"/></marker></defs>
+  <!-- LAN -->
+  <rect x="20" y="20" width="230" height="240" rx="14" fill="#ecfeff" stroke="#0891b2" stroke-width="2"/>
+  <text x="135" y="50" text-anchor="middle" font-size="18" font-weight="800" fill="#0e7490">LAN</text>
+  <rect x="60" y="80" width="150" height="130" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+  <text x="135" y="100" text-anchor="middle" font-size="12" fill="#62647a">one building</text>
+  <rect x="115" y="140" width="40" height="18" rx="3" fill="#0f172a"/>
+  <g stroke="#0891b2" stroke-width="2"><line x1="135" y1="140" x2="85" y2="120"/><line x1="135" y1="140" x2="185" y2="120"/><line x1="135" y1="158" x2="85" y2="185"/><line x1="135" y1="158" x2="185" y2="185"/></g>
+  <g fill="#bfdbfe" stroke="#2563eb" stroke-width="1.5"><rect x="73" y="110" width="24" height="16" rx="2"/><rect x="173" y="110" width="24" height="16" rx="2"/><rect x="73" y="180" width="24" height="16" rx="2"/><rect x="173" y="180" width="24" height="16" rx="2"/></g>
+  <text x="135" y="235" text-anchor="middle" font-size="12.5" fill="#1c1d29">e.g. school lab, office, home Wi-Fi</text>
+  <!-- MAN -->
+  <rect x="265" y="20" width="230" height="240" rx="14" fill="#ecfeff" stroke="#0891b2" stroke-width="2"/>
+  <text x="380" y="50" text-anchor="middle" font-size="18" font-weight="800" fill="#0e7490">MAN</text>
+  <ellipse cx="380" cy="145" rx="95" ry="70" fill="#ffffff" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="380" y="92" text-anchor="middle" font-size="12" fill="#62647a">one city</text>
+  <g stroke="#0891b2" stroke-width="2.5"><line x1="320" y1="130" x2="380" y2="175"/><line x1="380" y1="175" x2="440" y2="130"/><line x1="320" y1="130" x2="440" y2="130"/></g>
+  <g fill="#e7f6ec" stroke="#059669" stroke-width="2"><rect x="302" y="115" width="36" height="28" rx="4"/><rect x="422" y="115" width="36" height="28" rx="4"/><rect x="362" y="162" width="36" height="28" rx="4"/></g>
+  <text x="380" y="235" text-anchor="middle" font-size="12.5" fill="#1c1d29">e.g. bank branches across Accra</text>
+  <!-- WAN -->
+  <rect x="510" y="20" width="230" height="240" rx="14" fill="#ecfeff" stroke="#0891b2" stroke-width="2"/>
+  <text x="625" y="50" text-anchor="middle" font-size="18" font-weight="800" fill="#0e7490">WAN</text>
+  <g stroke="#0891b2" stroke-width="2.5" fill="none"><path d="M560 110 Q625 70 690 115"/><path d="M560 110 Q590 170 640 185"/><path d="M690 115 Q690 160 640 185"/></g>
+  <g fill="#fde68a" stroke="#b45309" stroke-width="2"><circle cx="560" cy="110" r="14"/><circle cx="690" cy="115" r="14"/><circle cx="640" cy="185" r="14"/></g>
+  <g font-size="11" fill="#1c1d29" text-anchor="middle"><text x="560" y="140">Accra</text><text x="690" y="145">Lagos</text><text x="640" y="215">London</text></g>
+  <text x="625" y="235" text-anchor="middle" font-size="12.5" fill="#1c1d29">e.g. the Internet (largest WAN)</text>
+  <!-- scale -->
+  <line x1="40" y1="295" x2="720" y2="295" stroke="#94a3b8" stroke-width="2"/>
+  <path d="M720 295 l-10 -6 v12 z" fill="#94a3b8"/>
+  <text x="40" y="318" font-size="13" fill="#62647a">PAN: metres</text>
+  <text x="250" y="318" font-size="13" fill="#62647a">LAN: up to ~1 km</text>
+  <text x="450" y="318" font-size="13" fill="#62647a">MAN: city (~50 km)</text>
+  <text x="640" y="318" font-size="13" fill="#62647a">WAN: world</text>
+</svg>

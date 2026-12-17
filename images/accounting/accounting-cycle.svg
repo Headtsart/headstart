@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="The accounting cycle: eight stages in a loop, from identifying transactions to closing the books">
+  <rect width="760" height="500" rx="14" fill="#ffffff"/>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#059669"/></marker></defs>
+  <text x="380" y="242" text-anchor="middle" font-size="20" font-weight="800" fill="#059669">The accounting</text>
+  <text x="380" y="266" text-anchor="middle" font-size="20" font-weight="800" fill="#059669">cycle</text>
+  <text x="380" y="290" text-anchor="middle" font-size="13" fill="#62647a">repeats every period</text>
+  <rect x="288.0" y="35.0" width="184" height="50" rx="12" fill="#e7f6ec" stroke="#059669" stroke-width="2"/>
+  <text x="380.0" y="56.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1c1d29">1. Identify transactions</text><text x="380.0" y="75.0" text-anchor="middle" font-size="13" fill="#1c1d29">(source documents)</text>
+  <rect x="489.5" y="90.6" width="184" height="50" rx="12" fill="#e7f6ec" stroke="#059669" stroke-width="2"/>
+  <text x="581.5" y="111.6" text-anchor="middle" font-size="14" font-weight="700" fill="#1c1d29">2. Record in books of</text><text x="581.5" y="130.6" text-anchor="middle" font-size="13" fill="#1c1d29">original entry (journals)</text>
+  <rect x="573.0" y="225.0" width="184" height="50" rx="12" fill="#e7f6ec" stroke="#059669" stroke-width="2"/>
+  <text x="665.0" y="246.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1c1d29">3. Post to the ledger</text><text x="665.0" y="265.0" text-anchor="middle" font-size="13" fill="#1c1d29">(T-accounts)</text>
+  <rect x="489.5" y="359.4" width="184" height="50" rx="12" fill="#e7f6ec" stroke="#059669" stroke-width="2"/>
+  <text x="581.5" y="380.4" text-anchor="middle" font-size="14" font-weight="700" fill="#1c1d29">4. Prepare the</text><text x="581.5" y="399.4" text-anchor="middle" font-size="13" fill="#1c1d29">trial balance</text>
+  <rect x="288.0" y="415.0" width="184" height="50" rx="12" fill="#e7f6ec" stroke="#059669" stroke-width="2"/>
+  <text x="380.0" y="436.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1c1d29">5. Make year-end</text><text x="380.0" y="455.0" text-anchor="middle" font-size="13" fill="#1c1d29">adjustments</text>
+  <rect x="86.5" y="359.4" width="184" height="50" rx="12" fill="#e7f6ec" stroke="#059669" stroke-width="2"/>
+  <text x="178.5" y="380.4" text-anchor="middle" font-size="14" font-weight="700" fill="#1c1d29">6. Prepare the adjusted</text><text x="178.5" y="399.4" text-anchor="middle" font-size="13" fill="#1c1d29">trial balance</text>
+  <rect x="3.0" y="225.0" width="184" height="50" rx="12" fill="#e7f6ec" stroke="#059669" stroke-width="2"/>
+  <text x="95.0" y="246.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1c1d29">7. Prepare the</text><text x="95.0" y="265.0" text-anchor="middle" font-size="13" fill="#1c1d29">financial statements</text>
+  <rect x="86.5" y="90.6" width="184" height="50" rx="12" fill="#e7f6ec" stroke="#059669" stroke-width="2"/>
+  <text x="178.5" y="111.6" text-anchor="middle" font-size="14" font-weight="700" fill="#1c1d29">8. Close the books</text><text x="178.5" y="130.6" text-anchor="middle" font-size="13" fill="#1c1d29">(start next period)</text>
+  <line x1="460.6" y1="82.3" x2="504.9" y2="94.5" stroke="#ffffff" stroke-width="9"/><line x1="460.6" y1="82.3" x2="504.9" y2="94.5" stroke="#059669" stroke-width="3.5" marker-end="url(#ar)"/>
+  <line x1="614.9" y1="169.4" x2="633.3" y2="198.9" stroke="#ffffff" stroke-width="9"/><line x1="614.9" y1="169.4" x2="633.3" y2="198.9" stroke="#059669" stroke-width="3.5" marker-end="url(#ar)"/>
+  <line x1="631.6" y1="303.7" x2="613.2" y2="333.3" stroke="#ffffff" stroke-width="9"/><line x1="631.6" y1="303.7" x2="613.2" y2="333.3" stroke="#059669" stroke-width="3.5" marker-end="url(#ar)"/>
+  <line x1="500.9" y1="406.6" x2="456.6" y2="418.9" stroke="#ffffff" stroke-width="9"/><line x1="500.9" y1="406.6" x2="456.6" y2="418.9" stroke="#059669" stroke-width="3.5" marker-end="url(#ar)"/>
+  <line x1="299.4" y1="417.7" x2="255.1" y2="405.5" stroke="#ffffff" stroke-width="9"/><line x1="299.4" y1="417.7" x2="255.1" y2="405.5" stroke="#059669" stroke-width="3.5" marker-end="url(#ar)"/>
+  <line x1="145.1" y1="330.6" x2="126.7" y2="301.1" stroke="#ffffff" stroke-width="9"/><line x1="145.1" y1="330.6" x2="126.7" y2="301.1" stroke="#059669" stroke-width="3.5" marker-end="url(#ar)"/>
+  <line x1="128.4" y1="196.3" x2="146.8" y2="166.7" stroke="#ffffff" stroke-width="9"/><line x1="128.4" y1="196.3" x2="146.8" y2="166.7" stroke="#059669" stroke-width="3.5" marker-end="url(#ar)"/>
+  <line x1="259.1" y1="93.4" x2="303.4" y2="81.1" stroke="#ffffff" stroke-width="9"/><line x1="259.1" y1="93.4" x2="303.4" y2="81.1" stroke="#059669" stroke-width="3.5" marker-end="url(#ar)"/>
+</svg>

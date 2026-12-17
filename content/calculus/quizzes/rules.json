@@ -1,0 +1,16 @@
+{
+  "title": "Differentiation Rules",
+  "questions": [
+    { "id": "ru-01", "q": "Differentiate $y = 3x^4 - \\dfrac{5}{x^2}$.", "options": ["$12x^3 + \\dfrac{10}{x^3}$", "$12x^3 - \\dfrac{10}{x^3}$", "$12x^3 + \\dfrac{10}{x}$", "$3x^3 - 10x$"], "answer": 0, "explain": "$-5x^{-2} \\to +10x^{-3}$. Rewrite fractions as powers first." },
+    { "id": "ru-02", "q": "What is $\\dfrac{d}{dx}\\cos x$?", "options": ["$-\\sin x$", "$\\sin x$", "$\\sec^2 x$", "$-\\cos x$"], "answer": 0, "explain": "The 'co-' functions have a minus sign in their derivatives." },
+    { "id": "ru-03", "q": "The product rule says $(uv)' = $", "options": ["$u'v + uv'$", "$u'v'$", "$u'v - uv'$", "$\\dfrac{u'}{v'}$"], "answer": 0, "explain": "Derivative of the first × the second + the first × derivative of the second." },
+    { "id": "ru-04", "q": "Differentiate $y = x^2\\ln(2x)$.", "options": ["$2x\\ln(2x) + x$", "$2x\\ln(2x) + \\dfrac{x}{2}$", "$\\dfrac{2x}{2x}$", "$2x\\cdot\\dfrac{1}{2x}$"], "answer": 0, "explain": "Product rule, and $\\frac{d}{dx}\\ln(2x) = \\frac1x$, so $x^2\\cdot\\frac1x = x$.", "source": "WIUC May 2024 Q5(iii)" },
+    { "id": "ru-05", "q": "Differentiate $f(x) = \\dfrac{x}{3+e^x}$.", "options": ["$\\dfrac{3+e^x - xe^x}{(3+e^x)^2}$", "$\\dfrac{1}{e^x}$", "$\\dfrac{xe^x - 3 - e^x}{(3+e^x)^2}$", "$\\dfrac{3 + e^x + xe^x}{(3+e^x)^2}$"], "answer": 0, "explain": "Quotient rule: $\\frac{1(3+e^x) - x e^x}{(3+e^x)^2}$.", "source": "WIUC May 2024 Q5(i)" },
+    { "id": "ru-06", "q": "Simplify the derivative of $y = \\dfrac{1-\\sec x}{\\tan x}$.", "options": ["$-\\dfrac{1}{1+\\cos x}$", "$\\dfrac{1}{1+\\cos x}$", "$\\sec x\\tan x$", "$-\\sec^2 x$"], "answer": 0, "explain": "Rewrite as $\\frac{\\cos x - 1}{\\sin x}$, use the quotient rule, then factor $\\sin^2 x = (1-\\cos x)(1+\\cos x)$.", "source": "WIUC May 2024 Q5(ii)" },
+    { "id": "ru-07", "q": "For $f(x) = \\dfrac{x^2}{1+2x}$, what is $f'(x)$?", "options": ["$\\dfrac{2x(1+x)}{(1+2x)^2}$", "$\\dfrac{2x}{2}$", "$\\dfrac{2x^2+2x}{1+2x}$", "$\\dfrac{2}{(1+2x)^3}$"], "answer": 0, "explain": "$\\frac{2x(1+2x) - 2x^2}{(1+2x)^2} = \\frac{2x + 2x^2}{(1+2x)^2}$.", "source": "WIUC Aug 2021 Q4" },
+    { "id": "ru-08", "q": "For that same function, what is $f''(x)$?", "options": ["$\\dfrac{2}{(1+2x)^3}$", "$\\dfrac{2}{(1+2x)^2}$", "$\\dfrac{4x}{(1+2x)^3}$", "$0$"], "answer": 0, "explain": "After cancelling $(1+2x)$, the numerator simplifies to just 2.", "source": "WIUC Aug 2021 Q4" },
+    { "id": "ru-09", "q": "Differentiate $(x^2-4)^3$.", "options": ["$6x(x^2-4)^2$", "$3(x^2-4)^2$", "$3(2x)^2$", "$6x^5$"], "answer": 0, "explain": "Chain rule: $3(x^2-4)^2 \\times 2x$." },
+    { "id": "ru-10", "q": "Differentiate $e^{-t/5}$.", "options": ["$-\\tfrac15 e^{-t/5}$", "$e^{-t/5}$", "$-5e^{-t/5}$", "$\\tfrac{-t}{5}e^{-t/5 - 1}$"], "answer": 0, "explain": "Chain rule: $e^u \\cdot u'$ with $u' = -\\frac15$." },
+    { "id": "ru-11", "q": "What is $\\dfrac{d}{dx}\\tan x$?", "options": ["$\\sec^2 x$", "$\\sec x\\tan x$", "$-\\csc^2 x$", "$\\cot x$"], "answer": 0, "explain": "$\\frac{d}{dx}\\tan x = \\sec^2 x$." }
+  ]
+}

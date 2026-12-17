@@ -1,0 +1,16 @@
+{
+  "title": "NumPy, Pandas & Matplotlib",
+  "questions": [
+    { "id": "py-da-01", "q": "`a = np.array([1, 2, 3])`. What is `a * 2`?", "options": ["[2 4 6]", "[1 2 3 1 2 3]", "12", "Error"], "answer": 0, "explain": "NumPy maths is **vectorised**: it applies to every item. On a plain list, `* 2` repeats it." },
+    { "id": "py-da-02", "q": "Which is a main advantage of NumPy arrays over Python lists for numbers?", "options": ["Fast maths on whole arrays without loops", "They can hold mixed types", "They're built into Python", "They're immutable"], "answer": 0, "explain": "Arrays are compact, single-type and vectorised, often 10 to 100× faster." },
+    { "id": "py-da-03", "q": "For a 2-D array, `marks.mean(axis=0)` gives…", "options": ["The mean of each column", "The mean of each row", "One overall mean", "The first row"], "answer": 0, "explain": "axis=0 goes **down** the rows, giving one result per column. axis=1 goes across, one per row." },
+    { "id": "py-da-04", "q": "A Pandas DataFrame is…", "options": ["A 2-D table of rows and named columns", "A single column", "A chart", "A NumPy function"], "answer": 0, "explain": "One column of a DataFrame is a **Series**." },
+    { "id": "py-da-05", "q": "Which line loads a CSV file into a DataFrame?", "options": ["df = pd.read_csv(\"data.csv\")", "df = pd.open(\"data.csv\")", "df = csv.read(\"data.csv\")", "df = pd.DataFrame(\"data.csv\")"], "answer": 0, "explain": "Also `pd.read_excel`, `pd.read_json` and `pd.read_sql`." },
+    { "id": "py-da-06", "q": "Which correctly keeps rows where score > 50 **and** programme is IT?", "options": ["df[(df[\"score\"] > 50) & (df[\"programme\"] == \"IT\")]", "df[df[\"score\"] > 50 and df[\"programme\"] == \"IT\"]", "df.filter(score > 50, programme = IT)", "df[score > 50 & programme == \"IT\"]"], "answer": 0, "explain": "Pandas needs `&` / `|` with brackets around each condition, not `and` / `or`." },
+    { "id": "py-da-07", "q": "Which removes rows that contain missing values?", "options": ["df.dropna()", "df.fillna()", "df.isnull()", "df.drop_duplicates()"], "answer": 0, "explain": "`fillna` replaces missing values, `isnull` finds them, and `drop_duplicates` removes repeated rows." },
+    { "id": "py-da-08", "q": "Average score per programme in Pandas:", "options": ["df.groupby(\"programme\")[\"score\"].mean()", "df.mean(\"programme\")", "df[\"programme\"].mean(\"score\")", "df.sort_values(\"score\")"], "answer": 0, "explain": "groupby → pick column → aggregate." },
+    { "id": "py-da-09", "q": "Best chart to show how sales changed month by month?", "options": ["Line chart", "Pie chart", "Histogram", "Scatter plot"], "answer": 0, "explain": "Line for trends over time, bar for comparing categories, histogram for a distribution, scatter for a relationship." },
+    { "id": "py-da-10", "q": "Which saves a Matplotlib chart as an image file?", "options": ["plt.savefig(\"chart.png\")", "plt.save(\"chart.png\")", "plt.export(\"chart.png\")", "plt.show(\"chart.png\")"], "answer": 0, "explain": "Call `savefig` **before** `show()`." },
+    { "id": "py-da-11", "q": "`df.describe()` shows…", "options": ["Summary statistics (count, mean, std, min, quartiles, max)", "The column names only", "The first 5 rows", "A bar chart"], "answer": 0, "explain": "`head()` shows the first rows, and `columns` lists the column names." }
+  ]
+}

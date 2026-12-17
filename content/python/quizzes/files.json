@@ -1,0 +1,14 @@
+{
+  "title": "File Handling: Text, CSV & JSON",
+  "questions": [
+    { "id": "py-fi-01", "q": "Which mode **erases** a file's contents before writing?", "options": ["\"w\"", "\"a\"", "\"r\"", "\"x\""], "answer": 0, "explain": "`\"w\"` overwrites. Use `\"a\"` to add to the end." },
+    { "id": "py-fi-02", "q": "Opening a file that doesn't exist with mode `\"r\"` causes…", "options": ["FileNotFoundError", "A new empty file", "None to be returned", "A SyntaxError"], "answer": 0, "explain": "Reading needs the file to exist. `\"w\"` and `\"a\"` would create it." },
+    { "id": "py-fi-03", "q": "Why is `with open(...) as f:` preferred?", "options": ["It closes the file automatically, even if an error happens", "It makes reading faster", "It's the only way to write", "It encrypts the file"], "answer": 0, "explain": "No forgotten `close()`, so data is always saved properly." },
+    { "id": "py-fi-04", "q": "What does `f.readlines()` return?", "options": ["A list of lines (strings)", "One long string", "Only the first line", "The number of lines"], "answer": 0, "explain": "`read()` returns one string, `readline()` one line, and `readlines()` a list of all lines." },
+    { "id": "py-fi-05", "q": "After `f.write(\"rice\")` then `f.write(\"oil\")`, the file contains…", "options": ["riceoil", "rice\\noil", "rice oil", "oil"], "answer": 0, "explain": "`write()` adds **no** newline. Write `\"rice\\n\"` yourself." },
+    { "id": "py-fi-06", "q": "Values read with the `csv` module are always…", "options": ["Strings", "Integers", "Floats", "Whatever type they look like"], "answer": 0, "explain": "Convert with `int()` / `float()` before doing maths." },
+    { "id": "py-fi-07", "q": "Which converts a Python dictionary into a JSON **string**?", "options": ["json.dumps(d)", "json.dump(d)", "json.loads(d)", "json.load(d)"], "answer": 0, "explain": "The `s` means string. `dump`/`load` work with files, `dumps`/`loads` with strings." },
+    { "id": "py-fi-08", "q": "What does `csv.DictReader` give for each row?", "options": ["A dictionary keyed by the header names", "A list of values", "A tuple", "One string"], "answer": 0, "explain": "So you can write `row[\"score\"]` instead of `row[2]`." },
+    { "id": "py-fi-09", "q": "Python's `None` becomes what in JSON?", "options": ["null", "None", "nil", "\"\""], "answer": 0, "explain": "Also `True` → `true` and `False` → `false`." }
+  ]
+}

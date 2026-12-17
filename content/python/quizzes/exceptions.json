@@ -1,0 +1,15 @@
+{
+  "title": "Exceptions & Debugging",
+  "questions": [
+    { "id": "py-ex-01", "q": "What is the primary purpose of a `try...except` block?", "options": ["To handle errors and stop the program crashing", "To loop through a list of exceptions", "To define a class constructor", "To speed up code"], "answer": 0, "explain": "Code that might fail goes in `try`; the `except` block handles the error.", "source": "APU Programming with Python, Final Q1(j)" },
+    { "id": "py-ex-02", "q": "`int(\"twenty\")` raises…", "options": ["ValueError", "TypeError", "NameError", "SyntaxError"], "answer": 0, "explain": "The type (str) is fine for `int()`, but the **value** can't be converted." },
+    { "id": "py-ex-03", "q": "`\"5\" + 3` raises…", "options": ["TypeError", "ValueError", "ZeroDivisionError", "Nothing: it gives 8"], "answer": 0, "explain": "You can't add a str and an int: the types are wrong for `+`." },
+    { "id": "py-ex-04", "q": "When does the `finally` block run?", "options": ["Always, whether or not an error occurred", "Only if an error occurred", "Only if no error occurred", "Never, it's optional decoration"], "answer": 0, "explain": "`finally` is for cleanup such as closing files or connections." },
+    { "id": "py-ex-05", "q": "When does the `else` block of a try statement run?", "options": ["When the try block raised no exception", "When an exception was caught", "Always", "Before the try block"], "answer": 0, "explain": "try → (except if error) / (else if no error) → finally." },
+    { "id": "py-ex-06", "q": "`{\"a\": 1}[\"b\"]` raises…", "options": ["KeyError", "IndexError", "ValueError", "AttributeError"], "answer": 0, "explain": "A missing dictionary key gives a KeyError. A list index out of range gives an IndexError." },
+    { "id": "py-ex-07", "q": "Which statement creates an error on purpose?", "options": ["raise ValueError(\"bad amount\")", "throw ValueError(\"bad amount\")", "error ValueError", "except ValueError"], "answer": 0, "explain": "Python uses `raise` (Java/JavaScript use `throw`)." },
+    { "id": "py-ex-08", "q": "Why is catching specific exceptions better than a bare `except:`?", "options": ["A bare except can hide real bugs you didn't expect", "Bare except is a syntax error", "Specific excepts run faster", "There's no difference"], "answer": 0, "explain": "Handle the errors you expect. Let unexpected ones show up so you can fix them." },
+    { "id": "py-ex-09", "q": "Which kind of error can `try` **not** catch in the same file?", "options": ["SyntaxError", "ValueError", "ZeroDivisionError", "FileNotFoundError"], "answer": 0, "explain": "Syntax errors stop the file from running at all, so the try never starts." },
+    { "id": "py-ex-10", "q": "When reading a traceback, where is the error type and message?", "options": ["On the last line", "On the first line", "In the middle", "It isn't shown"], "answer": 0, "explain": "Read bottom-up: error type and reason last, the line number just above." }
+  ]
+}

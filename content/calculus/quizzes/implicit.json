@@ -1,0 +1,15 @@
+{
+  "title": "Implicit & Logarithmic Differentiation",
+  "questions": [
+    { "id": "im-01", "q": "What is $\\dfrac{d}{dx}(y^3)$ when y is a function of x?", "options": ["$3y^2\\,y'$", "$3y^2$", "$3x^2$", "$y^3\\,y'$"], "answer": 0, "explain": "Chain rule: differentiate as normal, then multiply by $y'$." },
+    { "id": "im-02", "q": "What is $\\dfrac{d}{dx}(xy)$?", "options": ["$y + x\\,y'$", "$y'$", "$x\\,y'$", "$1\\cdot y'$"], "answer": 0, "explain": "It's a product: $1\\cdot y + x\\cdot y'$." },
+    { "id": "im-03", "q": "If $x^2 + y^2 = 25$, then $\\dfrac{dy}{dx} = $", "options": ["$-\\dfrac{x}{y}$", "$\\dfrac{x}{y}$", "$-\\dfrac{y}{x}$", "$2x + 2y$"], "answer": 0, "explain": "$2x + 2yy' = 0 \\Rightarrow y' = -x/y$.", "source": "WIUC May 2024 Q4(a)" },
+    { "id": "im-04", "q": "What is the tangent to $x^2+y^2=25$ at $(3,4)$?", "options": ["$3x + 4y = 25$", "$4x + 3y = 25$", "$y = \\tfrac34x$", "$3x - 4y = 25$"], "answer": 0, "explain": "Slope $-\\frac34$: $y - 4 = -\\frac34(x-3)$, so $3x + 4y = 25$.", "source": "WIUC May 2024 Q4(b)" },
+    { "id": "im-05", "q": "For $y^2 + xy - x^2 = 11$, what is the slope at $(2,3)$?", "options": ["$\\dfrac18$", "$8$", "$-\\dfrac18$", "$\\dfrac{1}{4}$"], "answer": 0, "explain": "$y' = \\frac{2x - y}{2y + x} = \\frac{1}{8}$.", "source": "WIUC Aug 2021 Q6(a)" },
+    { "id": "im-06", "q": "If $x^4 + y^4 = 16$, then $y'' = $", "options": ["$-\\dfrac{48x^2}{y^7}$", "$-\\dfrac{x^3}{y^3}$", "$\\dfrac{48x^2}{y^7}$", "$-\\dfrac{3x^2}{y^3}$"], "answer": 0, "explain": "$y'' = -\\frac{3x^2(x^4+y^4)}{y^7}$, and $x^4 + y^4 = 16$.", "source": "WIUC May 2024 Q9(b)" },
+    { "id": "im-07", "q": "When should you use logarithmic differentiation?", "options": ["When both the base and the power contain x, e.g. $x^x$", "For every polynomial", "Only for $\\ln x$", "When there's no y"], "answer": 0, "explain": "Neither the power rule nor the exponential rule works when both base and power vary." },
+    { "id": "im-08", "q": "Differentiate $y = \\sqrt{x^x}$.", "options": ["$\\tfrac12\\sqrt{x^x}(\\ln x + 1)$", "$\\tfrac{x}{2}x^{x/2-1}$", "$\\sqrt{x^x}\\ln x$", "$\\tfrac{1}{2\\sqrt{x^x}}$"], "answer": 0, "explain": "$\\ln y = \\frac x2\\ln x \\Rightarrow \\frac{y'}{y} = \\frac12(\\ln x + 1)$.", "source": "WIUC May 2024 Q6" },
+    { "id": "im-09", "q": "Differentiate $f(x) = x^{\\ln x}$.", "options": ["$2\\ln x\\cdot x^{\\ln x - 1}$", "$\\ln x\\cdot x^{\\ln x - 1}$", "$x^{\\ln x}\\ln x$", "$\\dfrac{1}{x}x^{\\ln x}$"], "answer": 0, "explain": "$\\ln f = (\\ln x)^2 \\Rightarrow \\frac{f'}{f} = \\frac{2\\ln x}{x}$.", "source": "WIUC Aug 2021 Q3" },
+    { "id": "im-10", "q": "What is the slope of $y + x\\cos y = \\pi - 3$ at $(3, \\pi)$?", "options": ["1", "−1", "0", "π"], "answer": 0, "explain": "$y' = \\frac{-\\cos y}{1 - x\\sin y} = \\frac{1}{1} = 1$, so the tangent is $y = x + \\pi - 3$.", "source": "WIUC Aug 2021 Q7" }
+  ]
+}

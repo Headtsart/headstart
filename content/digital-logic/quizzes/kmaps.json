@@ -1,0 +1,127 @@
+{
+  "title": "Karnaugh Maps",
+  "questions": [
+    {
+      "id": "km-01",
+      "q": "In what order are the columns of a 4-variable K-map labelled?",
+      "options": ["00, 01, 11, 10", "00, 01, 10, 11", "00, 10, 01, 11", "11, 10, 01, 00"],
+      "answer": 0,
+      "explain": "**Gray code**: 00 → 01 → 11 → 10. Each step changes exactly one bit, so neighbouring cells differ in only one variable."
+    },
+    {
+      "id": "km-02",
+      "q": "Why do K-maps use Gray code order?",
+      "options": [
+        "So that neighbouring cells differ in exactly one variable",
+        "Because it's the same as counting in binary",
+        "To make the map look neater",
+        "So that every cell has a 1"
+      ],
+      "answer": 0,
+      "explain": "Neighbours that differ in **one** variable can be combined, and that variable cancels: XY + XY' = X."
+    },
+    {
+      "id": "km-03",
+      "q": "Which group sizes are allowed on a K-map?",
+      "options": ["1, 2, 4, 8, 16", "1, 2, 3, 4", "2, 4, 6, 8", "Any size"],
+      "answer": 0,
+      "explain": "Groups must be rectangles whose size is a **power of 2**. A group of 3 or 6 can't be described by a single product term."
+    },
+    {
+      "id": "km-04",
+      "q": "On a 4-variable K-map, a group of **4** cells gives a term with how many literals?",
+      "options": ["2", "1", "3", "4"],
+      "answer": 0,
+      "explain": "A group of 4 removes 2 variables, leaving 4 − 2 = **2** literals. (Group of 2 → 3 literals, group of 8 → 1 literal.)"
+    },
+    {
+      "id": "km-05",
+      "q": "Which of these is **NOT** a neighbour of m0 on a 4-variable K-map?",
+      "options": ["m5", "m1", "m2", "m8"],
+      "answer": 0,
+      "explain": "m0's neighbours are m1 (right), m4 (below), m2 (wrapping left ↔ right) and m8 (wrapping top ↔ bottom). **m5** is diagonal, and diagonal cells are never neighbours."
+    },
+    {
+      "id": "km-06",
+      "q": "A 4-variable map has 1s only in the four corners: Σm(0, 2, 8, 10). What is the simplest SOP?",
+      "options": ["B'D'", "A'B' + AB'", "BD", "A'C' + AC"],
+      "answer": 0,
+      "explain": "Because the edges wrap around, the 4 corners form **one group of 4**. B = 0 and D = 0 throughout, so F = **B'D'**."
+    },
+    {
+      "id": "km-07",
+      "q": "On a 3-variable map, cells m3 (011) and m7 (111) are grouped. What term do they give?",
+      "options": ["BC", "AB", "A'BC", "AC"],
+      "answer": 0,
+      "explain": "A changes (0 → 1), so it's dropped. B = 1 and C = 1 stay the same, so the term is **BC**."
+    },
+    {
+      "id": "km-08",
+      "q": "Simplify F = Σm(3, 5, 6, 7) (the majority / voting function).",
+      "options": ["AB + AC + BC", "A + B + C", "ABC", "A'BC + AB'C + ABC'"],
+      "answer": 0,
+      "explain": "Three overlapping groups of 2, all using m7: **AB + AC + BC**."
+    },
+    {
+      "id": "km-09",
+      "q": "Can K-map groups overlap?",
+      "options": ["Yes, a 1 may be in several groups if that makes the groups bigger", "No, each 1 must be in exactly one group", "Only for POS", "Only in 4-variable maps"],
+      "answer": 0,
+      "explain": "Overlapping is allowed and often needed. Because X + X = X, using a 1 twice doesn't change the function."
+    },
+    {
+      "id": "km-10",
+      "q": "How should you treat a don't-care (X) cell?",
+      "options": [
+        "As a 1 only if it helps make a bigger group; otherwise ignore it",
+        "Always as 1",
+        "Always as 0",
+        "Every X must be covered by a group"
+      ],
+      "answer": 0,
+      "explain": "Don't-cares are **optional**. Include them when they let you make a bigger group, and ignore them otherwise."
+    },
+    {
+      "id": "km-11",
+      "q": "In a 7-segment display driven by a 4-bit digit (0–9), why are inputs 10–15 treated as don't-cares?",
+      "options": ["They never occur, so their output doesn't matter", "They are errors that must show 0", "They show the letters A–F", "They switch the display off"],
+      "answer": 0,
+      "explain": "A single decimal digit only uses 0–9, so 1010–1111 **never happen**. Marking them X lets the K-map make bigger groups and a simpler circuit."
+    },
+    {
+      "id": "km-12",
+      "q": "For F = Σm(1, 3, 4, 6, 7, 9, 10, 11, 12, 13), which of these is a correct minimal SOP?",
+      "options": [
+        "B'D + AB'C + ABC' + A'BD' + A'CD",
+        "B'D + A'B + AC",
+        "BD + AB'C + ABC' + A'BD'",
+        "B'D + AB' + BC'"
+      ],
+      "answer": 0,
+      "explain": "The group of 4 is **B'D**, and the remaining 1s need four pairs: AB'C, ABC', A'BD', A'CD. The other options either cover 0-cells (A'B includes m5, which is 0) or miss 1s.",
+      "source": "DCIT 203 2020/21 Q4(c)(ii)"
+    },
+    {
+      "id": "km-13",
+      "q": "In the exam K-map above, why must m10 be grouped with m11?",
+      "options": ["Its other neighbours (m8, m14, m2) are all 0", "Because m10 and m11 are in the same column", "Because m10 is a don't-care", "Every cell must be paired with the cell to its left"],
+      "answer": 0,
+      "explain": "m10's neighbours are m11, m8, m14 and m2. Only m11 is a 1, so **AB'C** is an essential group.",
+      "source": "DCIT 203 2020/21 Q4(c)(ii)"
+    },
+    {
+      "id": "km-14",
+      "q": "When grouping **0s** for a POS answer, a group where A = 0 and B = 1 throughout gives which sum term?",
+      "options": ["(A + B')", "(A' + B)", "A'B", "AB'"],
+      "answer": 0,
+      "explain": "For POS, the convention is reversed: always 0 → plain, always 1 → complemented. So A = 0, B = 1 gives **(A + B')**."
+    },
+    {
+      "id": "km-15",
+      "q": "Simplify F = Σm(0, 1, 2, 4, 5, 6) (3 variables).",
+      "options": ["B' + C'", "A' + B'", "B'C'", "A'B' + AC'"],
+      "answer": 0,
+      "explain": "Columns BC = 00 and 01 give **B'** (a group of 4: m0, m1, m4, m5). Columns BC = 00 and 10 wrap together to give **C'** (m0, m2, m4, m6). So F = **B' + C'**."
+    }
+  ]
+}

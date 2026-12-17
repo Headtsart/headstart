@@ -1,0 +1,15 @@
+[
+  { "topic": "osi", "source": "Practice question (no past paper available yet)", "marks": 14, "text": "List the seven layers of the OSI model. Explain the function of each layer and give one protocol or device that operates at each.", "solvedIn": "osi" },
+  { "topic": "osi", "source": "Practice question (no past paper available yet)", "marks": 6, "text": "What is encapsulation? Name the protocol data unit (PDU) at the Transport, Network, Data Link and Physical layers.", "solvedIn": "osi" },
+  { "topic": "topologies", "source": "Practice question (no past paper available yet)", "marks": 12, "text": "With the aid of diagrams, explain the bus, star, ring and mesh topologies, giving one advantage and one disadvantage of each.", "solvedIn": "topologies" },
+  { "topic": "devices", "source": "Practice question (from NET101 lesson objectives)", "marks": 9, "text": "Describe the function and operation of a hub, a switch and a router.", "solvedIn": "devices" },
+  { "topic": "devices", "source": "Practice question (from NET101 lesson objectives)", "marks": 6, "text": "Describe the function and operation of a firewall and a gateway.", "solvedIn": "devices" },
+  { "topic": "devices", "source": "Practice question (from NET101 lesson objectives)", "marks": 6, "text": "Describe the function and operation of Layer 2 switching, Layer 3 switching and routing.", "solvedIn": "devices" },
+  { "topic": "intro", "source": "Practice question (from NET101 lesson objectives)", "marks": 6, "text": "Describe the functionality of LAN, MAN and WAN networks, giving an example of each.", "solvedIn": "intro" },
+  { "topic": "media", "source": "Practice question (from NET101 lesson objectives)", "marks": 8, "text": "Identify the possible media types for LAN and WAN connections. Compare twisted pair, coaxial and fibre optic cable in terms of bandwidth, distance and cost.", "solvedIn": "media" },
+  { "topic": "tcpip", "source": "Practice question (no past paper available yet)", "marks": 6, "text": "Distinguish between TCP and UDP, giving two applications of each.", "solvedIn": "tcpip" },
+  { "topic": "ip-addressing", "source": "Practice question (no past paper available yet)", "marks": 6, "text": "Distinguish between a MAC address and an IP address.", "solvedIn": "ip-addressing" },
+  { "topic": "ip-addressing", "source": "Practice question (no past paper available yet)", "marks": 6, "text": "State the classes of IPv4 addresses with their first-octet ranges and default subnet masks, and list the private address ranges.", "solvedIn": "ip-addressing" },
+  { "topic": "subnetting", "source": "Practice question (no past paper available yet)", "marks": 10, "text": "For the host 192.168.5.130/27, find the subnet mask, network address, broadcast address, first and last usable hosts, and number of usable hosts.", "solvedIn": "subnetting" },
+  { "topic": "subnetting", "source": "Practice question (no past paper available yet)", "marks": 10, "text": "Subnet 192.168.1.0/24 into 8 equal subnets. State the new mask and list each subnet's network and broadcast address.", "solvedIn": "subnetting" }
+]

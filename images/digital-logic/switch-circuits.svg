@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="AND is two switches in series; OR is two switches in parallel">
+  <rect width="760" height="270" rx="14" fill="#ffffff"/>
+  <defs>
+    <style>
+      .w { stroke: #1c1d29; stroke-width: 2.5; fill: none; stroke-linecap: round; }
+      .t { font-size: 17px; font-weight: 700; fill: #4f46e5; text-anchor: middle; }
+      .l { font-size: 15px; font-weight: 700; fill: #1c1d29; text-anchor: middle; }
+      .c { font-size: 14px; fill: #62647a; text-anchor: middle; }
+      .gap { fill: #ffffff; }
+    </style>
+    <!-- open switch: 40 wide, centred on wire at y=0 -->
+    <g id="sw"><rect class="gap" x="0" y="-4" width="40" height="8"/><circle cx="0" cy="0" r="3.5" fill="#1c1d29"/><circle cx="40" cy="0" r="3.5" fill="#1c1d29"/><path class="w" d="M0,0 L36,-18"/></g>
+    <!-- battery on a vertical wire, centred at 0,0 -->
+    <g id="bat"><rect class="gap" x="-5" y="-9" width="10" height="18"/><path class="w" d="M-14,-7 H14"/><path d="M-8,7 H8" stroke="#1c1d29" stroke-width="5"/></g>
+    <!-- bulb on a vertical wire -->
+    <g id="bulb"><circle cx="0" cy="0" r="16" fill="#fff7cc" stroke="#1c1d29" stroke-width="2.5"/><path class="w" d="M-11,-11 L11,11 M11,-11 L-11,11"/></g>
+  </defs>
+
+  <!-- AND: series -->
+  <text class="t" x="190" y="32">AND = switches in series</text>
+  <path class="w" d="M50,80 H330 V200 H50 Z"/>
+  <use href="#sw" x="110" y="80"/><text class="l" x="130" y="58">A</text>
+  <use href="#sw" x="210" y="80"/><text class="l" x="230" y="58">B</text>
+  <use href="#bat" x="50" y="140"/>
+  <use href="#bulb" x="330" y="140"/>
+  <text class="c" x="190" y="235">Current has ONE path: it must pass</text>
+  <text class="c" x="190" y="254">through A and B, so the bulb needs both closed.</text>
+
+  <!-- OR: parallel -->
+  <text class="t" x="575" y="32">OR = switches in parallel</text>
+  <path class="w" d="M430,80 H720 V200 H430 Z"/>
+  <path class="w" d="M510,80 V135 H640 V80"/>
+  <use href="#sw" x="555" y="80"/><text class="l" x="575" y="58">A</text>
+  <use href="#sw" x="555" y="135"/><text class="l" x="575" y="113">B</text>
+  <use href="#bat" x="430" y="140"/>
+  <use href="#bulb" x="720" y="140"/>
+  <text class="c" x="575" y="235">Current has TWO paths: closing</text>
+  <text class="c" x="575" y="254">either A or B lights the bulb.</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="Standard symbols for the seven logic gates: AND, OR, NOT, NAND, NOR, XOR, XNOR">
+  <rect width="760" height="290" rx="14" fill="#ffffff"/>
+  <defs>
+    <style>
+      .w { stroke: #1c1d29; stroke-width: 2.5; fill: none; }
+      .g { stroke: #1c1d29; stroke-width: 2.5; fill: #eef0ff; stroke-linejoin: round; }
+      .n { font-size: 17px; font-weight: 700; fill: #4f46e5; text-anchor: middle; }
+      .l { font-size: 14px; fill: #1c1d29; font-weight: 600; }
+      .e { font-size: 14px; fill: #62647a; text-anchor: middle; font-family: Consolas, monospace; }
+    </style>
+    <!-- 2-input wiring and labels shared by most cells -->
+    <g id="in2"><path class="w" d="M20,42 H70 M20,68 H70"/><text class="l" x="6" y="47">A</text><text class="l" x="6" y="73">B</text></g>
+    <path id="and" class="g" d="M60,30 H85 A25,25 0 0 1 85,80 H60 Z"/>
+    <path id="or" class="g" d="M58,30 Q78,55 58,80 Q95,80 115,55 Q95,30 58,30 Z"/>
+  </defs>
+
+  <!-- Row 1 -->
+  <g transform="translate(0,10)">
+    <text class="n" x="90" y="20">AND</text>
+    <use href="#in2"/><path class="w" d="M110,55 H165"/><use href="#and"/>
+    <text class="l" x="168" y="60">Y</text><text class="e" x="90" y="108">Y = A·B</text>
+  </g>
+  <g transform="translate(190,10)">
+    <text class="n" x="90" y="20">OR</text>
+    <use href="#in2"/><path class="w" d="M115,55 H165"/><use href="#or"/>
+    <text class="l" x="168" y="60">Y</text><text class="e" x="90" y="108">Y = A + B</text>
+  </g>
+  <g transform="translate(380,10)">
+    <text class="n" x="90" y="20">NOT</text>
+    <path class="w" d="M20,55 H65 M110,55 H165"/><text class="l" x="6" y="60">A</text>
+    <path class="g" d="M65,35 L100,55 L65,75 Z"/><circle class="g" cx="105" cy="55" r="5"/>
+    <text class="l" x="168" y="60">Y</text><text class="e" x="90" y="108">Y = A'</text>
+  </g>
+  <g transform="translate(570,10)">
+    <text class="n" x="90" y="20">NAND</text>
+    <use href="#in2"/><path class="w" d="M120,55 H165"/><use href="#and"/><circle class="g" cx="115" cy="55" r="5"/>
+    <text class="l" x="168" y="60">Y</text><text class="e" x="90" y="108">Y = (A·B)'</text>
+  </g>
+
+  <!-- Row 2 -->
+  <g transform="translate(0,150)">
+    <text class="n" x="90" y="20">NOR</text>
+    <use href="#in2"/><path class="w" d="M125,55 H165"/><use href="#or"/><circle class="g" cx="120" cy="55" r="5"/>
+    <text class="l" x="168" y="60">Y</text><text class="e" x="90" y="108">Y = (A + B)'</text>
+  </g>
+  <g transform="translate(190,150)">
+    <text class="n" x="90" y="20">XOR</text>
+    <use href="#in2"/><path class="w" d="M115,55 H165"/><path class="w" d="M49,30 Q69,55 49,80"/><use href="#or"/>
+    <text class="l" x="168" y="60">Y</text><text class="e" x="90" y="108">Y = A ⊕ B</text>
+  </g>
+  <g transform="translate(380,150)">
+    <text class="n" x="90" y="20">XNOR</text>
+    <use href="#in2"/><path class="w" d="M125,55 H165"/><path class="w" d="M49,30 Q69,55 49,80"/><use href="#or"/><circle class="g" cx="120" cy="55" r="5"/>
+    <text class="l" x="168" y="60">Y</text><text class="e" x="90" y="108">Y = (A ⊕ B)'</text>
+  </g>
+  <g transform="translate(570,150)">
+    <rect x="10" y="8" width="165" height="110" rx="10" fill="#fdf5e1"/>
+    <circle class="g" cx="40" cy="40" r="7"/>
+    <text class="l" x="56" y="45">bubble = NOT</text>
+    <text x="22" y="74" font-size="13" fill="#62647a">AND shape: flat back,</text>
+    <text x="22" y="92" font-size="13" fill="#62647a">OR shape: curved back,</text>
+    <text x="22" y="110" font-size="13" fill="#62647a">XOR: extra curved line</text>
+  </g>
+</svg>

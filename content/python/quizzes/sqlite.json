@@ -1,0 +1,15 @@
+{
+  "title": "Python & Databases (SQLite)",
+  "questions": [
+    { "id": "py-sq-01", "q": "CRUD stands for…", "options": ["Create, Read, Update, Delete", "Copy, Run, Undo, Delete", "Create, Run, Use, Drop", "Connect, Read, Upload, Disconnect"], "answer": 0, "explain": "In SQL: INSERT, SELECT, UPDATE, DELETE." },
+    { "id": "py-sq-02", "q": "Which SQL statement **reads** data?", "options": ["SELECT", "INSERT", "UPDATE", "CREATE"], "answer": 0, "explain": "`SELECT name FROM students WHERE score > 50`." },
+    { "id": "py-sq-03", "q": "Why must you call `con.commit()` after an INSERT?", "options": ["To make the change permanent", "To open the database", "To read the results", "To create the table"], "answer": 0, "explain": "Uncommitted changes are lost when the connection closes." },
+    { "id": "py-sq-04", "q": "Which is the **safe** way to insert a user's input?", "options": ["cur.execute(\"INSERT INTO t VALUES (?)\", (name,))", "cur.execute(f\"INSERT INTO t VALUES ('{name}')\")", "cur.execute(\"INSERT INTO t VALUES ('\" + name + \"')\")", "cur.execute(\"INSERT INTO t VALUES (name)\")"], "answer": 0, "explain": "`?` placeholders stop **SQL injection**. Never build SQL from user text with f-strings or `+`." },
+    { "id": "py-sq-05", "q": "Do you need to `pip install` sqlite3?", "options": ["No, it's part of the standard library", "Yes, from PyPI", "Only on Windows", "Only with Pandas"], "answer": 0, "explain": "`import sqlite3` works on any normal Python installation." },
+    { "id": "py-sq-06", "q": "What does `cur.fetchall()` return?", "options": ["A list of rows, each a tuple", "One row", "The number of rows", "A dictionary"], "answer": 0, "explain": "`fetchone()` returns a single tuple (or None)." },
+    { "id": "py-sq-07", "q": "A primary key is…", "options": ["A column that uniquely identifies each row", "The first column of every table", "A password for the database", "The table's name"], "answer": 0, "explain": "e.g. `id INTEGER PRIMARY KEY`." },
+    { "id": "py-sq-08", "q": "What's the correct order?", "options": ["connect → cursor → execute → commit → close", "cursor → connect → commit → execute → close", "execute → connect → close → commit", "connect → commit → execute → close"], "answer": 0, "explain": "Open the connection, get a cursor, run SQL, save, close." },
+    { "id": "py-sq-09", "q": "With `with con:`, what happens if an error occurs halfway through two updates?", "options": ["Both are undone (rolled back)", "The first is saved, the second isn't", "Both are saved", "The database is deleted"], "answer": 0, "explain": "All or nothing: this is a **transaction**." },
+    { "id": "py-sq-10", "q": "`(name,)` in `execute(\"... ?\", (name,))`. Why the comma?", "options": ["It makes a one-item tuple", "It's a typo", "It separates SQL from Python", "It's required after every variable"], "answer": 0, "explain": "`(name)` is just name in brackets. The parameters must be a sequence." }
+  ]
+}

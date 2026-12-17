@@ -1,0 +1,101 @@
+{
+    "title":  "The Accounting Equation",
+    "questions":  [
+                      {
+                          "id":  "ae-01",
+                          "q":  "Which is the accounting equation?",
+                          "options":  [
+                                          "Assets = Liabilities + Capital",
+                                          "Assets = Capital − Liabilities",
+                                          "Liabilities = Assets + Capital",
+                                          "Capital = Assets + Liabilities"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Everything the business owns was financed by the owner or by others."
+                      },
+                      {
+                          "id":  "ae-02",
+                          "q":  "Assets are ₵48,000 and liabilities ₵13,500. What is the capital?",
+                          "options":  [
+                                          "₵34,500",
+                                          "₵61,500",
+                                          "₵13,500",
+                                          "₵48,000"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Capital = A − L = 48,000 − 13,500."
+                      },
+                      {
+                          "id":  "ae-03",
+                          "q":  "Buying goods **on credit** causes…",
+                          "options":  [
+                                          "Asset ↑ and liability ↑",
+                                          "Asset ↑ and asset ↓",
+                                          "Asset ↓ and liability ↓",
+                                          "Capital ↑ and asset ↑"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Inventory rises, and so does what you owe (payables)."
+                      },
+                      {
+                          "id":  "ae-04",
+                          "q":  "Buying equipment **for cash** causes…",
+                          "options":  [
+                                          "One asset up, another asset down",
+                                          "Asset ↑ and liability ↑",
+                                          "Capital ↓",
+                                          "Liability ↓"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Equipment ↑ and cash ↓. The total of the assets doesn't change."
+                      },
+                      {
+                          "id":  "ae-05",
+                          "q":  "The owner takes ₵200 cash for personal use. The effect is…",
+                          "options":  [
+                                          "Assets ↓ and capital ↓",
+                                          "Assets ↓ and liabilities ↓",
+                                          "Expenses ↑ and assets ↑",
+                                          "No effect"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Drawings reduce capital."
+                      },
+                      {
+                          "id":  "ae-06",
+                          "q":  "Which is a **liability**?",
+                          "options":  [
+                                          "A bank loan",
+                                          "Inventory",
+                                          "Trade receivables",
+                                          "Equipment"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Liabilities are amounts owed to others."
+                      },
+                      {
+                          "id":  "ae-07",
+                          "q":  "Which is a **current** asset?",
+                          "options":  [
+                                          "Trade receivables",
+                                          "Land",
+                                          "Motor vehicle",
+                                          "Furniture"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Current assets turn into cash within a year."
+                      },
+                      {
+                          "id":  "ae-08",
+                          "q":  "Selling goods costing ₵1,000 for ₵1,600 cash increases capital by…",
+                          "options":  [
+                                          "₵600",
+                                          "₵1,600",
+                                          "₵1,000",
+                                          "₵0"
+                                      ],
+                          "answer":  0,
+                          "explain":  "The profit (1,600 − 1,000) belongs to the owner."
+                      }
+                  ]
+}

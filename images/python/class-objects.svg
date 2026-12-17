@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="Left: one BankAccount class creates two objects with their own balances. Right: Dog and Cat inherit eat() from Animal and add bark() and meow()">
+  <rect width="760" height="400" rx="14" fill="#ffffff"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#334155"/></marker>
+  <marker id="t" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/></marker></defs>
+  <text x="190" y="32" text-anchor="middle" font-size="16" font-weight="800" fill="#1d4ed8">Class → objects</text>
+  <text x="570" y="32" text-anchor="middle" font-size="16" font-weight="800" fill="#1d4ed8">Inheritance</text>
+  <!-- class -->
+  <rect x="95" y="50" width="190" height="110" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="190" y="74" text-anchor="middle" font-size="15" font-weight="800" fill="#1e3a8a">class BankAccount</text>
+  <line x1="95" y1="84" x2="285" y2="84" stroke="#1d4ed8"/>
+  <g font-family="Consolas, monospace" font-size="13" fill="#1c1d29"><text x="108" y="104">owner, balance</text><text x="108" y="126">deposit()</text><text x="108" y="146">withdraw()</text></g>
+  <text x="190" y="178" text-anchor="middle" font-size="12" fill="#62647a">the blueprint</text>
+  <g stroke="#334155" stroke-width="2" marker-end="url(#a)"><line x1="150" y1="185" x2="105" y2="228"/><line x1="230" y1="185" x2="275" y2="228"/></g>
+  <text x="190" y="215" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#475569">BankAccount(...)</text>
+  <g font-family="Consolas, monospace" font-size="13" fill="#1c1d29">
+    <rect x="25" y="232" width="160" height="90" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="38" y="254" font-weight="700" fill="#1e3a8a">ama</text><text x="38" y="278">owner = "Ama"</text><text x="38" y="300">balance = 700</text>
+    <rect x="195" y="232" width="160" height="90" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="208" y="254" font-weight="700" fill="#1e3a8a">kofi</text><text x="208" y="278">owner = "Kofi"</text><text x="208" y="300">balance = 0</text>
+  </g>
+  <text x="190" y="350" text-anchor="middle" font-size="12.5" fill="#62647a">two objects (instances): same methods,</text>
+  <text x="190" y="368" text-anchor="middle" font-size="12.5" fill="#62647a">their own data, reached through self</text>
+  <!-- inheritance -->
+  <rect x="475" y="55" width="190" height="80" rx="8" fill="#e7f6ec" stroke="#059669" stroke-width="2"/>
+  <text x="570" y="80" text-anchor="middle" font-size="15" font-weight="800" fill="#047857">Animal</text>
+  <line x1="475" y1="90" x2="665" y2="90" stroke="#059669"/>
+  <g font-family="Consolas, monospace" font-size="13" fill="#1c1d29"><text x="490" y="110">name</text><text x="490" y="128">eat()</text></g>
+  <g stroke="#334155" stroke-width="2" fill="none"><path d="M480 240 V190 H570 V138" marker-end="url(#t)"/><path d="M660 240 V190 H570"/></g>
+  <rect x="400" y="240" width="160" height="80" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="480" y="264" text-anchor="middle" font-size="15" font-weight="800" fill="#92400e">Dog(Animal)</text>
+  <text x="415" y="296" font-family="Consolas, monospace" font-size="13" fill="#1c1d29">bark()</text>
+  <rect x="580" y="240" width="160" height="80" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="660" y="264" text-anchor="middle" font-size="15" font-weight="800" fill="#92400e">Cat(Animal)</text>
+  <text x="595" y="296" font-family="Consolas, monospace" font-size="13" fill="#1c1d29">meow()</text>
+  <text x="570" y="350" text-anchor="middle" font-size="12.5" fill="#62647a">Dog and Cat inherit name and eat() from Animal,</text>
+  <text x="570" y="368" text-anchor="middle" font-size="12.5" fill="#62647a">and add only what is new. (Cats can't bark.)</text>
+</svg>

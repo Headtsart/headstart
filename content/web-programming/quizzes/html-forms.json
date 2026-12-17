@@ -1,0 +1,137 @@
+{
+  "title": "Tables, Forms & Semantic HTML5",
+  "questions": [
+    {
+      "id": "wp-hf-01",
+      "q": "In a table, `<tr>` stands for…",
+      "options": [
+        "A table row",
+        "A table reference",
+        "A text row",
+        "A table title"
+      ],
+      "answer": 0,
+      "explain": "`tr` = row, `th` = header cell, `td` = data cell."
+    },
+    {
+      "id": "wp-hf-02",
+      "q": "Which makes a cell stretch across 3 columns?",
+      "options": [
+        "colspan=\"3\"",
+        "rowspan=\"3\"",
+        "span=\"3\"",
+        "cols=\"3\""
+      ],
+      "answer": 0,
+      "explain": "`colspan` merges across columns. `rowspan` merges down rows."
+    },
+    {
+      "id": "wp-hf-03",
+      "q": "Which form method puts the data in the URL?",
+      "options": [
+        "GET",
+        "POST",
+        "PUT",
+        "SEND"
+      ],
+      "answer": 0,
+      "explain": "GET adds `?name=value` to the URL. POST sends the data in the request body, so it's not visible in the URL."
+    },
+    {
+      "id": "wp-hf-04",
+      "q": "Which method should a login form with a password use?",
+      "options": [
+        "POST",
+        "GET",
+        "Either is equally safe",
+        "LINK"
+      ],
+      "answer": 0,
+      "explain": "Don't put passwords in URLs, which are saved in history and logs."
+    },
+    {
+      "id": "wp-hf-05",
+      "q": "What does the form's `action` attribute specify?",
+      "options": [
+        "Where the data is sent",
+        "How the data is sent",
+        "The form's name",
+        "The submit button text"
+      ],
+      "answer": 0,
+      "explain": "`action` = which server script processes the data. `method` = GET or POST."
+    },
+    {
+      "id": "wp-hf-06",
+      "q": "A user may choose only ONE gender. Use…",
+      "options": [
+        "Radio buttons with the same name",
+        "Checkboxes",
+        "A textarea",
+        "Radio buttons with different names"
+      ],
+      "answer": 0,
+      "explain": "Radios sharing a `name` form one group, so only one can be selected."
+    },
+    {
+      "id": "wp-hf-07",
+      "q": "An input without a `name` attribute is…",
+      "options": [
+        "Not sent to the server",
+        "Sent with the name 'input'",
+        "Invalid HTML that won't display",
+        "Sent twice"
+      ],
+      "answer": 0,
+      "explain": "The name is the key the server uses, e.g. `$_POST[\"email\"]`."
+    },
+    {
+      "id": "wp-hf-08",
+      "q": "Which creates a drop-down list?",
+      "options": [
+        "`<select>` with `<option>`s",
+        "`<input type=\"list\">`",
+        "`<dropdown>`",
+        "`<ul>` with `<li>`s"
+      ],
+      "answer": 0,
+      "explain": "`<select name=\"programme\"><option>BSc IT</option></select>`"
+    },
+    {
+      "id": "wp-hf-09",
+      "q": "Which is a semantic HTML5 element for the main navigation links?",
+      "options": [
+        "`<nav>`",
+        "`<div>`",
+        "`<span>`",
+        "`<menu-bar>`"
+      ],
+      "answer": 0,
+      "explain": "Also `header`, `main`, `section`, `article`, `aside`, `footer`."
+    },
+    {
+      "id": "wp-hf-10",
+      "q": "Which attribute stops a form being submitted while a field is empty?",
+      "options": [
+        "required",
+        "placeholder",
+        "value",
+        "checked"
+      ],
+      "answer": 0,
+      "explain": "It's an HTML5 validation attribute, but the server must still check the data."
+    },
+    {
+      "id": "wp-hf-11",
+      "q": "Which entity displays the < character?",
+      "options": [
+        "`&lt;`",
+        "`&gt;`",
+        "`&amp;`",
+        "`&nbsp;`"
+      ],
+      "answer": 0,
+      "explain": "`&lt;` = less than, `&gt;` = greater than, `&amp;` = ampersand."
+    }
+  ]
+}

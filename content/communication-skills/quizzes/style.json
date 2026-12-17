@@ -1,0 +1,17 @@
+{
+  "title": "Style: Register, Spelling, Punctuation & Editing",
+  "questions": [
+    { "id": "cs-st-01", "q": "A register is…", "options": ["A group of words belonging to a particular field or area of life", "A list of students in a class", "The loudness of a voice", "A type of punctuation"], "answer": 0, "explain": "For example, the register of computers: software, cursor, modem, download." },
+    { "id": "cs-st-02", "q": "Which is spelt correctly?", "options": ["accommodate", "accomodate", "acommodate", "accommadate"], "answer": 0, "explain": "Double c, double m." },
+    { "id": "cs-st-03", "q": "Which is correct?", "options": ["The dog wagged its tail.", "The dog wagged it's tail.", "The dog wagged its' tail.", "The dog wagged it is tail."], "answer": 0, "explain": "\"Its\" is possessive. \"It's\" = it is. \"Its'\" does not exist." },
+    { "id": "cs-st-04", "q": "Which sentence uses the semicolon correctly?", "options": ["Many are called; few are chosen.", "Many are called; and few are chosen.", "Many; are called few are chosen.", "Many are called few; are chosen."], "answer": 0, "explain": "A semicolon joins two complete, related sentences without a conjunction." },
+    { "id": "cs-st-05", "q": "Which shows the plural possessive correctly?", "options": ["children's rights", "childrens' rights", "childrens rights", "childrens's rights"], "answer": 0, "explain": "\"Children\" is already plural, so add 's. There is no word \"childrens\"." },
+    { "id": "cs-st-06", "q": "\"I need your ___ on this.\" (British English)", "options": ["advice", "advise", "advize", "advices"], "answer": 0, "explain": "-ce is the noun, -se is the verb: I advise you to take my advice." },
+    { "id": "cs-st-07", "q": "Which punctuation mark introduces a list?", "options": ["Colon", "Semicolon", "Apostrophe", "Hyphen"], "answer": 0, "explain": "For example: \"Bring three things: a pen, a ruler and your ID.\"" },
+    { "id": "cs-st-08", "q": "\"I studied hard, I passed.\" What is the error?", "options": ["A comma splice", "A missing apostrophe", "A spelling error", "Nothing is wrong"], "answer": 0, "explain": "Fix it with a full stop, a semicolon, or \"so\"." },
+    { "id": "cs-st-09", "q": "Which plural is correct?", "options": ["potatoes", "potatos", "potatoe's", "potatoies"], "answer": 0, "explain": "Like tomatoes, heroes, echoes, mangoes. But pianos and radios." },
+    { "id": "cs-st-10", "q": "Which is a hyphen use?", "options": ["a second-hand car", "Globalisation – a curse?", "He said: \"Go\"", "It's late"], "answer": 0, "explain": "Hyphens form compound adjectives. The longer dash marks a break." },
+    { "id": "cs-st-11", "q": "\"We are calling, Dad, to say we're coming.\" The commas show that…", "options": ["Dad is the person being spoken to", "Dad is being called by someone else", "Dad is a list item", "Nothing: the commas are optional"], "answer": 0, "explain": "Commas set off a name in direct address." },
+    { "id": "cs-st-12", "q": "Which should you avoid in formal academic writing?", "options": ["Clichés such as \"last but not least\"", "Active verbs", "Varied sentence length", "Correct punctuation"], "answer": 0, "explain": "Replace clichés with simple words: \"finally\"." }
+  ]
+}

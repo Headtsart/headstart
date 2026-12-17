@@ -1,0 +1,15 @@
+{
+  "title": "Qualities & Development of a Good Paragraph",
+  "questions": [
+    { "id": "cs-gp-01", "q": "A paragraph in which every sentence relates to the controlling idea has…", "options": ["Unity", "Coherence", "Order", "Completeness"], "answer": 0, "explain": "Unity = one idea, nothing off-topic." },
+    { "id": "cs-gp-02", "q": "A paragraph that gives enough details and examples to leave no unanswered questions has…", "options": ["Completeness", "Unity", "Coherence", "Register"], "answer": 0, "explain": "The controlling idea is fully developed." },
+    { "id": "cs-gp-03", "q": "Coherence means…", "options": ["The sentences hold together and flow smoothly from one to the next", "All sentences are about one topic", "Details are in time order", "The paragraph is long"], "answer": 0, "explain": "It's achieved with transitions, pronoun reference and repeated key words." },
+    { "id": "cs-gp-04", "q": "Which is NOT a way of achieving coherence?", "options": ["Adding unrelated facts", "Transitional words", "Pronoun reference", "Repetition of key words"], "answer": 0, "explain": "Unrelated facts break unity and coherence." },
+    { "id": "cs-gp-05", "q": "\"Consequently\", \"therefore\" and \"as a result\" signal…", "options": ["Result", "Contrast", "Addition", "Time"], "answer": 0, "explain": "Contrast is signalled by however, but, on the other hand." },
+    { "id": "cs-gp-06", "q": "A paragraph that starts with details and ends with the general statement uses the…", "options": ["Inductive method", "Deductive method", "Definition method", "Classification method"], "answer": 0, "explain": "The deductive method puts the general statement first." },
+    { "id": "cs-gp-07", "q": "Describing a library from the car park to the reading room uses which kind of order?", "options": ["Space (spatial)", "Time (chronological)", "Question and answer", "Particular to general"], "answer": 0, "explain": "Spatial order moves through a place systematically." },
+    { "id": "cs-gp-08", "q": "A paragraph telling a short story about T. E. Lawrence holding a burning match is developed by…", "options": ["Anecdote", "Classification", "Definition", "Factual details"], "answer": 0, "explain": "An anecdote is a short illustrative story." },
+    { "id": "cs-gp-09", "q": "Breaking a complex subject into types or categories is…", "options": ["Classification", "Comparison", "Cause and effect", "Anecdote"], "answer": 0, "explain": "For example, words classified into nouns, verbs and adjectives." },
+    { "id": "cs-gp-10", "q": "The martial arts paragraph moves from types of martial arts to uniforms and belts. Which quality does it lack?", "options": ["Unity", "Order", "Acceptable language", "Length"], "answer": 0, "explain": "It splits into two ideas, which need two paragraphs." }
+  ]
+}

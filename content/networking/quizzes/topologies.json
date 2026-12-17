@@ -1,0 +1,15 @@
+{
+  "title": "Network Topologies",
+  "questions": [
+    { "id": "nf-tp-01", "q": "In which topology does one break in the main cable bring down the whole network?", "options": ["Bus", "Star", "Mesh", "Extended star"], "answer": 0, "explain": "The backbone is shared. A break leaves unterminated ends, so signals reflect and everything fails." },
+    { "id": "nf-tp-02", "q": "What is the purpose of a terminator in a bus topology?", "options": ["To absorb signals at the ends so they don't bounce back", "To connect the bus to the Internet", "To boost the signal", "To assign IP addresses"], "answer": 0, "explain": "Without terminators, reflected signals cause collisions." },
+    { "id": "nf-tp-03", "q": "In a star topology, what happens if one PC's cable is cut?", "options": ["Only that PC loses its connection", "The whole network fails", "Half the network fails", "Nothing at all"], "answer": 0, "explain": "That's fault isolation, the star's big advantage. If the central switch fails, though, everything fails." },
+    { "id": "nf-tp-04", "q": "The single point of failure in a star topology is…", "options": ["The central switch or hub", "Any one PC", "The terminator", "The token"], "answer": 0, "explain": "Every device depends on the centre." },
+    { "id": "nf-tp-05", "q": "How many links does a full mesh of 6 devices need?", "options": ["15", "30", "6", "12"], "answer": 0, "explain": "n(n−1)/2 = 6 × 5 / 2 = 15." },
+    { "id": "nf-tp-06", "q": "Which topology offers the highest reliability through redundant paths?", "options": ["Mesh", "Bus", "Ring", "Star"], "answer": 0, "explain": "If a link fails, data takes another path. The cost is lots of cabling." },
+    { "id": "nf-tp-07", "q": "In Token Ring, a device may send data only when…", "options": ["It holds the token", "The bus is quiet", "The switch allows it", "It has the highest IP address"], "answer": 0, "explain": "Token passing prevents collisions." },
+    { "id": "nf-tp-08", "q": "Several star networks connected to a central switch form an…", "options": ["Extended star", "Ring", "Bus", "Full mesh"], "answer": 0, "explain": "This is the usual design for large LANs, e.g. one switch per floor." },
+    { "id": "nf-tp-09", "q": "How data actually flows (rather than how cables are laid out) is the…", "options": ["Logical topology", "Physical topology", "Cable topology", "Network class"], "answer": 0, "explain": "A hub network was a physical star but a logical bus." },
+    { "id": "nf-tp-10", "q": "Most modern office LANs use which topology?", "options": ["Star / extended star", "Bus", "Ring", "Full mesh"], "answer": 0, "explain": "Star is easy to expand and troubleshoot, and a fault isolates only one device." }
+  ]
+}

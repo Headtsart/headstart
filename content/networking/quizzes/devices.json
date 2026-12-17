@@ -1,0 +1,18 @@
+{
+  "title": "Network Devices",
+  "questions": [
+    { "id": "nf-dv-01", "q": "A hub sends a frame it receives…", "options": ["Out of every other port", "Only to the destination port", "Back to the sender", "To the router only"], "answer": 0, "explain": "A hub is a multiport repeater. It doesn't read addresses." },
+    { "id": "nf-dv-02", "q": "A switch decides where to forward a frame using the…", "options": ["Destination MAC address", "Destination IP address", "Port number", "Domain name"], "answer": 0, "explain": "It works at Layer 2. Routers use IP addresses (Layer 3)." },
+    { "id": "nf-dv-03", "q": "How does a switch build its MAC address table?", "options": ["It records the source MAC address of each frame and the port it arrived on", "An administrator types every entry", "It asks the DNS server", "It copies the router's routing table"], "answer": 0, "explain": "It learns automatically from source addresses." },
+    { "id": "nf-dv-04", "q": "What does a switch do with a frame whose destination MAC is not in its table?", "options": ["Floods it out of all ports except the incoming one", "Drops it", "Sends it back", "Sends it to the router"], "answer": 0, "explain": "Unknown unicasts and broadcasts are flooded." },
+    { "id": "nf-dv-05", "q": "Which device connects different networks and forwards packets by IP address?", "options": ["Router", "Switch", "Hub", "Repeater"], "answer": 0, "explain": "It uses a routing table to pick the best path." },
+    { "id": "nf-dv-06", "q": "Which device stops broadcasts?", "options": ["Router", "Switch", "Hub", "Repeater"], "answer": 0, "explain": "Each router interface is its own broadcast domain. Switches forward broadcasts." },
+    { "id": "nf-dv-07", "q": "On a switch, each port is its own…", "options": ["Collision domain", "Broadcast domain", "Subnet", "WAN"], "answer": 0, "explain": "A hub is one big collision domain." },
+    { "id": "nf-dv-08", "q": "A system that manages access between networks using rules is a…", "options": ["Firewall", "Gateway", "Repeater", "Modem"], "answer": 0, "explain": "It allows or blocks traffic by IP address, port and protocol." },
+    { "id": "nf-dv-09", "q": "A device connecting dissimilar networks and translating across multiple OSI layers is a…", "options": ["Gateway", "Hub", "Bridge", "Repeater"], "answer": 0, "explain": "For example, a VoIP gateway between the phone network and an IP network." },
+    { "id": "nf-dv-10", "q": "A Layer 3 switch differs from a Layer 2 switch because it can also…", "options": ["Route between VLANs using IP addresses", "Repeat signals to all ports", "Convert analogue to digital", "Provide Wi-Fi"], "answer": 0, "explain": "It offers high-speed, low-latency routing inside campus LANs." },
+    { "id": "nf-dv-11", "q": "The network for public servers placed between the inside network and the Internet is the…", "options": ["DMZ", "VLAN", "WAN", "PAN"], "answer": 0, "explain": "The demilitarised zone." },
+    { "id": "nf-dv-12", "q": "A repeater's job is to…", "options": ["Regenerate a weak signal so it travels further", "Choose the best path", "Filter by MAC address", "Assign IP addresses"], "answer": 0, "explain": "It works at Layer 1." },
+    { "id": "nf-dv-13", "q": "The factory-assigned 48-bit address of a NIC is its…", "options": ["MAC address", "IP address", "Port number", "Subnet mask"], "answer": 0, "explain": "For example 00-0C-F1-5E-BE-F2. Also called the hardware or physical address." }
+  ]
+}

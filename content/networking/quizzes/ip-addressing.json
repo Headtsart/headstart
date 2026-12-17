@@ -1,0 +1,18 @@
+{
+  "title": "IP Addressing",
+  "questions": [
+    { "id": "nf-ip-01", "q": "An IPv4 address is how many bits long?", "options": ["32", "48", "64", "128"], "answer": 0, "explain": "MAC addresses are 48 bits, and IPv6 addresses are 128 bits." },
+    { "id": "nf-ip-02", "q": "What class is 172.20.5.1?", "options": ["B", "A", "C", "D"], "answer": 0, "explain": "Class B starts at 128–191. (It's also a private address.)" },
+    { "id": "nf-ip-03", "q": "The default subnet mask for a class C address is…", "options": ["255.255.255.0", "255.0.0.0", "255.255.0.0", "255.255.255.255"], "answer": 0, "explain": "/24. Class A /8, class B /16." },
+    { "id": "nf-ip-04", "q": "Which is a private IP address?", "options": ["192.168.1.10", "8.8.8.8", "41.66.1.5", "200.1.1.1"], "answer": 0, "explain": "The private ranges are 10.0.0.0/8, 172.16.0.0–172.31.255.255, and 192.168.0.0/16." },
+    { "id": "nf-ip-05", "q": "127.0.0.1 is the…", "options": ["Loopback address", "Default gateway", "Broadcast address", "DNS server"], "answer": 0, "explain": "It means \"this computer\". `ping 127.0.0.1` tests your own TCP/IP stack." },
+    { "id": "nf-ip-06", "q": "A PC shows the address 169.254.33.7. What most likely happened?", "options": ["No DHCP server answered (APIPA)", "It's connected to the Internet", "It has a static address", "DNS failed"], "answer": 0, "explain": "Windows gives itself a 169.254.x.x link-local address when DHCP fails." },
+    { "id": "nf-ip-07", "q": "How many usable hosts does a class C network (/24) have?", "options": ["254", "256", "255", "128"], "answer": 0, "explain": "2⁸ − 2. The network and broadcast addresses can't be used." },
+    { "id": "nf-ip-08", "q": "Convert `11000000` to decimal.", "options": ["192", "128", "224", "160"], "answer": 0, "explain": "128 + 64 = 192." },
+    { "id": "nf-ip-09", "q": "Which is TRUE of a MAC address compared with an IP address?", "options": ["It's assigned by the manufacturer and doesn't change", "It's 32 bits long", "It's used for routing across the Internet", "It's assigned by DHCP"], "answer": 0, "explain": "The MAC is fixed and used for local (Layer 2) delivery. The IP is assigned and used for routing." },
+    { "id": "nf-ip-10", "q": "What does NAT do?", "options": ["Lets many private addresses share one public address", "Translates names to addresses", "Assigns addresses automatically", "Finds MAC addresses"], "answer": 0, "explain": "The router rewrites addresses (and ports, with PAT) as traffic leaves the LAN." },
+    { "id": "nf-ip-11", "q": "An IPv6 address is…", "options": ["128 bits, written in hexadecimal", "64 bits, dotted decimal", "48 bits, hexadecimal", "32 bits, binary"], "answer": 0, "explain": "For example 2001:db8::ff00:42:8329." },
+    { "id": "nf-ip-12", "q": "Class D addresses (224–239) are used for…", "options": ["Multicast", "Large private networks", "Loopback", "Experiments"], "answer": 0, "explain": "Class E (240–255) is experimental." },
+    { "id": "nf-ip-13", "q": "When a destination is on another network, a PC sends the packet to its…", "options": ["Default gateway", "DNS server", "DHCP server", "Switch's MAC table"], "answer": 0, "explain": "The default gateway is the local router." }
+  ]
+}

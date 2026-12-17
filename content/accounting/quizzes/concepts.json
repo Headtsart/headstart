@@ -1,0 +1,102 @@
+{
+    "title":  "Concepts & Qualitative Characteristics",
+    "questions":  [
+                      {
+                          "id":  "ac-01",
+                          "q":  "What are the two **fundamental** qualitative characteristics?",
+                          "options":  [
+                                          "Relevance and faithful representation",
+                                          "Comparability and timeliness",
+                                          "Verifiability and understandability",
+                                          "Prudence and consistency"
+                                      ],
+                          "answer":  0,
+                          "explain":  "The four enhancing ones are comparability, verifiability, timeliness and understandability.",
+                          "source":  "WBS 201 Dec 2022 Q3(c)"
+                      },
+                      {
+                          "id":  "ac-02",
+                          "q":  "Information that helps users **forecast** future results has…",
+                          "options":  [
+                                          "Predictive value",
+                                          "Confirmatory value",
+                                          "Verifiability",
+                                          "Neutrality"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Predictive and confirmatory value are both parts of relevance."
+                      },
+                      {
+                          "id":  "ac-03",
+                          "q":  "Faithful representation means the information is…",
+                          "options":  [
+                                          "Complete, neutral and free from error",
+                                          "Short and simple",
+                                          "Presented within a week",
+                                          "The same as last year"
+                                      ],
+                          "answer":  0,
+                          "explain":  "It shows what really happened, without bias or omission."
+                      },
+                      {
+                          "id":  "ac-04",
+                          "q":  "The owner takes goods for her family. Which concept says this is **drawings**, not a business expense?",
+                          "options":  [
+                                          "Business entity",
+                                          "Going concern",
+                                          "Materiality",
+                                          "Money measurement"
+                                      ],
+                          "answer":  0,
+                          "explain":  "The business and the owner are treated as separate."
+                      },
+                      {
+                          "id":  "ac-05",
+                          "q":  "December's electricity bill is unpaid at year end but is still charged in December. Which concept?",
+                          "options":  [
+                                          "Accruals (matching)",
+                                          "Prudence",
+                                          "Consistency",
+                                          "Historical cost"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Expenses are recorded when **incurred**, not when paid."
+                      },
+                      {
+                          "id":  "ac-06",
+                          "q":  "Making a provision for a customer who may not pay follows which concept?",
+                          "options":  [
+                                          "Prudence",
+                                          "Realisation",
+                                          "Duality",
+                                          "Periodicity"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Don't overstate assets or profit."
+                      },
+                      {
+                          "id":  "ac-07",
+                          "q":  "A ₵20 stapler is treated as an expense rather than depreciated. Which concept allows this?",
+                          "options":  [
+                                          "Materiality",
+                                          "Going concern",
+                                          "Entity",
+                                          "Consistency"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Small items don't need precise treatment."
+                      },
+                      {
+                          "id":  "ac-08",
+                          "q":  "Which body issues IFRS?",
+                          "options":  [
+                                          "The IASB",
+                                          "ICAG",
+                                          "The GRA",
+                                          "The Bank of Ghana"
+                                      ],
+                          "answer":  0,
+                          "explain":  "ICAG is Ghana's professional body, and Ghana has adopted IFRS."
+                      }
+                  ]
+}

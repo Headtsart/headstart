@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="Structure of a formal report in order: title page, abstract, contents, list of tables and figures, introduction, methodology, results, discussion, conclusion and recommendations, references, appendices">
+  <rect width="760" height="520" rx="14" fill="#ffffff"/>
+  <g font-size="14" font-weight="700" fill="#1c1d29">
+    <rect x="200" y="20" width="300" height="36" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="215" y="43">1. Title page</text>
+    <rect x="200" y="60" width="300" height="36" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="215" y="83">2. Abstract / Executive summary</text>
+    <rect x="200" y="100" width="300" height="36" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="215" y="123">3. Table of contents</text>
+    <rect x="200" y="140" width="300" height="36" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="215" y="163">4. List of tables and figures</text>
+    <rect x="200" y="196" width="300" height="36" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/><text x="215" y="219">5. Introduction</text>
+    <rect x="200" y="236" width="300" height="36" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/><text x="215" y="259">6. Methodology / Procedure</text>
+    <rect x="200" y="276" width="300" height="36" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/><text x="215" y="299">7. Results / Findings</text>
+    <rect x="200" y="316" width="300" height="36" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/><text x="215" y="339">8. Discussion</text>
+    <rect x="200" y="356" width="300" height="36" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/><text x="215" y="379">9. Conclusion &amp; recommendations</text>
+    <rect x="200" y="412" width="300" height="36" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/><text x="215" y="435">10. References</text>
+    <rect x="200" y="452" width="300" height="36" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/><text x="215" y="475">11. Appendices (last)</text>
+  </g>
+  <g font-size="15" font-weight="800" text-anchor="end">
+    <text x="180" y="95" fill="#6d28d9">BEGINNING</text>
+    <text x="180" y="290" fill="#b45309">BODY</text>
+    <text x="180" y="455" fill="#15803d">END</text>
+  </g>
+  <g font-size="12" fill="#62647a" text-anchor="end">
+    <text x="180" y="113">preliminaries</text>
+    <text x="180" y="308">the main report</text>
+    <text x="180" y="473">supporting matter</text>
+  </g>
+  <g font-size="12" fill="#475569">
+    <text x="515" y="43">name, number, course, date</text>
+    <text x="515" y="83">overview of the essential parts</text>
+    <text x="515" y="123">basic organisation + pages</text>
+    <text x="515" y="163">graphs/tables by title &amp; page</text>
+    <text x="515" y="219">background, detailed reasons</text>
+    <text x="515" y="259">how the research was done</text>
+    <text x="515" y="299">the discoveries made</text>
+    <text x="515" y="339">what the results mean</text>
+    <text x="515" y="379">+ suggestions for further research</text>
+    <text x="515" y="435">every source cited</text>
+    <text x="515" y="475">raw data, questionnaires</text>
+  </g>
+</svg>

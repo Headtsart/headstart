@@ -1,0 +1,104 @@
+{
+    "title":  "What Accounting Is & Who Uses It",
+    "questions":  [
+                      {
+                          "id":  "ai-01",
+                          "q":  "Which best describes **accounting**?",
+                          "options":  [
+                                          "Identifying, recording, summarising and communicating financial information for decision-making",
+                                          "Only counting cash at the end of the day",
+                                          "Calculating tax for the GRA",
+                                          "Writing receipts for customers"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Bookkeeping is the recording part. Accounting also summarises, interprets and **communicates**."
+                      },
+                      {
+                          "id":  "ai-02",
+                          "q":  "Which user mainly wants to know whether a business can **repay a loan**?",
+                          "options":  [
+                                          "A bank / lender",
+                                          "A customer",
+                                          "An employee",
+                                          "The Ghana Revenue Authority"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Lenders care about the ability to repay the loan and interest."
+                      },
+                      {
+                          "id":  "ai-03",
+                          "q":  "Which is an **internal** user of accounting information?",
+                          "options":  [
+                                          "Managers",
+                                          "Suppliers",
+                                          "Banks",
+                                          "The GRA"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Owners and managers run the business from the inside. The rest are external."
+                      },
+                      {
+                          "id":  "ai-04",
+                          "q":  "A sole proprietor has **unlimited liability**. This means…",
+                          "options":  [
+                                          "Her personal property can be used to pay business debts",
+                                          "She can borrow without limit",
+                                          "She pays no tax",
+                                          "Her shares are limited"
+                                      ],
+                          "answer":  0,
+                          "explain":  "The owner and the business are not legally separate for debts."
+                      },
+                      {
+                          "id":  "ai-05",
+                          "q":  "Which of these is a **function** of financial accounting?",
+                          "options":  [
+                                          "Determining the profit or loss for a period",
+                                          "Designing the company logo",
+                                          "Hiring staff",
+                                          "Setting the selling price of shares"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Others: recording, classifying and summarising, showing the financial position, communicating to users, safeguarding assets.",
+                          "source":  "WBS 201 Dec 2022 Q3(a)"
+                      },
+                      {
+                          "id":  "ai-06",
+                          "q":  "What is the **first** stage of the accounting cycle?",
+                          "options":  [
+                                          "Identifying transactions from source documents",
+                                          "Preparing the trial balance",
+                                          "Posting to the ledger",
+                                          "Preparing financial statements"
+                                      ],
+                          "answer":  0,
+                          "explain":  "It starts with invoices, receipts and cheque stubs.",
+                          "source":  "WBS 201 Dec 2022 Q3(b)"
+                      },
+                      {
+                          "id":  "ai-07",
+                          "q":  "Which stage comes straight **after** recording in the books of original entry?",
+                          "options":  [
+                                          "Posting to the ledger",
+                                          "Closing the books",
+                                          "Making adjustments",
+                                          "Preparing the income statement"
+                                      ],
+                          "answer":  0,
+                          "explain":  "Journals → ledger → trial balance → adjustments → financial statements → close.",
+                          "source":  "WBS 201 Dec 2022 Q3(b)"
+                      },
+                      {
+                          "id":  "ai-08",
+                          "q":  "Which statement shows assets and liabilities **at a single date**?",
+                          "options":  [
+                                          "Statement of financial position",
+                                          "Income statement",
+                                          "Statement of cash flows",
+                                          "Petty cash book"
+                                      ],
+                          "answer":  0,
+                          "explain":  "The income statement covers a period. The SOFP is a snapshot \"as at\" a date."
+                      }
+                  ]
+}

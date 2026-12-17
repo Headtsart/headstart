@@ -1,0 +1,137 @@
+{
+  "title": "Box Model, Flexbox & Responsive Design",
+  "questions": [
+    {
+      "id": "wp-cl-01",
+      "q": "The box model layers, from the inside out, are…",
+      "options": [
+        "content, padding, border, margin",
+        "content, margin, border, padding",
+        "margin, border, padding, content",
+        "padding, content, border, margin"
+      ],
+      "answer": 0,
+      "explain": "Padding is inside the border. Margin is outside it."
+    },
+    {
+      "id": "wp-cl-02",
+      "q": "`width: 200px; padding: 10px; border: 5px; margin: 20px;` (content-box). Total width taken?",
+      "options": [
+        "270px",
+        "235px",
+        "200px",
+        "250px"
+      ],
+      "answer": 0,
+      "explain": "200 + 2×10 + 2×5 + 2×20 = 270."
+    },
+    {
+      "id": "wp-cl-03",
+      "q": "What does `box-sizing: border-box` do?",
+      "options": [
+        "Makes width include padding and border",
+        "Adds a border to every box",
+        "Removes margins",
+        "Makes boxes inline"
+      ],
+      "answer": 0,
+      "explain": "So a 200px box really is 200px wide."
+    },
+    {
+      "id": "wp-cl-04",
+      "q": "How do you centre a block that has a fixed width?",
+      "options": [
+        "margin: 0 auto;",
+        "text-align: center;",
+        "align: center;",
+        "padding: auto;"
+      ],
+      "answer": 0,
+      "explain": "Automatic left and right margins share the free space equally."
+    },
+    {
+      "id": "wp-cl-05",
+      "q": "Which `position` keeps an element in place while the page scrolls?",
+      "options": [
+        "fixed",
+        "relative",
+        "static",
+        "absolute"
+      ],
+      "answer": 0,
+      "explain": "Fixed is relative to the browser window, e.g. a floating chat button."
+    },
+    {
+      "id": "wp-cl-06",
+      "q": "`display: none` vs `visibility: hidden`?",
+      "options": [
+        "none removes the space too; hidden keeps the empty space",
+        "They're identical",
+        "hidden removes the space; none keeps it",
+        "none only works on images"
+      ],
+      "answer": 0,
+      "explain": "`visibility: hidden` leaves a gap where the element was."
+    },
+    {
+      "id": "wp-cl-07",
+      "q": "Which property spaces flex items along the main axis?",
+      "options": [
+        "justify-content",
+        "align-items",
+        "flex-wrap",
+        "text-align"
+      ],
+      "answer": 0,
+      "explain": "`justify-content` works along the main axis, `align-items` across it."
+    },
+    {
+      "id": "wp-cl-08",
+      "q": "Where do you put `display: flex`?",
+      "options": [
+        "On the parent container",
+        "On each child item",
+        "On the body only",
+        "On the html element"
+      ],
+      "answer": 0,
+      "explain": "The container becomes flex, and its children become flex items."
+    },
+    {
+      "id": "wp-cl-09",
+      "q": "Which CSS applies only on screens 768px wide and up?",
+      "options": [
+        "@media (min-width: 768px) { ... }",
+        "@media (max-width: 768px) { ... }",
+        "@screen 768 { ... }",
+        "@if (width > 768) { ... }"
+      ],
+      "answer": 0,
+      "explain": "`min-width` = this size **and larger** (mobile-first). `max-width` = this size and smaller."
+    },
+    {
+      "id": "wp-cl-10",
+      "q": "Which is NOT a technique of responsive design?",
+      "options": [
+        "Fixed 1200px widths everywhere",
+        "The viewport meta tag",
+        "Media queries",
+        "Fluid % widths"
+      ],
+      "answer": 0,
+      "explain": "Fixed wide layouts force phone users to scroll sideways."
+    },
+    {
+      "id": "wp-cl-11",
+      "q": "Margin vs padding:",
+      "options": [
+        "Padding is inside the border and shows the background; margin is outside and transparent",
+        "They're the same",
+        "Margin is inside the border",
+        "Padding is only for text"
+      ],
+      "answer": 0,
+      "explain": "Margin pushes other elements away. Padding gives the content breathing room."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Subnetting",
+  "questions": [
+    { "id": "nf-sn-01", "q": "What mask is /26?", "options": ["255.255.255.192", "255.255.255.128", "255.255.255.224", "255.255.255.240"], "answer": 0, "explain": "26 − 24 = 2 bits in the last octet: 128 + 64 = 192." },
+    { "id": "nf-sn-02", "q": "How many usable hosts are in a /27 subnet?", "options": ["30", "32", "62", "14"], "answer": 0, "explain": "32 − 27 = 5 host bits → 2⁵ − 2 = 30." },
+    { "id": "nf-sn-03", "q": "What is the network address of 192.168.10.77/26?", "options": ["192.168.10.64", "192.168.10.0", "192.168.10.77", "192.168.10.128"], "answer": 0, "explain": "Block size 64: 77 is in the 64–127 block." },
+    { "id": "nf-sn-04", "q": "What is the broadcast address of 192.168.10.77/26?", "options": ["192.168.10.127", "192.168.10.255", "192.168.10.128", "192.168.10.63"], "answer": 0, "explain": "The next block starts at 128, so the broadcast is 127." },
+    { "id": "nf-sn-05", "q": "Subnetting 192.168.1.0/24 into 8 equal subnets needs which prefix?", "options": ["/27", "/26", "/25", "/28"], "answer": 0, "explain": "2³ = 8, so borrow 3 bits: 24 + 3 = 27." },
+    { "id": "nf-sn-06", "q": "Which mask gives at least 25 hosts per subnet with the fewest addresses?", "options": ["255.255.255.224", "255.255.255.240", "255.255.255.192", "255.255.255.248"], "answer": 0, "explain": "5 host bits → 30 hosts ✓. 4 host bits → only 14." },
+    { "id": "nf-sn-07", "q": "Block size for mask 255.255.255.240?", "options": ["16", "8", "32", "240"], "answer": 0, "explain": "256 − 240 = 16." },
+    { "id": "nf-sn-08", "q": "Are 192.168.1.60/26 and 192.168.1.70/26 on the same subnet?", "options": ["No: 60 is in 0–63 and 70 is in 64–127", "Yes: same first three octets", "Yes: /26 covers both", "Only if DHCP allows"], "answer": 0, "explain": "Different blocks of 64 means different subnets, so traffic between them needs a router." },
+    { "id": "nf-sn-09", "q": "Which prefix is typically used for a point-to-point link between two routers?", "options": ["/30", "/24", "/16", "/8"], "answer": 0, "explain": "/30 gives exactly 2 usable hosts." },
+    { "id": "nf-sn-10", "q": "Number of subnets formula, where s = borrowed bits:", "options": ["2ˢ", "2ˢ − 2", "s × 2", "256 − s"], "answer": 0, "explain": "Hosts use 2ʰ − 2. Subnets use 2ˢ." },
+    { "id": "nf-sn-11", "q": "172.16.40.200/20: what is the network address?", "options": ["172.16.32.0", "172.16.40.0", "172.16.0.0", "172.16.48.0"], "answer": 0, "explain": "The interesting octet is the 3rd, with block size 16: 40 is in the 32–47 block." },
+    { "id": "nf-sn-12", "q": "Which mask gives at least 500 hosts?", "options": ["255.255.254.0 (/23)", "255.255.255.0 (/24)", "255.255.255.128 (/25)", "255.255.252.0 (/22)"], "answer": 0, "explain": "9 host bits → 510 hosts. /22 also works but wastes addresses." }
+  ]
+}

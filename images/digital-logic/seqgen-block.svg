@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="system-ui, Segoe UI, Roboto, sans-serif" role="img" aria-label="Block diagram of the sequence generator: next-state logic feeds three D flip-flops, which feed back to the next-state logic and forward to the output logic producing Y1 and Y0. Clock and Clear go into the flip-flops">
+  <rect width="760" height="300" rx="14" fill="#ffffff"/>
+  <defs>
+    <style>
+      .box { fill: #eef0ff; stroke: #1c1d29; stroke-width: 2.5; }
+      .ff { fill: #fef3c7; stroke: #1c1d29; stroke-width: 2.5; }
+      .h { font-size: 15px; font-weight: 700; fill: #1c1d29; text-anchor: middle; }
+      .e { font-size: 13.5px; fill: #1c1d29; text-anchor: middle; font-family: Consolas, monospace; }
+      .a { stroke: #1c1d29; stroke-width: 2.5; fill: none; }
+      .lab { font-size: 12px; font-weight: 700; fill: #db2777; font-family: Consolas, monospace; text-anchor: middle; }
+    </style>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1c1d29"/></marker>
+  </defs>
+  <rect class="box" x="20" y="70" width="230" height="130" rx="12"/>
+  <text class="h" x="135" y="98">Next-state logic</text>
+  <text class="e" x="135" y="128">D2 = Q1Q0 + Q2Q0'</text>
+  <text class="e" x="135" y="152">D1 = Q2'Q1'Q0 + Q1Q0'</text>
+  <text class="e" x="135" y="176">D0 = Q0'</text>
+
+  <rect class="ff" x="325" y="70" width="125" height="130" rx="12"/>
+  <text class="h" x="387" y="128">3 D flip-flops</text>
+  <text class="e" x="387" y="152">Q2 Q1 Q0</text>
+
+  <rect class="box" x="530" y="70" width="175" height="130" rx="12"/>
+  <text class="h" x="617" y="98">Output logic</text>
+  <text class="e" x="617" y="135">Y1 = Q2Q0 + Q1Q0</text>
+  <text class="e" x="617" y="162">Y0 = Q1'Q0</text>
+
+  <path class="a" marker-end="url(#m)" d="M250,135 H321"/><text class="lab" x="287" y="125">D2D1D0</text>
+  <path class="a" marker-end="url(#m)" d="M450,135 H526"/><text class="lab" x="489" y="125">Q2Q1Q0</text>
+  <path class="a" marker-end="url(#m)" d="M387,200 V245 H135 V204"/><text class="lab" x="262" y="238">feedback: current state</text>
+  <path class="a" marker-end="url(#m)" d="M705,135 H750"/><text class="lab" x="728" y="125">Y1Y0</text>
+  <path class="a" marker-end="url(#m)" d="M362,30 V66"/><text class="lab" x="362" y="24">CLK</text>
+  <path class="a" marker-end="url(#m)" d="M415,30 V66"/><text class="lab" x="420" y="24">CLEAR</text>
+  <text x="380" y="285" font-size="13" fill="#62647a" text-anchor="middle">Every clock edge, the flip-flops load D2 D1 D0, so the count goes 0→1→2→3→4→5→0. CLEAR forces 000 at any time.</text>
+</svg>
